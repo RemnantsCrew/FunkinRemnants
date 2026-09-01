@@ -12,7 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Created `RemnantsSoundUtil` (It adds two useful functions)
 - Game Over Animations and Pause Music now adapt to the current character in "Glitcher (Remnants Mix)".
 - The "Back to Exit" graphic now pushes itself out of the way when the QT Rewired Plush Button is available.
-- Added LunarzNova's "Stupid Fucking Capital N" to their "Sugarcrash! (Remnants Mix)" credit.
+- Added LunarzNova's "Stupid Fucking Capital N" to their "SugarCrash! (Remnants Mix)" credit.
 - Added a new secret random chance to Stress.
 - Added a Remnants variant of the "Clear Percentage" Graphic in the Results Screen.
 
