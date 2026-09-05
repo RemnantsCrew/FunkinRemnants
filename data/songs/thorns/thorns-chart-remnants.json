@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "scrollSpeed": { "easy": 2.5, "normal": 2.6, "hard": 2.7 },
+  "scrollSpeed": { "easy": 2.5, "normal": 2.8, "hard": 3 },
   "events": [
     {
       "t": 0,
