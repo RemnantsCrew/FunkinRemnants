@@ -27,9 +27,11 @@ class SugarCrashRemnantsSong extends Song
   {
     super.onCreate(event);
 
+    #if FEATURE_DISCORD_RPC
     // Fetch the album and get the RPC (Little workaround because the opponent is null)
     var albumEntry:Null<Album> = AlbumRegistry.instance.fetchEntry(PlayState.instance.currentChart?.album ?? '');
     var album:Null<String> = albumEntry?.getDiscordRPCImage() ?? (PlayState.instance.currentChart?.album ?? '');
+    #end
 
     moveComboPopUps();
   }
