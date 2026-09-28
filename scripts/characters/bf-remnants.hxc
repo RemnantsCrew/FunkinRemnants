@@ -195,9 +195,17 @@ class BoyfriendRemnantsCharacter extends MultiAnimateAtlasCharacter
       {
         case "hey":
           holdTimer = 0;
+          this.playAnimation('hey', false, false);
+          return;
+        case "hey-forced":
+          holdTimer = 0;
           this.playAnimation('hey', true, true);
           return;
         case "cheer":
+          holdTimer = 0;
+          this.playAnimation('cheer', false, false);
+          return;
+        case "cheer-forced":
           holdTimer = 0;
           this.playAnimation('cheer', true, true);
           return;
