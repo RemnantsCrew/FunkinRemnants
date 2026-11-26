@@ -338,7 +338,7 @@ class GunsRemnantsMixSong extends Song
       {
         time: Conductor.instance.getBeatTimeInMs(224) / 1000,
         callback: () -> {
-          if (!RemnantsContentUtil.getChance('ascension')) // Ascension!
+          if (RemnantsContentUtil.getChance('ascension')) // Ascension!
           {
             FlxTween.tween(PlayState.instance.currentStage.getDad(), {y: PlayState.instance.currentStage.getDad().originalPosition.y - 300}, 10.38,
               {ease: FlxEase.smoothStepInOut});
