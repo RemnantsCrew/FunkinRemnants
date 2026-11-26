@@ -7,23 +7,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.2.0] - (2026-11-26)
 
-## Added
+### Added
 
 - Added 1 New Remnants Mix! [SPAGHETTI (Remnants Mix)]
 - Added a Custom Sticker Pack to Grieving (Remnants Mix).
 - Added Custom Freeplay Previews to All Songs.
 
-## Changes
+### Changes
 
-- Updated Tutorial (Remnants Mix) Events.
+- Updated Tutorial (Remnants Mix) Camera Events.
+- Updated Song Specific Hud Fades to use an Event.
 - Updated Remnants Boyfriend's Darnell (BF Remnants Mix) Animations.
 - Updated All Song's Diffculty Star Ratings.
+
+### Fixes
+
+- Fixed Potential Name Conflitcs with the "Perfect" Notekind.
 
 
 
 ## [1.1.2] - (2026-09-01)
 
-## Added
+### Added
 
 - Created RemnantsSoundUtil (It adds two useful function)
 - Glitcher (Remnants Mix) Game-Over Animation and Pause Music now adapts to the current character.
@@ -31,7 +36,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added LunarzNova's Stupid Fucking Capital N to their Sugarcrash (Remnants Mix) credit.
 - Added a new secret random chance to Stress
 
-## Changes
+### Changes
 
 - Re-Exported Stress (Remnants Mix).
 - Updated Tutorial (Remnants Mix) Vocals.
@@ -56,7 +61,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Adjusted Cocoa's & Fresh's Freeplay difficulty ratings.
 - Various minor code optimizations.
 
-## Fixes
+### Fixes
 
 - Fixed Spirit's trail not showing in 0.8.6.
 - Fixed the Remnants Results crashing in 0.8.6.
@@ -81,6 +86,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fixed 2hot spraycan impact particle being missing.
 - Fixed GF Fear animation not playing long enough.
 - Fixed BF Holding GF's game over offsets.
+
+### Removed
+
 - Removed unused spritesheets from the files.
 
 
