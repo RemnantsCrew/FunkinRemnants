@@ -290,7 +290,7 @@
       }
     },
     {
-      "t": 33629.0322580645,
+      "t": 33580.6451612903,
       "e": "PlayAnimation",
       "v": {
         "anim": "sigma",
@@ -12512,10 +12512,5 @@
       }
     ]
   },
-  "_editor": {
-    "eventLayers": [],
-    "comments": [],
-    "subBeatSnaps": {}
-  },
-  "generatedBy": "Friday Night Funkin' - v0.8.7"
+  "generatedBy": "Friday Night Funkin' - v0.8.6"
 }
