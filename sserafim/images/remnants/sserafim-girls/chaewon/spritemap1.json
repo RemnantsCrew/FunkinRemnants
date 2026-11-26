@@ -1,0 +1,324 @@
+{
+  "ATLAS": {
+    "SPRITES": [
+      {
+        "SPRITE": {
+          "name": "0",
+          "x": 752,
+          "y": 2,
+          "w": 43,
+          "h": 89,
+          "rotated": true
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "1",
+          "x": 859,
+          "y": 392,
+          "w": 152,
+          "h": 21,
+          "rotated": true
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "2",
+          "x": 329,
+          "y": 330,
+          "w": 44,
+          "h": 9,
+          "rotated": true
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "3",
+          "x": 329,
+          "y": 308,
+          "w": 80,
+          "h": 21,
+          "rotated": true
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "4",
+          "x": 468,
+          "y": 505,
+          "w": 86,
+          "h": 11,
+          "rotated": true
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "5",
+          "x": 2,
+          "y": 2,
+          "w": 326,
+          "h": 338,
+          "rotated": true
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "6",
+          "x": 922,
+          "y": 81,
+          "w": 84,
+          "h": 131,
+          "rotated": true
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "7",
+          "x": 811,
+          "y": 2,
+          "w": 156,
+          "h": 78,
+          "rotated": true
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "8",
+          "x": 811,
+          "y": 192,
+          "w": 75,
+          "h": 146,
+          "rotated": false
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "9",
+          "x": 668,
+          "y": 457,
+          "w": 83,
+          "h": 45,
+          "rotated": true
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "10",
+          "x": 715,
+          "y": 154,
+          "w": 95,
+          "h": 134,
+          "rotated": false
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "11",
+          "x": 887,
+          "y": 314,
+          "w": 118,
+          "h": 77,
+          "rotated": true
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "12",
+          "x": 887,
+          "y": 213,
+          "w": 106,
+          "h": 100,
+          "rotated": false
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "13",
+          "x": 329,
+          "y": 2,
+          "w": 173,
+          "h": 189,
+          "rotated": true
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "14",
+          "x": 468,
+          "y": 192,
+          "w": 156,
+          "h": 186,
+          "rotated": true
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "15",
+          "x": 621,
+          "y": 2,
+          "w": 130,
+          "h": 151,
+          "rotated": true
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "16",
+          "x": 818,
+          "y": 401,
+          "w": 36,
+          "h": 36,
+          "rotated": false
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "17",
+          "x": 752,
+          "y": 457,
+          "w": 65,
+          "h": 54,
+          "rotated": true
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "18",
+          "x": 2,
+          "y": 341,
+          "w": 242,
+          "h": 168,
+          "rotated": true
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "19",
+          "x": 329,
+          "y": 192,
+          "w": 127,
+          "h": 115,
+          "rotated": true
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "20",
+          "x": 245,
+          "y": 341,
+          "w": 222,
+          "h": 179,
+          "rotated": true
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "21",
+          "x": 668,
+          "y": 331,
+          "w": 111,
+          "h": 125,
+          "rotated": false
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "22",
+          "x": 780,
+          "y": 339,
+          "w": 78,
+          "h": 61,
+          "rotated": false
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "23",
+          "x": 811,
+          "y": 81,
+          "w": 110,
+          "h": 110,
+          "rotated": false
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "24",
+          "x": 715,
+          "y": 289,
+          "w": 23,
+          "h": 38,
+          "rotated": false
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "25",
+          "x": 780,
+          "y": 401,
+          "w": 36,
+          "h": 36,
+          "rotated": false
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "26",
+          "x": 503,
+          "y": 2,
+          "w": 117,
+          "h": 171,
+          "rotated": true
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "27",
+          "x": 468,
+          "y": 379,
+          "w": 199,
+          "h": 125,
+          "rotated": false
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "28",
+          "x": 625,
+          "y": 154,
+          "w": 89,
+          "h": 176,
+          "rotated": true
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "29",
+          "x": 968,
+          "y": 2,
+          "w": 43,
+          "h": 19,
+          "rotated": false
+        }
+      },
+      {
+        "SPRITE": {
+          "name": "30",
+          "x": 668,
+          "y": 503,
+          "w": 10,
+          "h": 17,
+          "rotated": true
+        }
+      }
+    ]
+  },
+  "meta": {
+    "app": "Adobe Animate (Better TA Extension)",
+    "version": "24.0.3.19",
+    "image": "spritemap1.png",
+    "format": "RGBA8888",
+    "size": { "w": 1016, "h": 522 },
+    "resolution": "1"
+  }
+}

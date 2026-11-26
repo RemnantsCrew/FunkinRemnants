@@ -1,0 +1,37 @@
+{
+  "version": "2.2.8",
+  "songName": "SPAGHETTI (Remnants Mix)",
+  "artist": "LunarzNova (feat. LunarzNova)",
+  "charter": "Sammy The Goog",
+  "offsets": {},
+  "playData": {
+    "difficulties": ["easy", "normal", "hard"],
+    "characters": {
+      "player": "bf-remnants",
+      "opponent": "sserafim-gf-remnants",
+      "instrumental": "remnants",
+      "opponentVocals": ["sserafim-gf-remnants"],
+      "playerVocals": ["bf-remnants"]
+    },
+    "stage": "sserafimRemnants",
+    "noteStyle": "funkin",
+    "ratings": {
+      "easy": 3,
+      "normal": 6,
+      "hard": 7
+    },
+    "album": "remnants",
+    "stickerPack": "remnants-default",
+    "previewStart": 0.760752508760073,
+    "previewEnd": 0.957055154995899
+  },
+  "generatedBy": "Friday Night Funkin' - v0.8.7",
+  "timeChanges": [
+    {
+      "t": 0,
+      "b": 0,
+      "bpm": 130,
+      "bt": [4, 4, 4, 4]
+    }
+  ]
+}

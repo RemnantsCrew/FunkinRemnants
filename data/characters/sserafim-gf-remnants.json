@@ -1,0 +1,55 @@
+{
+  "version": "1.0.0",
+  "name": "Remnants Girlfriend (SSERAFIM)",
+  "assetPath": "shared:characters/sserafim-gf-remnants",
+  "renderType": "animateatlas",
+  "offsets": [0, -10],
+  "healthIcon": {
+    "id": "gf-remnants"
+  },
+  "atlasSettings": {
+    "cacheOnLoad": true
+  },
+  "animations": [
+    {
+      "name": "danceLeft",
+      "prefix": "gf dance left"
+    },
+    {
+      "name": "danceRight",
+      "prefix": "gf dance right"
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "gf left"
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "gf down"
+    },
+    {
+      "name": "singUP",
+      "prefix": "gf up"
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "gf right"
+    },
+    {
+      "name": "singLEFT-perfect",
+      "prefix": "gf left alt"
+    },
+    {
+      "name": "singDOWN-perfect",
+      "prefix": "gf down alt"
+    },
+    {
+      "name": "singUP-perfect",
+      "prefix": "gf up alt"
+    },
+    {
+      "name": "singRIGHT-perfect",
+      "prefix": "gf right alt"
+    }
+  ]
+}

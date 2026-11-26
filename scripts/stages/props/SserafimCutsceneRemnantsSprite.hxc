@@ -1,0 +1,18 @@
+package funkin.remnants.stages.props;
+
+// object used for the first half of the intro animation for SPAGHETTI (Remnants Mix)
+class SserafimCutsceneRemnantsSprite extends FunkinSprite
+{
+  public function new(x:Float, y:Float)
+  {
+    super(x, y);
+
+    loadTextureAtlas("remnants/cutscene/cutscene-main", "sserafim");
+    animation.addBySymbol('wholeTimeline', this.getDefaultSymbol(), this.library.frameRate, false);
+  }
+
+  function doAnim():Void
+  {
+    this.animation.play('wholeTimeline', true);
+  }
+}

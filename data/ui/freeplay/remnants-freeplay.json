@@ -1,70 +1,60 @@
 {
-  "bopeebo": { "remnants": { "albumCover": "remnants-week1" } },
   "remnants": {
+    "default": { "albumCover": "remnants-general" },
+    "erect": { "albumCover": "remnants-general" },
+    "pico": { "albumCover": "remnants-pico" },
     "remnants": {
       "albumCover": "remnants-remnants",
       "secret": {
         "albumCover": "remnants-ridge",
-        "difficulty": { "easy": 1, "hard": 3, "normal": 2 },
+        "difficulty": { "easy": 1, "normal": 2, "hard": 3 },
         "name": "Ridge (Remnants Mix)",
         "icon": "ridge-remnants",
         "bpm": 145,
         "capsuleTitle": "Expansion"
       }
-    },
-    "default": { "albumCover": "remnants-general" },
-    "erect": { "albumCover": "remnants-general" },
-    "pico": { "albumCover": "remnants-pico" }
-  },
-  "eggnog": { "remnants": { "albumCover": "remnants-week5" } },
-  "lit-up": {
-    "bfremnants": { "albumCover": "remnants-weekend1-bf" },
-    "remnants": { "albumCover": "remnants-weekend1" }
-  },
-  "philly-nice": { "remnants": { "albumCover": "remnants-week3" } },
-  "high": { "remnants": { "albumCover": "remnants-week4" } },
-  "guns": { "remnants": { "albumCover": "remnants-week7" } },
-  "roses": { "remnants": { "albumCover": "remnants-week6" } },
-  "stress": { "remnants": { "albumCover": "remnants-week7" } },
-  "pico": { "remnants": { "albumCover": "remnants-week3" } },
-  "tormentor-remnants": {
-    "default": {
-      "albumCover": "remnants-corruption",
-      "capsuleTitle": "Boyfriend"
     }
   },
-  "blammed": { "remnants": { "albumCover": "remnants-week3" } },
-  "milf": { "remnants": { "albumCover": "remnants-week4" } },
-  "ugh": { "remnants": { "albumCover": "remnants-week7" } },
-  "blazin": {
-    "bfremnants": { "albumCover": "remnants-weekend1-bf" },
-    "remnants": { "albumCover": "remnants-weekend1" }
-  },
-  "cocoa": { "remnants": { "albumCover": "remnants-week5" } },
+  "tutorial": { "remnants": { "albumCover": "remnants-tutorial" } },
+  "bopeebo": { "remnants": { "albumCover": "remnants-week1" } },
+  "fresh": { "remnants": { "albumCover": "remnants-week1" } },
+  "dadbattle": { "remnants": { "albumCover": "remnants-week1" } },
+  "spookeez": { "remnants": { "albumCover": "remnants-week2" } },
+  "south": { "remnants": { "albumCover": "remnants-week2" } },
   "monster": { "remnants": { "albumCover": "remnants-week2-scary" } },
-  "grieving-remnants": {
-    "default": {
-      "albumCover": "remnants-grieving",
-      "ostName": "CINEMA OST",
-      "capsuleTitle": "Epilogue"
-    }
+  "pico": { "remnants": { "albumCover": "remnants-week3" } },
+  "philly-nice": { "remnants": { "albumCover": "remnants-week3" } },
+  "blammed": { "remnants": { "albumCover": "remnants-week3" } },
+  "satin-panties": { "remnants": { "albumCover": "remnants-week4" } },
+  "high": { "remnants": { "albumCover": "remnants-week4" } },
+  "milf": { "remnants": { "albumCover": "remnants-week4" } },
+  "cocoa": { "remnants": { "albumCover": "remnants-week5" } },
+  "eggnog": { "remnants": { "albumCover": "remnants-week5" } },
+  "winter-horrorland": { "remnants": { "albumCover": "remnants-week5-scary" } },
+  "senpai": { "remnants": { "albumCover": "remnants-week6" } },
+  "roses": { "remnants": { "albumCover": "remnants-week6" } },
+  "thorns": { "remnants": { "albumCover": "remnants-week6" } },
+  "ugh": { "remnants": { "albumCover": "remnants-week7" } },
+  "guns": { "remnants": { "albumCover": "remnants-week7" } },
+  "stress": { "remnants": { "albumCover": "remnants-week7" } },
+  "darnell": {
+    "remnants": { "albumCover": "remnants-weekend1" },
+    "bfremnants": { "albumCover": "remnants-weekend1-bf" }
+  },
+  "lit-up": {
+    "remnants": { "albumCover": "remnants-weekend1" },
+    "bfremnants": { "albumCover": "remnants-weekend1-bf" }
   },
   "2hot": {
-    "bfremnants": { "albumCover": "remnants-weekend1-bf" },
-    "remnants": { "albumCover": "remnants-weekend1" }
+    "remnants": { "albumCover": "remnants-weekend1" },
+    "bfremnants": { "albumCover": "remnants-weekend1-bf" }
   },
-  "glitcher-remnants": {
-    "default": {
-      "albumCover": "remnants-glitcher",
-      "capsuleTitle": "Week X"
-    }
+  "blazin": {
+    "remnants": { "albumCover": "remnants-weekend1" },
+    "bfremnants": { "albumCover": "remnants-weekend1-bf" }
   },
-  "spookeez": { "remnants": { "albumCover": "remnants-week2" } },
-  "senpai": { "remnants": { "albumCover": "remnants-week6" } },
-  "thorns": { "remnants": { "albumCover": "remnants-week6" } },
-  "darnell": {
-    "bfremnants": { "albumCover": "remnants-weekend1-bf" },
-    "remnants": { "albumCover": "remnants-weekend1" }
+  "spaghetti": {
+    "remnants": { "albumCover": "remnants-spaghetti" }
   },
   "sugarcrash-remnants": {
     "default": {
@@ -72,7 +62,7 @@
       "albumCover": "remnants-expansion",
       "secret": {
         "albumCover": "remnants-smash",
-        "difficulty": { "easy": 4, "hard": 6, "normal": 5 },
+        "difficulty": { "easy": 4, "normal": 5, "hard": 6 },
         "name": "Smash (Remnants Mix)",
         "hideOSTName": true,
         "icon": "smash-remnants",
@@ -80,13 +70,26 @@
       }
     }
   },
+  "glitcher-remnants": {
+    "default": {
+      "albumCover": "remnants-glitcher",
+      "capsuleTitle": "Week X"
+    }
+  },
+  "tormentor-remnants": {
+    "default": {
+      "albumCover": "remnants-corruption",
+      "capsuleTitle": "Boyfriend"
+    }
+  },
   "playtime-remnants": {
     "default": { "albumCover": "remnants-huggy", "capsuleTitle": "Huggy" }
   },
-  "winter-horrorland": { "remnants": { "albumCover": "remnants-week5-scary" } },
-  "south": { "remnants": { "albumCover": "remnants-week2" } },
-  "satin-panties": { "remnants": { "albumCover": "remnants-week4" } },
-  "fresh": { "remnants": { "albumCover": "remnants-week1" } },
-  "tutorial": { "remnants": { "albumCover": "remnants-tutorial" } },
-  "dadbattle": { "remnants": { "albumCover": "remnants-week1" } }
+  "grieving-remnants": {
+    "default": {
+      "albumCover": "remnants-grieving",
+      "ostName": "CINEMA OST",
+      "capsuleTitle": "Epilogue"
+    }
+  }
 }

@@ -1,200 +1,254 @@
 {
   "version": "1.0.0",
   "name": "Remnants BF",
-  "renderType": "multianimateatlas",
   "assetPath": "shared:characters/bf-remnants/base",
+  "renderType": "multianimateatlas",
   "flipX": true,
-  "singTime": 8.0,
-  "atlasSettings": {
-    "swfMode": false,
-    "useRenderTexture": true,
-    "uniqueInCache": true
-  },
   "cameraOffsets": [49, 142],
   "offsets": [-50, 19.5],
   "death": {
     "cameraZoom": 0.85,
     "cameraOffsets": [70, 25]
   },
-  "healthIcon": {
-    "id": "bf-remnants"
+  "atlasSettings": {
+    "swfMode": false,
+    "useRenderTexture": true,
+    "uniqueInCache": true
   },
   "animations": [
     {
-      "name": "idle",
       "prefix": "Idle",
-      "offsets": [0, 0]
+      "name": "idle"
     },
     {
-      "name": "danceLeft-spooky",
       "prefix": "Spooky Dance Left",
-      "offsets": [0, 0]
+      "name": "danceLeft-spooky"
     },
     {
-      "name": "danceRight-spooky",
       "prefix": "Spooky Dance Right",
-      "offsets": [0, 0]
+      "name": "danceRight-spooky"
     },
     {
-      "name": "singLEFT",
       "prefix": "Left",
-      "offsets": [0, 0]
+      "name": "singLEFT"
     },
     {
-      "name": "singDOWN",
       "prefix": "Down",
-      "offsets": [0, 0]
+      "name": "singDOWN"
     },
     {
-      "name": "singUP",
       "prefix": "Up",
-      "offsets": [0, 0]
+      "name": "singUP"
     },
     {
-      "name": "singRIGHT",
       "prefix": "Right",
-      "offsets": [0, 0]
+      "name": "singRIGHT"
     },
     {
-      "name": "singLEFT-perfect",
       "prefix": "Left Perfect",
-      "offsets": [0, 0]
+      "name": "singLEFT-perfect"
     },
     {
-      "name": "singDOWN-perfect",
       "prefix": "Down Perfect",
-      "offsets": [0, 0]
+      "name": "singDOWN-perfect"
     },
     {
-      "name": "singUP-perfect",
       "prefix": "Up Perfect",
-      "offsets": [0, 0]
+      "name": "singUP-perfect"
     },
     {
-      "name": "singRIGHT-perfect",
       "prefix": "Right Perfect",
-      "offsets": [0, 0]
+      "name": "singRIGHT-perfect"
     },
     {
-      "name": "singLEFTmiss",
       "prefix": "Left Miss",
-      "offsets": [0, 0]
+      "name": "singLEFTmiss"
     },
     {
-      "name": "singDOWNmiss",
       "prefix": "Down Miss",
-      "offsets": [0, 0]
+      "name": "singDOWNmiss"
     },
     {
-      "name": "singUPmiss",
       "prefix": "Up Miss",
-      "offsets": [0, 0]
+      "name": "singUPmiss"
     },
     {
-      "name": "singRIGHTmiss",
       "prefix": "Right Miss",
-      "offsets": [0, 0]
+      "name": "singRIGHTmiss"
     },
     {
-      "name": "singLEFT-censor",
       "prefix": "Left Censor",
-      "offsets": [0, 0]
+      "name": "singLEFT-censor"
     },
     {
-      "name": "singDOWN-censor",
+      "prefix": "Left Censor Hold",
+      "name": "singLEFT-censor-hold",
+      "looped": true
+    },
+    {
       "prefix": "Down Censor",
-      "offsets": [0, 0]
+      "name": "singDOWN-censor"
     },
     {
-      "name": "singUP-censor",
+      "prefix": "Down Censor Hold",
+      "name": "singDOWN-censor-hold",
+      "looped": true
+    },
+    {
       "prefix": "Up Censor",
-      "offsets": [0, 0]
+      "name": "singUP-censor"
     },
     {
-      "name": "singRIGHT-censor",
+      "prefix": "Up Censor Hold",
+      "name": "singUP-censor-hold",
+      "looped": true
+    },
+    {
       "prefix": "Right Censor",
-      "offsets": [0, 0]
+      "name": "singRIGHT-censor"
     },
     {
-      "name": "preAttack",
-      "prefix": "Pre-Attack",
-      "offsets": [0, 0]
+      "prefix": "Right Censor Hold",
+      "name": "singRIGHT-censor-hold",
+      "looped": true
     },
     {
-      "name": "attack",
-      "prefix": "Attack",
-      "offsets": [0, 0]
+      "prefix": "Left Perfect Censor",
+      "name": "singLEFT-perfect-censor"
     },
     {
-      "name": "dodge",
-      "prefix": "Dodge",
-      "offsets": [0, 0]
+      "prefix": "Left Perfect Censor Hold",
+      "name": "singLEFT-perfect-censor-hold",
+      "looped": true
     },
     {
-      "name": "hey",
+      "prefix": "Down Perfect Censor",
+      "name": "singDOWN-perfect-censor"
+    },
+    {
+      "prefix": "Down Perfect Censor Hold",
+      "name": "singDOWN-perfect-censor-hold",
+      "looped": true
+    },
+    {
+      "prefix": "Up Perfect Censor",
+      "name": "singUP-perfect-censor"
+    },
+    {
+      "prefix": "Up Perfect Censor Hold",
+      "name": "singUP-perfect-censor-hold",
+      "looped": true
+    },
+    {
+      "prefix": "Right Perfect Censor",
+      "name": "singRIGHT-perfect-censor"
+    },
+    {
+      "prefix": "Right Perfect Censor Hold",
+      "name": "singRIGHT-perfect-censor-hold",
+      "looped": true
+    },
+    {
+      "prefix": "Left Spaghetti A",
+      "name": "singLEFT-bf1"
+    },
+    {
+      "prefix": "Down Spaghetti A",
+      "name": "singDOWN-bf1"
+    },
+    {
+      "prefix": "Up Spaghetti A",
+      "name": "singUP-bf1"
+    },
+    {
+      "prefix": "Right Spaghetti A",
+      "name": "singRIGHT-bf1"
+    },
+    {
+      "prefix": "Left Spaghetti B",
+      "name": "singLEFT-bf2"
+    },
+    {
+      "prefix": "Down Spaghetti B",
+      "name": "singDOWN-bf2"
+    },
+    {
+      "prefix": "Up Spaghetti B",
+      "name": "singUP-bf2"
+    },
+    {
+      "prefix": "Right Spaghetti B",
+      "name": "singRIGHT-bf2"
+    },
+    {
       "prefix": "Hey",
-      "offsets": [0, 0]
+      "name": "hey"
     },
     {
-      "name": "cheer",
       "prefix": "Cheer",
-      "offsets": [0, 0]
+      "name": "cheer"
     },
     {
-      "name": "ugh",
-      "prefix": "Ugh",
-      "offsets": [0, 0]
+      "prefix": "Pre-Attack",
+      "name": "preAttack"
     },
     {
-      "name": "ayo",
-      "prefix": "Ayo",
-      "offsets": [0, 0]
+      "prefix": "Attack",
+      "name": "attack"
     },
     {
-      "name": "ayo-hold",
-      "prefix": "Ayo",
-      "frameIndices": [5],
-      "looped": true,
-      "offsets": [0, 0]
+      "prefix": "Dodge",
+      "name": "dodge"
     },
     {
-      "name": "aww",
-      "prefix": "Aww",
-      "offsets": [0, 0]
-    },
-    {
-      "name": "turn",
-      "prefix": "Head Turn",
-      "offsets": [0, 0]
-    },
-    {
-      "name": "jump",
-      "prefix": "Super Jump",
-      "offsets": [0, 0]
-    },
-    {
-      "name": "remnants",
-      "prefix": "Funkin' Mah Remnants",
-      "frameIndices": [
-        5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21
-      ],
-      "offsets": [0, 0]
-    },
-    {
-      "name": "sigma",
-      "prefix": "Sigma",
-      "frameIndices": [9, 10, 11, 12, 13, 14, 15, 16, 17],
-      "offsets": [0, 0]
-    },
-    {
-      "name": "ligma",
-      "prefix": "Ligma",
-      "offsets": [0, 0]
-    },
-    {
-      "name": "hit",
       "prefix": "Hurt",
-      "offsets": [0, 0]
+      "name": "hit"
+    },
+    {
+      "prefix": "Scared",
+      "name": "scared"
+    },
+    {
+      "prefix": "Super Jump",
+      "name": "jump"
+    },
+    {
+      "prefix": "Ayo",
+      "name": "ayo"
+    },
+    {
+      "frameIndices": [5],
+      "prefix": "Ayo",
+      "name": "ayo-hold",
+      "looped": true
+    },
+    {
+      "prefix": "Aww",
+      "name": "aww"
+    },
+    {
+      "prefix": "Ugh",
+      "name": "ugh"
+    },
+    {
+      "prefix": "Head Turn",
+      "name": "turn"
+    },
+    {
+      "prefix": "Sigma",
+      "name": "sigma"
+    },
+    {
+      "prefix": "Funkin' Mah Remnants",
+      "name": "remnants"
+    },
+    {
+      "prefix": "Ligma",
+      "name": "ligma"
+    },
+    {
+      "prefix": "Boyfriend Funkin' Remnants",
+      "name": "boyfriend"
     },
     {
       "assetPath": "shared:characters/bf-remnants/death",
@@ -242,8 +296,7 @@
     },
     {
       "name": "scared",
-      "prefix": "Scared",
-      "offsets": [0, 0]
+      "prefix": "Scared"
     }
   ]
 }

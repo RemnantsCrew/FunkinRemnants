@@ -1,0 +1,225 @@
+{
+  "version": "1.0.0",
+  "name": "Diner [Remnanrs]",
+  "directory": "sserafim",
+  "cameraZoom": 0.5,
+  "props": [
+    {
+      "name": "solidCover",
+      "zIndex": 9999,
+      "alpha": 0,
+      "assetPath": "#000000",
+      "position": [-5000, -3000],
+      "scale": [10000, 10000],
+      "scroll": [0, 0]
+    },
+    {
+      "zIndex": 10,
+      "position": [-1853, -815],
+      "name": "bg",
+      "assetPath": "remnants/bg",
+      "scroll": [0.75, 0.75]
+    },
+    {
+      "alpha": 0,
+      "zIndex": 10,
+      "position": [790, 625],
+      "name": "fucker",
+      "assetPath": "remnants/floor",
+      "scroll": [0.85, 0.85]
+    },
+    {
+      "zIndex": 12,
+      "position": [-1857, 267],
+      "name": "backTables",
+      "assetPath": "remnants/back-tables",
+      "scroll": [0.93, 0.93]
+    },
+    {
+      "zIndex": 12,
+      "position": [-1858, 377],
+      "scale": [400, 1],
+      "name": "backTablesCutscene",
+      "assetPath": "remnants/cutscene/counter-stretch",
+      "scroll": [0.93, 0.93]
+    },
+    {
+      "zIndex": 13,
+      "position": [-97, 237],
+      "name": "burgerCutscene",
+      "assetPath": "remnants/cutscene/burger-cutscene",
+      "scroll": [0.93, 0.93]
+    },
+    {
+      "zIndex": 14,
+      "position": [-1357, 426],
+      "name": "backStools",
+      "assetPath": "remnants/back-stools",
+      "scroll": [0.94, 0.94]
+    },
+    {
+      "zIndex": 17,
+      "alpha": 0,
+      "position": [-1241, -949],
+      "name": "backLightColor",
+      "assetPath": "lights/back-light-color",
+      "scroll": [0.93, 0.93]
+    },
+    {
+      "zIndex": 18,
+      "alpha": 0,
+      "position": [-771, -599],
+      "name": "backLightWhite",
+      "assetPath": "lights/back-light-white",
+      "scroll": [0.93, 0.93]
+    },
+    {
+      "zIndex": 20,
+      "position": [-983, -707],
+      "name": "truck",
+      "assetPath": "remnants/truck-stuff",
+      "scroll": [0.95, 0.95]
+    },
+    {
+      "zIndex": 21,
+      "position": [-980, -173],
+      "name": "truckDoor",
+      "assetPath": "remnants/truck-door",
+      "scroll": [0.95, 0.95]
+    },
+    {
+      "alpha": 0,
+      "zIndex": 23,
+      "position": [-962, -607],
+      "name": "truckLight1",
+      "assetPath": "lights/truck-light1",
+      "scroll": [0.95, 0.95]
+    },
+    {
+      "alpha": 0,
+      "zIndex": 22,
+      "position": [-781, -464],
+      "name": "truckLight2",
+      "assetPath": "lights/truck-light2",
+      "scroll": [0.95, 0.95]
+    },
+    {
+      "alpha": 0,
+      "danceEvery": 2,
+      "zIndex": 210,
+      "position": [437, 408],
+      "name": "eunchae",
+      "assetPath": "remnants/sserafim-girls/eunchae",
+      "scroll": [0.97, 0.97],
+      "animType": "animateatlas",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "idle"
+        }
+      ]
+    },
+    {
+      "alpha": 0,
+      "danceEvery": 2,
+      "zIndex": 220,
+      "position": [-152, 35],
+      "name": "kazuha",
+      "assetPath": "remnants/sserafim-girls/kazuha",
+      "scroll": [0.97, 0.97],
+      "animType": "animateatlas",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "idle"
+        }
+      ]
+    },
+    {
+      "zIndex": 230,
+      "danceEvery": 2,
+      "position": [-1035, -192],
+      "name": "yunjin",
+      "assetPath": "remnants/sserafim-girls/yunjin",
+      "scroll": [0.95, 0.95],
+      "animType": "animateatlas",
+      "startingAnimation": "doorclosed",
+      "animations": [
+        {
+          "name": "doorclosed",
+          "prefix": "doorclosed"
+        },
+        {
+          "name": "kick1",
+          "prefix": "kick1"
+        },
+        {
+          "name": "kick2",
+          "prefix": "kick2"
+        },
+        {
+          "name": "idle",
+          "prefix": "idle"
+        }
+      ]
+    },
+    {
+      "alpha": 0,
+      "danceEvery": 2,
+      "zIndex": 240,
+      "position": [497, -220],
+      "name": "chaewon",
+      "assetPath": "remnants/sserafim-girls/chaewon",
+      "scroll": [0.95, 0.95],
+      "animType": "animateatlas",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "idle"
+        }
+      ]
+    },
+    {
+      "alpha": 0,
+      "danceEvery": 2,
+      "zIndex": 250,
+      "position": [1160, 240],
+      "name": "sakura",
+      "assetPath": "remnants/sserafim-girls/sakura",
+      "scroll": [0.98, 0.98],
+      "animType": "animateatlas",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "idle"
+        }
+      ]
+    },
+    {
+      "zIndex": 1500,
+      "position": [-280, 818],
+      "name": "frontStool",
+      "assetPath": "remnants/front-stool"
+    }
+  ],
+  "characters": {
+    "bf": {
+      "zIndex": 300,
+      "position": [1440, 950],
+      "cameraOffsets": [-100, -100],
+      "scroll": [0.99, 0.99]
+    },
+    "dad": {
+      "zIndex": 200,
+      "position": [965.5, 395],
+      "cameraOffsets": [50, -50],
+      "scroll": [0.95, 0.95]
+    },
+    "gf": {
+      "zIndex": 300,
+      "position": [938.5, 395],
+      "cameraOffsets": [50, -50],
+      "scroll": [0.95, 0.95]
+    }
+  }
+}

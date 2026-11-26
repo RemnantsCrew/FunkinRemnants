@@ -32,7 +32,6 @@ class BoyfriendRemnantsCharacter extends MultiAnimateAtlasCharacter
     GameOverSubState.animationSuffix = '';
 
     PauseSubState.musicSuffix = '-remnants';
-    this.visible = true;
   }
 
   var singed:FunkinSound = null;
@@ -195,19 +194,11 @@ class BoyfriendRemnantsCharacter extends MultiAnimateAtlasCharacter
       {
         case "hey":
           holdTimer = 0;
-          this.playAnimation('hey', false, false);
-          return;
-        case "hey-forced":
-          holdTimer = 0;
-          this.playAnimation('hey', true, true);
+          this.playAnimation('hey', true, false);
           return;
         case "cheer":
           holdTimer = 0;
-          this.playAnimation('cheer', false, false);
-          return;
-        case "cheer-forced":
-          holdTimer = 0;
-          this.playAnimation('cheer', true, true);
+          this.playAnimation('cheer', true, false);
           return;
         case "censor":
           holdTimer = 0;
@@ -218,6 +209,14 @@ class BoyfriendRemnantsCharacter extends MultiAnimateAtlasCharacter
         case "bf-attack":
           holdTimer = 0;
           this.playAnimation('attack', true, false);
+        case "sakura-bf1":
+          holdTimer = 0;
+          this.playSingAnimation(event.note.noteData.getDirection(), false, 'bf1');
+          return;
+        case "sakura-bf2":
+          holdTimer = 0;
+          this.playSingAnimation(event.note.noteData.getDirection(), false, 'bf2');
+          return;
         default:
           super.onNoteHit(event);
       }

@@ -1,0 +1,34 @@
+package funkin.remnants.stages.props;
+
+// object used when gf gets up during the second half of the intro animation for SPAGHETTI (Remnants Mix)
+class SserafimGfRemnantsSprite extends FunkinSprite
+{
+  public function new(x:Float, y:Float)
+  {
+    super(x, y);
+
+    loadTextureAtlas("remnants/cutscene/gf-get-up", "sserafim",
+    {
+      useRenderTexture: true,
+      cacheOnLoad: true,
+      swfMode: true
+    });
+    loadAnimations();
+  }
+
+  function loadAnimations():Void
+  {
+    animation.addByFrameLabel('static', 'static', 24, false);
+    animation.addByFrameLabel('getup', 'getup', 24, false);
+  }
+
+  function resetAnim():Void
+  {
+    this.animation.play('static', true);
+  }
+
+  function doAnim():Void
+  {
+    this.animation.play('getup', true);
+  }
+}
