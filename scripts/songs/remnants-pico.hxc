@@ -52,8 +52,7 @@ class RemnantsPicoSong extends Song
       trace('Pausing countdown to play in-game cutscene (`remnants-pico`)');
       event.cancel();
 
-      // Run after keys get disabled by Hud Event
-      FlxG.signals.postUpdate.addOnce(playCutscene);
+      playCutscene();
       playedCutscene = true;
     }
   }
@@ -62,6 +61,7 @@ class RemnantsPicoSong extends Song
   {
     PlayState.instance.tweenCameraToPosition(620, 515.5, 0);
     PlayState.instance.disableKeys = true;
+    PlayState.instance.camHUD.alpha = 0;
 
     var saysSlur:Bool = RemnantsContentUtil.getChance('loadOfThisFaggot'); // i copied and pasted this i swear
 
