@@ -71,7 +71,7 @@ class BFRemnantsOpponentCharacter extends MultiAnimateAtlasCharacter
 
   function flipCensor():Void
   {
-    var symbolInstance:SymbolItem = this.library.getSymbol("Parts/mouth censor");
+    var symbolInstance:SymbolItem = this.library.getSymbol("Boyfriend/Parts/mouth censor");
     if (symbolInstance == null) return;
 
     var timeline:Timeline = symbolInstance.timeline;
