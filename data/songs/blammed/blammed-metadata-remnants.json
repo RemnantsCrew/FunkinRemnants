@@ -1,5 +1,5 @@
 {
-  "version": "2.2.4",
+  "version": "2.2.8",
   "songName": "Blammed (Remnants Mix)",
   "artist": "fishgarden",
   "charter": "fishgarden",
@@ -16,9 +16,23 @@
     },
     "stage": "phillyTrainRemnants",
     "noteStyle": "funkin",
-    "ratings": { "easy": 7, "normal": 8, "hard": 9 },
-    "album": "remnants"
+    "ratings": {
+      "easy": 4,
+      "normal": 6,
+      "hard": 10
+    },
+    "album": "remnants",
+    "stickerPack": "remnants-default",
+    "previewStart": 0.622127905919701,
+    "previewEnd": 0.799876302772974
   },
-  "generatedBy": "Friday Night Funkin' - v0.8.3 (develop : ec868f8) PROTOTYPE",
-  "timeChanges": [{ "t": 0, "b": 0, "bpm": 184, "bt": [4, 4, 4, 4] }]
+  "generatedBy": "Friday Night Funkin' - v0.8.7",
+  "timeChanges": [
+    {
+      "t": 0,
+      "b": 0,
+      "bpm": 184,
+      "bt": [4, 4, 4, 4]
+    }
+  ]
 }

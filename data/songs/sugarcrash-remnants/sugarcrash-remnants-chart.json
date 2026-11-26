@@ -10,513 +10,513 @@
       "t": 919.811320754717,
       "e": "SetCameraBop",
       "v": {
-        "rate": 1,
         "intensity": 10,
-        "offset": 0.5
+        "offset": 0.5,
+        "rate": 1
       }
     },
     {
       "t": 1061.32075471698,
       "e": "SetCameraBop",
       "v": {
-        "rate": 69420,
         "intensity": 0,
-        "offset": 0
+        "offset": 0,
+        "rate": 69420
       }
     },
     {
       "t": 3891.50943396226,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.25,
         "intensity": 2,
-        "offset": 0
+        "offset": 0,
+        "rate": 0.25
       }
     },
     {
       "t": 4316.03773584906,
       "e": "SetCameraBop",
       "v": {
-        "rate": 4,
         "intensity": 1,
-        "offset": 0
+        "offset": 0,
+        "rate": 4
       }
     },
     {
       "t": 20306.6037735849,
       "e": "SetCameraBop",
       "v": {
-        "rate": 4,
         "intensity": 1,
-        "offset": 0
+        "offset": 0,
+        "rate": 4
       }
     },
     {
       "t": 20660.3773584906,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.25,
         "intensity": 1,
-        "offset": 0
+        "offset": 0,
+        "rate": 0.25
       }
     },
     {
       "t": 20731.1320754717,
       "e": "SetCameraBop",
       "v": {
-        "rate": 1,
         "intensity": 1,
-        "offset": 0
+        "offset": 0,
+        "rate": 1
       }
     },
     {
       "t": 21580.1886792453,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.5,
         "intensity": 1,
-        "offset": 0
+        "offset": 0,
+        "rate": 0.5
       }
     },
     {
       "t": 22004.7169811321,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.25,
         "intensity": 1,
-        "offset": 0
+        "offset": 0,
+        "rate": 0.25
       }
     },
     {
       "t": 22570.7547169811,
       "e": "SetCameraBop",
       "v": {
-        "rate": 1,
         "intensity": 1,
-        "offset": 0.5
+        "offset": 0.5,
+        "rate": 1
       }
     },
     {
       "t": 27099.0566037736,
       "e": "SetCameraBop",
       "v": {
-        "rate": 69420,
         "intensity": 0,
-        "offset": 0
+        "offset": 0,
+        "rate": 69420
       }
     },
     {
       "t": 29433.9622641509,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.25,
         "intensity": 10,
-        "offset": 0
+        "offset": 0,
+        "rate": 0.25
       }
     },
     {
       "t": 29504.7169811321,
       "e": "SetCameraBop",
       "v": {
-        "rate": 4,
         "intensity": 25,
-        "offset": 0.25
+        "offset": 0.25,
+        "rate": 4
       }
     },
     {
       "t": 31556.6037735849,
       "e": "SetCameraBop",
       "v": {
-        "rate": 4,
         "intensity": 1,
-        "offset": 0
+        "offset": 0,
+        "rate": 4
       }
     },
     {
       "t": 38419.8113207547,
       "e": "SetCameraBop",
       "v": {
-        "rate": 69420,
         "intensity": 0,
-        "offset": 0
+        "offset": 0,
+        "rate": 69420
       }
     },
     {
       "t": 39551.8867924528,
       "e": "SetCameraBop",
       "v": {
-        "rate": 1,
         "intensity": 6.9,
-        "offset": 0
+        "offset": 0,
+        "rate": 1
       }
     },
     {
       "t": 41745.2830188679,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.25,
         "intensity": 6.9,
-        "offset": 0
+        "offset": 0,
+        "rate": 0.25
       }
     },
     {
       "t": 41816.0377358491,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.5,
         "intensity": 6.9,
-        "offset": 0
+        "offset": 0,
+        "rate": 0.5
       }
     },
     {
       "t": 42099.0566037736,
       "e": "SetCameraBop",
       "v": {
-        "rate": 69420,
+        "intensity": 0,
         "offset": 0,
-        "intensity": 0
+        "rate": 69420
       }
     },
     {
       "t": 42311.320754717,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.25,
         "intensity": 6.9,
-        "offset": 0
+        "offset": 0,
+        "rate": 0.25
       }
     },
     {
       "t": 42452.8301886792,
       "e": "SetCameraBop",
       "v": {
-        "rate": 69420,
+        "intensity": 0,
         "offset": 0,
-        "intensity": 0
+        "rate": 69420
       }
     },
     {
       "t": 44080.1886792453,
       "e": "SetCameraBop",
       "v": {
-        "rate": 4,
+        "intensity": 6.9,
         "offset": 0,
-        "intensity": 6.9
+        "rate": 4
       }
     },
     {
       "t": 44221.6981132075,
       "e": "SetCameraBop",
       "v": {
-        "rate": 69420,
+        "intensity": 0,
         "offset": 0,
-        "intensity": 0
+        "rate": 69420
       }
     },
     {
       "t": 45212.2641509434,
       "e": "SetCameraBop",
       "v": {
-        "rate": 4,
         "intensity": 13.8,
-        "offset": 0
+        "offset": 0,
+        "rate": 4
       }
     },
     {
       "t": 45353.7735849057,
       "e": "SetCameraBop",
       "v": {
-        "rate": 69420,
         "intensity": 0,
-        "offset": 0
+        "offset": 0,
+        "rate": 69420
       }
     },
     {
       "t": 47547.1698113208,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.25,
         "intensity": 20.7,
-        "offset": 0
+        "offset": 0,
+        "rate": 0.25
       }
     },
     {
       "t": 47617.9245283019,
       "e": "SetCameraBop",
       "v": {
-        "rate": 69420,
         "intensity": 0,
-        "offset": 0
+        "offset": 0,
+        "rate": 69420
       }
     },
     {
       "t": 48325.4716981132,
       "e": "SetCameraBop",
       "v": {
-        "rate": 1,
+        "intensity": 3.45,
         "offset": 0,
-        "intensity": 3.45
+        "rate": 1
       }
     },
     {
       "t": 48396.4150943396,
       "e": "SetCameraBop",
       "v": {
-        "rate": 69420,
+        "intensity": 0,
         "offset": 0,
-        "intensity": 0
+        "rate": 69420
       }
     },
     {
       "t": 48750,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.5,
         "intensity": 3.45,
-        "offset": 0
+        "offset": 0,
+        "rate": 0.5
       }
     },
     {
       "t": 48820.9433962265,
       "e": "SetCameraBop",
       "v": {
-        "rate": 69420,
         "intensity": 0,
-        "offset": 0
+        "offset": 0,
+        "rate": 69420
       }
     },
     {
       "t": 49174.5283018868,
       "e": "SetCameraBop",
       "v": {
-        "rate": 1,
         "intensity": 3.45,
-        "offset": 0
+        "offset": 0,
+        "rate": 1
       }
     },
     {
       "t": 49245.4716981132,
       "e": "SetCameraBop",
       "v": {
-        "rate": 69420,
         "intensity": 0,
-        "offset": 0
+        "offset": 0,
+        "rate": 69420
       }
     },
     {
       "t": 49457.5471698113,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.5,
+        "intensity": 3.45,
         "offset": 0,
-        "intensity": 3.45
+        "rate": 0.5
       }
     },
     {
       "t": 49599.0566037736,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.25,
+        "intensity": 3.45,
         "offset": 0,
-        "intensity": 3.45
+        "rate": 0.25
       }
     },
     {
       "t": 49740.5660377359,
       "e": "SetCameraBop",
       "v": {
-        "rate": 69420,
+        "intensity": 0,
         "offset": 0,
-        "intensity": 0
+        "rate": 69420
       }
     },
     {
       "t": 54410.3773584906,
       "e": "RemnantsSNES",
       "v": {
-        "suffix": "evil",
-        "color": "RED"
+        "color": "RED",
+        "suffix": "evil"
       }
     },
     {
       "t": 55188.679245283,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.25,
+        "intensity": 69,
         "offset": 0,
-        "intensity": 69
+        "rate": 0.25
       }
     },
     {
       "t": 55259.4339622641,
       "e": "SetCameraBop",
       "v": {
-        "rate": 69420,
+        "intensity": 0,
         "offset": 0,
-        "intensity": 0
+        "rate": 69420
       }
     },
     {
       "t": 58797.1698113208,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.5,
         "intensity": 1.25,
-        "offset": 0
+        "offset": 0,
+        "rate": 0.5
       }
     },
     {
       "t": 59929.2452830189,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.25,
         "intensity": 1.25,
-        "offset": 0
+        "offset": 0,
+        "rate": 0.25
       }
     },
     {
       "t": 61061.320754717,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.5,
         "intensity": 1.25,
-        "offset": 0
+        "offset": 0,
+        "rate": 0.5
       }
     },
     {
       "t": 62193.3962264151,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.25,
         "intensity": 1.25,
-        "offset": 0
+        "offset": 0,
+        "rate": 0.25
       }
     },
     {
       "t": 63325.4716981132,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.5,
         "intensity": 1.25,
-        "offset": 0
+        "offset": 0,
+        "rate": 0.5
       }
     },
     {
       "t": 64457.5471698113,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.25,
         "intensity": 1.25,
-        "offset": 0
+        "offset": 0,
+        "rate": 0.25
       }
     },
     {
       "t": 65589.6226415094,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.5,
         "intensity": 1.25,
-        "offset": 0
+        "offset": 0,
+        "rate": 0.5
       }
     },
     {
       "t": 66827.8301886792,
       "e": "RemnantsSNES",
       "v": {
-        "suffix": "yellow",
-        "color": "YELLOW"
+        "color": "YELLOW",
+        "suffix": "yellow"
       }
     },
     {
       "t": 67287.7358490566,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.25,
         "intensity": 1.25,
-        "offset": 0
+        "offset": 0,
+        "rate": 0.25
       }
     },
     {
       "t": 67853.7735849057,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.5,
         "intensity": 1.25,
-        "offset": 0
+        "offset": 0,
+        "rate": 0.5
       }
     },
     {
       "t": 69268.8679245283,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.25,
         "intensity": 1.25,
-        "offset": 0
+        "offset": 0,
+        "rate": 0.25
       }
     },
     {
       "t": 70117.9245283019,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.5,
         "intensity": 1.25,
-        "offset": 0
+        "offset": 0,
+        "rate": 0.5
       }
     },
     {
       "t": 70966.9811320755,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.25,
         "intensity": 1.25,
-        "offset": 0
+        "offset": 0,
+        "rate": 0.25
       }
     },
     {
       "t": 71816.0377358491,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.25,
         "intensity": 1.5,
-        "offset": 0
+        "offset": 0,
+        "rate": 0.25
       }
     },
     {
       "t": 72382.0754716981,
       "e": "SetCameraBop",
       "v": {
-        "rate": 69420,
         "intensity": 0,
-        "offset": 0
+        "offset": 0,
+        "rate": 69420
       }
     },
     {
       "t": 72452.8301886792,
       "e": "RemnantsSNES",
       "v": {
-        "suffix": "whatsapp",
-        "color": "GREEN"
+        "color": "GREEN",
+        "suffix": "whatsapp"
       }
     },
     {
       "t": 73514.1509433962,
       "e": "SetCameraBop",
       "v": {
-        "rate": 4,
         "intensity": 2,
-        "offset": 0
+        "offset": 0,
+        "rate": 4
       }
     },
     {
       "t": 73584.9056603774,
       "e": "ScrollSpeed",
       "v": {
-        "duration": 0,
-        "strumline": "both",
-        "scroll": 1.2,
-        "ease": "INSTANT",
         "absolute": false,
-        "easeDir": "InOut"
+        "duration": 0,
+        "ease": "INSTANT",
+        "easeDir": "InOut",
+        "scroll": 1.2,
+        "strumline": "both"
       }
     },
     {
@@ -528,66 +528,66 @@
       "t": 73668.2333333333,
       "e": "SetCameraBop",
       "v": {
-        "rate": 2,
         "intensity": 1,
-        "offset": 1
+        "offset": 1,
+        "rate": 2
       }
     },
     {
       "t": 82834.9,
       "e": "SetCameraBop",
       "v": {
-        "rate": 69420,
         "intensity": 0,
-        "offset": 0
+        "offset": 0,
+        "rate": 69420
       }
     },
     {
       "t": 84168.2333333333,
       "e": "SetCameraBop",
       "v": {
-        "rate": 4,
+        "intensity": 2,
         "offset": 0,
-        "intensity": 2
+        "rate": 4
       }
     },
     {
       "t": 84251.5666666667,
       "e": "SetCameraBop",
       "v": {
-        "rate": 2,
+        "intensity": 1,
         "offset": 1,
-        "intensity": 1
+        "rate": 2
       }
     },
     {
       "t": 85834.9,
       "e": "SetCameraBop",
       "v": {
-        "rate": 0.25,
+        "intensity": 1,
         "offset": 0,
-        "intensity": 1
+        "rate": 0.25
       }
     },
     {
       "t": 86979.3679245283,
       "e": "SetCameraBop",
       "v": {
-        "rate": 69420,
         "intensity": 0,
-        "offset": 0
+        "offset": 0,
+        "rate": 69420
       }
     },
     {
       "t": 87050.1226415094,
       "e": "ScrollSpeed",
       "v": {
+        "absolute": false,
         "duration": 0,
-        "scroll": 1,
-        "strumline": "both",
         "ease": "INSTANT",
         "easeDir": "InOut",
-        "absolute": false
+        "scroll": 1,
+        "strumline": "both"
       }
     },
     {
@@ -599,60 +599,60 @@
       "t": 88677.4811320755,
       "e": "SetCameraBop",
       "v": {
-        "rate": 1,
         "intensity": 69,
-        "offset": 0
+        "offset": 0,
+        "rate": 1
       }
     },
     {
       "t": 88748.2358490566,
       "e": "SetCameraBop",
       "v": {
-        "rate": 69420,
         "intensity": 0,
-        "offset": 0
+        "offset": 0,
+        "rate": 69420
       }
     },
     {
       "t": 88748.2358490566,
       "e": "RemnantsSNES",
       "v": {
-        "suffix": "",
-        "color": null
+        "color": null,
+        "suffix": ""
       }
     },
     {
       "t": 94903.8962264151,
       "e": "SetCameraBop",
       "v": {
-        "rate": 1,
         "intensity": 100,
-        "offset": 0
+        "offset": 0,
+        "rate": 1
       }
     },
     {
       "t": 94974.6509433962,
       "e": "RemnantsOverlay",
       "v": {
-        "endOpacity": 1,
-        "startOpacity": 0,
-        "retroSteps": 5,
-        "white": false,
-        "restartTween": true,
         "duration": 2,
         "ease": "linear",
-        "retro": false,
+        "easeDir": "Out",
+        "endOpacity": 1,
         "hud": true,
-        "easeDir": "Out"
+        "restartTween": true,
+        "retro": false,
+        "retroSteps": 5,
+        "startOpacity": 0,
+        "white": false
       }
     },
     {
       "t": 95045.4056603773,
       "e": "SetCameraBop",
       "v": {
-        "rate": 69420,
         "intensity": 0,
-        "offset": 0
+        "offset": 0,
+        "rate": 69420
       }
     }
   ],
@@ -5494,5 +5494,10 @@
       }
     ]
   },
-  "generatedBy": "Friday Night Funkin' - v0.8.4"
+  "_editor": {
+    "eventLayers": [],
+    "comments": [],
+    "subBeatSnaps": {}
+  },
+  "generatedBy": "Friday Night Funkin' - v0.8.7"
 }

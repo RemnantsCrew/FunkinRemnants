@@ -1,6 +1,10 @@
 {
   "version": "2.0.0",
-  "scrollSpeed": { "easy": 2.2, "normal": 2.4, "hard": 2.5 },
+  "scrollSpeed": {
+    "easy": 2.2,
+    "normal": 2.4,
+    "hard": 2.6
+  },
   "events": [
     {
       "t": 0,
@@ -8,37 +12,67 @@
       "v": {
         "duration": 64,
         "ease": "sine",
+        "easeDir": "In",
         "mode": "stage",
-        "zoom": 1.2,
-        "easeDir": "In"
+        "widescreenScaleX": 0,
+        "widescreenScaleY": 0,
+        "zoom": 1.2
       }
     },
     {
       "t": 0,
       "e": "FocusCamera",
       "v": {
-        "duration": 4,
-        "x": 0,
-        "y": 0,
-        "ease": "INSTANT",
         "char": 2,
-        "easeDir": "In"
+        "duration": 4,
+        "ease": "INSTANT",
+        "easeDir": "In",
+        "x": 0,
+        "y": 0
       }
     },
     {
       "t": 0,
       "e": "RemnantsOverlay",
       "v": {
-        "endOpacity": 0,
-        "white": false,
-        "retroSteps": 5,
-        "startOpacity": 1,
-        "restartTween": false,
         "duration": 64,
-        "retro": false,
         "ease": "linear",
         "easeDir": "In",
-        "hud": true
+        "endOpacity": 0,
+        "hud": true,
+        "restartTween": false,
+        "retro": false,
+        "retroSteps": 5,
+        "startOpacity": 1,
+        "white": false
+      }
+    },
+    {
+      "t": 0,
+      "e": "RemnantsHudOpacity",
+      "v": {
+        "duration": 4,
+        "ease": "linear",
+        "easeDir": "In",
+        "endOpacity": 0,
+        "restartTween": false,
+        "retro": false,
+        "retroSteps": 5,
+        "startOpacity": 0
+      }
+    },
+    {
+      "t": 3000,
+      "e": "RemnantsHudOpacity",
+      "v": {
+        "duration": 32,
+        "ease": "smoothStep",
+        "easeDir": "In",
+        "endOpacity": 1,
+        "restartTween": false,
+        "retro": false,
+        "retroSteps": 5,
+        "startOpacity": 0
       }
     },
     {
@@ -47,33 +81,33 @@
       "v": {
         "duration": 32,
         "ease": "expo",
-        "zoom": 0.9,
         "easeDir": "Out",
-        "mode": "stage"
+        "mode": "stage",
+        "zoom": 0.9
       }
     },
     {
       "t": 6000,
       "e": "SetCameraBop",
       "v": {
-        "rate": 2,
-        "intensity": 0.5
+        "intensity": 0.5,
+        "rate": 2
       }
     },
     {
       "t": 6000,
       "e": "RemnantsOverlay",
       "v": {
-        "endOpacity": 0,
-        "white": false,
-        "retroSteps": 5,
-        "startOpacity": 0,
-        "restartTween": true,
         "duration": 0,
-        "retro": false,
         "ease": "linear",
         "easeDir": "In",
-        "hud": true
+        "endOpacity": 0,
+        "hud": true,
+        "restartTween": true,
+        "retro": false,
+        "retroSteps": 5,
+        "startOpacity": 0,
+        "white": false
       }
     },
     {
@@ -83,38 +117,38 @@
         "duration": 16,
         "ease": "expo",
         "easeDir": "In",
-        "zoom": 1,
-        "mode": "direct"
+        "mode": "direct",
+        "zoom": 1
       }
     },
     {
       "t": 10500,
       "e": "FocusCamera",
       "v": {
-        "x": 0,
-        "duration": 16,
-        "y": 0,
         "char": 0,
+        "duration": 16,
         "ease": "expo",
-        "easeDir": "In"
+        "easeDir": "In",
+        "x": 0,
+        "y": 0
       }
     },
     {
       "t": 12000,
       "e": "SetCameraBop",
       "v": {
-        "rate": 2,
+        "intensity": 1.2,
         "offset": 0,
-        "intensity": 1.2
+        "rate": 2
       }
     },
     {
       "t": 23625,
       "e": "FocusCamera",
       "v": {
+        "char": 1,
         "duration": 8,
         "ease": "sine",
-        "char": 1,
         "easeDir": "InOut"
       }
     },
@@ -125,17 +159,17 @@
         "duration": 8,
         "ease": "sine",
         "easeDir": "InOut",
-        "zoom": 1.05,
-        "mode": "stage"
+        "mode": "stage",
+        "zoom": 1.05
       }
     },
     {
       "t": 27000,
       "e": "FocusCamera",
       "v": {
+        "char": 0,
         "duration": 30,
         "ease": "CLASSIC",
-        "char": 0,
         "easeDir": "Out"
       }
     },
@@ -173,24 +207,24 @@
       "t": 34125,
       "e": "FocusCamera",
       "v": {
-        "duration": 16,
-        "x": 50,
-        "y": 50,
-        "ease": "expo",
         "char": 0,
-        "easeDir": "InOut"
+        "duration": 16,
+        "ease": "expo",
+        "easeDir": "InOut",
+        "x": 50,
+        "y": 50
       }
     },
     {
       "t": 36000,
       "e": "FocusCamera",
       "v": {
-        "duration": 16,
-        "x": 50,
-        "y": 50,
         "char": 1,
+        "duration": 16,
         "ease": "sine",
-        "easeDir": "InOut"
+        "easeDir": "InOut",
+        "x": 50,
+        "y": 50
       }
     },
     {
@@ -199,8 +233,8 @@
       "v": {
         "duration": 32,
         "ease": "sine",
-        "mode": "stage",
-        "easeDir": "InOut"
+        "easeDir": "InOut",
+        "mode": "stage"
       }
     },
     {
@@ -210,16 +244,16 @@
         "duration": 4,
         "ease": "sine",
         "easeDir": "InOut",
-        "zoom": 0.9,
-        "mode": "stage"
+        "mode": "stage",
+        "zoom": 0.9
       }
     },
     {
       "t": 40125,
       "e": "FocusCamera",
       "v": {
-        "ease": "sine",
         "char": 2,
+        "ease": "sine",
         "easeDir": "InOut"
       }
     },
@@ -227,9 +261,9 @@
       "t": 42000,
       "e": "FocusCamera",
       "v": {
+        "char": 0,
         "duration": 16,
         "ease": "sine",
-        "char": 0,
         "easeDir": "InOut"
       }
     },
@@ -240,8 +274,8 @@
         "duration": 32,
         "ease": "sine",
         "easeDir": "InOut",
-        "zoom": 1.1,
-        "mode": "stage"
+        "mode": "stage",
+        "zoom": 1.1
       }
     },
     {
@@ -249,8 +283,8 @@
       "e": "ZoomCamera",
       "v": {
         "ease": "cube",
-        "mode": "direct",
         "easeDir": "Out",
+        "mode": "direct",
         "zoom": 1.3
       }
     },
@@ -258,11 +292,11 @@
       "t": 47250,
       "e": "FocusCamera",
       "v": {
-        "x": 50,
-        "y": 50,
         "char": 0,
         "ease": "cube",
-        "easeDir": "Out"
+        "easeDir": "Out",
+        "x": 50,
+        "y": 50
       }
     },
     {
@@ -271,17 +305,17 @@
       "v": {
         "duration": 8,
         "ease": "circ",
-        "zoom": 0.8,
         "easeDir": "InOut",
-        "mode": "stage"
+        "mode": "stage",
+        "zoom": 0.8
       }
     },
     {
       "t": 47976.5625,
       "e": "FocusCamera",
       "v": {
-        "ease": "INSTANT",
         "char": 0,
+        "ease": "INSTANT",
         "y": -100
       }
     },
@@ -289,11 +323,11 @@
       "t": 48000,
       "e": "FocusCamera",
       "v": {
-        "duration": 128,
-        "x": 0,
-        "y": 0,
         "char": 1,
-        "ease": "linear"
+        "duration": 128,
+        "ease": "linear",
+        "x": 0,
+        "y": 0
       }
     },
     {
@@ -302,18 +336,18 @@
       "v": {
         "duration": 16,
         "ease": "sine",
-        "zoom": 1,
         "easeDir": "InOut",
-        "mode": "stage"
+        "mode": "stage",
+        "zoom": 1
       }
     },
     {
       "t": 60000,
       "e": "FocusCamera",
       "v": {
+        "char": 0,
         "duration": 16,
         "ease": "sine",
-        "char": 0,
         "easeDir": "InOut"
       }
     },
@@ -337,9 +371,9 @@
       "t": 61687.5,
       "e": "FocusCamera",
       "v": {
-        "x": 50,
-        "ease": "INSTANT",
         "char": 0,
+        "ease": "INSTANT",
+        "x": 50,
         "y": 50
       }
     },
@@ -358,20 +392,20 @@
       "t": 62250,
       "e": "FocusCamera",
       "v": {
-        "duration": 15,
-        "x": -50,
-        "y": 0,
-        "ease": "expo",
         "char": 1,
-        "easeDir": "InOut"
+        "duration": 15,
+        "ease": "expo",
+        "easeDir": "InOut",
+        "x": -50,
+        "y": 0
       }
     },
     {
       "t": 63000,
       "e": "SetCameraBop",
       "v": {
-        "rate": 2,
-        "intensity": 1.215
+        "intensity": 1.215,
+        "rate": 2
       }
     },
     {
@@ -381,8 +415,8 @@
         "duration": 14,
         "ease": "expo",
         "easeDir": "Out",
-        "zoom": 1.2,
-        "mode": "stage"
+        "mode": "stage",
+        "zoom": 1.2
       }
     },
     {
@@ -392,8 +426,8 @@
         "duration": 6,
         "ease": "quint",
         "easeDir": "Out",
-        "zoom": 1.1,
-        "mode": "stage"
+        "mode": "stage",
+        "zoom": 1.1
       }
     },
     {
@@ -403,8 +437,8 @@
         "duration": 6,
         "ease": "quint",
         "easeDir": "Out",
-        "zoom": 1,
-        "mode": "stage"
+        "mode": "stage",
+        "zoom": 1
       }
     },
     {
@@ -414,8 +448,8 @@
         "duration": 6,
         "ease": "quint",
         "easeDir": "Out",
-        "zoom": 0.9,
-        "mode": "stage"
+        "mode": "stage",
+        "zoom": 0.9
       }
     },
     {
@@ -425,8 +459,8 @@
         "duration": 8,
         "ease": "expo",
         "easeDir": "Out",
-        "zoom": 1,
-        "mode": "stage"
+        "mode": "stage",
+        "zoom": 1
       }
     },
     {
@@ -436,8 +470,8 @@
         "duration": 8,
         "ease": "expo",
         "easeDir": "Out",
-        "zoom": 1.1,
-        "mode": "stage"
+        "mode": "stage",
+        "zoom": 1.1
       }
     },
     {
@@ -447,8 +481,8 @@
         "duration": 8,
         "ease": "expo",
         "easeDir": "Out",
-        "zoom": 1,
-        "mode": "stage"
+        "mode": "stage",
+        "zoom": 1
       }
     },
     {
@@ -458,8 +492,8 @@
         "duration": 8,
         "ease": "expo",
         "easeDir": "Out",
-        "zoom": 0.8,
-        "mode": "stage"
+        "mode": "stage",
+        "zoom": 0.8
       }
     },
     {
@@ -475,9 +509,9 @@
       "e": "FocusCamera",
       "v": {
         "char": 0,
+        "duration": 128,
         "ease": "linear",
-        "x": 0,
-        "duration": 128
+        "x": 0
       }
     },
     {
@@ -495,8 +529,8 @@
         "duration": 30,
         "ease": "expo",
         "easeDir": "Out",
-        "zoom": 1.2,
-        "mode": "stage"
+        "mode": "stage",
+        "zoom": 1.2
       }
     },
     {
@@ -513,8 +547,8 @@
         "duration": 30,
         "ease": "expo",
         "easeDir": "Out",
-        "zoom": 1.4,
-        "mode": "stage"
+        "mode": "stage",
+        "zoom": 1.4
       }
     },
     {
@@ -524,8 +558,8 @@
         "duration": 30,
         "ease": "expo",
         "easeDir": "Out",
-        "zoom": 1.3,
-        "mode": "stage"
+        "mode": "stage",
+        "zoom": 1.3
       }
     },
     {
@@ -535,8 +569,8 @@
         "duration": 8,
         "ease": "expo",
         "easeDir": "Out",
-        "zoom": 1.2,
-        "mode": "stage"
+        "mode": "stage",
+        "zoom": 1.2
       }
     },
     {
@@ -546,8 +580,8 @@
         "duration": 8,
         "ease": "expo",
         "easeDir": "Out",
-        "zoom": 1,
-        "mode": "stage"
+        "mode": "stage",
+        "zoom": 1
       }
     },
     {
@@ -555,8 +589,8 @@
       "e": "FocusCamera",
       "v": {
         "char": 1,
-        "ease": "sine",
         "duration": 8,
+        "ease": "sine",
         "easeDir": "InOut"
       }
     },
@@ -579,9 +613,9 @@
       "e": "ZoomCamera",
       "v": {
         "ease": "cube",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1.2,
-        "easeDir": "Out"
+        "zoom": 1.2
       }
     },
     {
@@ -589,9 +623,9 @@
       "e": "ZoomCamera",
       "v": {
         "ease": "cube",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1,
-        "easeDir": "Out"
+        "zoom": 1
       }
     },
     {
@@ -612,11 +646,11 @@
       "t": 110625,
       "e": "FocusCamera",
       "v": {
-        "x": 50,
-        "y": 50,
         "char": 0,
         "ease": "expo",
-        "easeDir": "Out"
+        "easeDir": "Out",
+        "x": 50,
+        "y": 50
       }
     },
     {
@@ -644,1244 +678,5455 @@
       "t": 111000,
       "e": "RemnantsOverlay",
       "v": {
-        "endOpacity": 1,
-        "white": false,
-        "retroSteps": 5,
-        "startOpacity": 0,
-        "restartTween": false,
         "duration": 32,
-        "retro": false,
         "ease": "sine",
         "easeDir": "Out",
-        "hud": true
+        "endOpacity": 1,
+        "hud": true,
+        "restartTween": false,
+        "retro": false,
+        "retroSteps": 5,
+        "startOpacity": 0,
+        "white": false
       }
     }
   ],
   "notes": {
     "easy": [
-      { "t": 5625, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 6000, "d": 0, "k": "battle-dodge-remnants" },
-      { "t": 6000, "d": 7, "k": "noanim" },
-      { "t": 8625, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 9000, "d": 0, "k": "battle-attack-remnants" },
-      { "t": 12000, "d": 3, "l": 375 },
-      { "t": 12375, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 12750, "d": 0, "k": "battle-dodge-remnants" },
-      { "t": 12750, "d": 7, "k": "noanim" },
-      { "t": 13500, "d": 2, "l": 140.625 },
-      { "t": 13875, "d": 3, "l": 328.125 },
-      { "t": 14437.5, "d": 2 },
-      { "t": 14812.5, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 15000, "d": 0, "k": "battle-attack-remnants" },
-      { "t": 15375, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 15750, "d": 1, "k": "battle-dodge-remnants" },
-      { "t": 15750, "d": 7, "k": "noanim" },
-      { "t": 16500, "d": 2, "l": 234.375 },
-      { "t": 16875, "d": 1, "l": 328.125 },
-      { "t": 17250, "d": 2 },
-      { "t": 17625, "d": 3 },
-      { "t": 18000, "d": 2, "l": 328.125 },
-      { "t": 18000, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 18562.5, "d": 0, "k": "battle-dodge-remnants" },
-      { "t": 18562.5, "d": 7, "k": "noanim" },
-      { "t": 19125, "d": 3, "k": "battle-prepare-remnants" },
-      { "t": 19500, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 20250, "d": 3 },
-      { "t": 20250, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 20625, "d": 0, "k": "battle-dodge-remnants" },
-      { "t": 20625, "d": 7, "k": "noanim" },
-      { "t": 21000, "d": 3, "l": 187.5 },
-      { "t": 21562.5, "d": 2, "l": 515.625 },
-      { "t": 21750, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 22125, "d": 0, "k": "battle-dodge-remnants" },
-      { "t": 22125, "d": 7, "k": "noanim" },
-      { "t": 22500, "d": 3, "l": 187.5 },
-      { "t": 23062.5, "d": 2, "l": 500.000000000001 },
-      { "t": 23625, "d": 0, "k": "battle-prepare-remnants" },
-      { "t": 24000, "d": 6, "k": "noanim" },
-      { "t": 24000, "d": 1, "l": 843.75, "k": "battle-attack-remnants" },
-      { "t": 24375, "d": 4 },
-      { "t": 24750, "d": 6 },
-      { "t": 25125, "d": 4 },
-      { "t": 25500, "d": 5 },
-      { "t": 25875, "d": 6 },
-      { "t": 26250, "d": 7 },
-      { "t": 26625, "d": 5 },
-      { "t": 27000, "d": 2 },
-      { "t": 27375, "d": 3 },
-      { "t": 27750, "d": 2 },
-      { "t": 28125, "d": 3 },
-      { "t": 28523.4375, "d": 1 },
-      { "t": 28875, "d": 2 },
-      { "t": 29250, "d": 0 },
-      { "t": 29625, "d": 0 },
-      { "t": 30000, "d": 2 },
-      { "t": 30000, "d": 5 },
-      { "t": 30375, "d": 4 },
-      { "t": 30750, "d": 5 },
-      { "t": 31125, "d": 6 },
-      { "t": 31500, "d": 7 },
-      { "t": 31875, "d": 4, "l": 218.749999999998 },
-      { "t": 32250, "d": 5 },
-      { "t": 32437.5, "d": 6 },
-      { "t": 33000, "d": 7, "l": 328.125 },
-      { "t": 33000, "d": 0 },
-      { "t": 33375, "d": 3 },
-      { "t": 33750, "d": 1 },
-      { "t": 34125, "d": 3 },
-      { "t": 34500, "d": 2 },
-      { "t": 34875, "d": 0 },
-      { "t": 35062.5, "d": 3 },
-      { "t": 35250, "d": 1, "l": 218.749999999998 },
-      { "t": 35625, "d": 0 },
-      { "t": 35812.5, "d": 2, "l": 421.875 },
-      { "t": 36375, "d": 6 },
-      { "t": 36562.5, "d": 4, "k": "battle-prepare-remnants" },
-      { "t": 36750, "d": 1, "k": "battle-dodge-remnants" },
-      { "t": 36750, "d": 7, "k": "noanim" },
-      { "t": 37687.5, "d": 5 },
-      { "t": 37875, "d": 7 },
-      { "t": 38250, "d": 6 },
-      { "t": 38625, "d": 3, "k": "battle-prepare-remnants" },
-      { "t": 38625, "d": 4 },
-      { "t": 39000, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 39375, "d": 7 },
-      { "t": 39750, "d": 5 },
-      { "t": 40125, "d": 4, "l": 328.125 },
-      { "t": 40125, "d": 0, "l": 234.375 },
-      { "t": 40500, "d": 1, "l": 234.375 },
-      { "t": 40500, "d": 5, "l": 328.125 },
-      { "t": 40875, "d": 7, "l": 328.125 },
-      { "t": 40875, "d": 3, "l": 234.375 },
-      { "t": 41250, "d": 6 },
-      { "t": 41250, "d": 2 },
-      { "t": 42000, "d": 4, "l": 609.375 },
-      { "t": 42375, "d": 0 },
-      { "t": 42562.5, "d": 3, "k": "battle-prepare-remnants" },
-      { "t": 42750, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 43687.5, "d": 1 },
-      { "t": 43875, "d": 0 },
-      { "t": 44250, "d": 2 },
-      { "t": 44625, "d": 3 },
-      { "t": 44625, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 45000, "d": 1, "k": "battle-dodge-remnants" },
-      { "t": 45000, "d": 7, "k": "noanim" },
-      { "t": 45375, "d": 3 },
-      { "t": 45750, "d": 2 },
-      { "t": 46125, "d": 3 },
-      { "t": 46312.5, "d": 0, "k": "battle-prepare-remnants" },
-      { "t": 46500, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 47062.5, "d": 3 },
-      { "t": 47250, "d": 0 },
-      { "t": 47390.625, "d": 1 },
-      { "t": 47507.8125, "d": 3 },
-      { "t": 47625, "d": 2 },
-      { "t": 47882.8125, "d": 1 },
-      { "t": 48000, "d": 2, "l": 421.875 },
-      { "t": 48375, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 48750, "d": 3, "k": "battle-dodge-remnants" },
-      { "t": 48750, "d": 7, "k": "noanim" },
-      { "t": 49125, "d": 1 },
-      { "t": 49312.5, "d": 3 },
-      { "t": 49500, "d": 0 },
-      { "t": 49875, "d": 3, "k": "battle-prepare-remnants" },
-      { "t": 50250, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 51000, "d": 7 },
-      { "t": 51562.5, "d": 5 },
-      { "t": 51937.5, "d": 4 },
-      { "t": 52312.5, "d": 6, "k": "battle-pepare-remnants" },
-      { "t": 52500, "d": 0, "k": "battle-dodge-remnants" },
-      { "t": 52500, "d": 7, "k": "noanim" },
-      { "t": 52875, "d": 4 },
-      { "t": 53250, "d": 5 },
-      { "t": 53625, "d": 1, "l": 328.125, "k": "battle-pepare-remnants" },
-      { "t": 54000, "d": 3, "l": 328.125, "k": "battle-attack-remnants" },
-      { "t": 54000, "d": 4, "l": 328.125 },
-      { "t": 54375, "d": 7, "k": "battle-pepare-remnants" },
-      { "t": 54750, "d": 0, "l": 328.125, "k": "battle-dodge-remnants" },
-      { "t": 54750, "d": 5, "k": "noanim" },
-      { "t": 55125, "d": 2, "l": 890.625 },
-      { "t": 55125, "d": 5, "l": 515.625 },
-      { "t": 56062.5, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 56250, "d": 0, "k": "battle-attack-remnants" },
-      { "t": 56250, "d": 7 },
-      { "t": 56625, "d": 1, "l": 1078.125 },
-      { "t": 56625, "d": 5, "l": 1078.125 },
-      { "t": 58125, "d": 2 },
-      { "t": 58125, "d": 5 },
-      { "t": 58312.5, "d": 3 },
-      { "t": 58312.5, "d": 4, "k": "battle-prepare-remnants" },
-      { "t": 58500, "d": 1, "k": "battle-dodge-remnants" },
-      { "t": 58500, "d": 6, "k": "noanim" },
-      { "t": 58875, "d": 7 },
-      { "t": 58875, "d": 0, "k": "battle-prepare-remnants" },
-      { "t": 59062.5, "d": 2, "l": 515.625, "k": "battle-attack-remnants" },
-      { "t": 59062.5, "d": 5, "l": 515.625 },
-      { "t": 60000, "d": 6, "l": 1265.625 },
-      { "t": 60000, "d": 0, "l": 515.625 },
-      { "t": 60750, "d": 2, "k": "battle-prepare-remnants" },
-      { "t": 61125, "d": 1, "k": "battle-attack-remnants" },
-      { "t": 61875, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 61875, "d": 0 },
-      { "t": 62250, "d": 2, "k": "battle-dodge-remnants" },
-      { "t": 62250, "d": 7, "k": "noanim" },
-      { "t": 62625, "d": 3 },
-      { "t": 62812.5, "d": 1, "l": 843.75 },
-      { "t": 63187.5, "d": 4 },
-      { "t": 63375, "d": 7 },
-      { "t": 63750, "d": 6 },
-      { "t": 64148.4375, "d": 4 },
-      { "t": 64687.5, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 64687.5, "d": 6 },
-      { "t": 64875, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 64875, "d": 5 },
-      { "t": 65250, "d": 6, "l": 218.749999999993 },
-      { "t": 65625, "d": 4, "l": 218.750000000004 },
-      { "t": 66000, "d": 6, "l": 328.125 },
-      { "t": 66562.5, "d": 6, "l": 328.125 },
-      { "t": 67125, "d": 7, "k": "battle-prepare-remnants" },
-      { "t": 67312.5, "d": 2, "k": "battle-dodge-remnants" },
-      { "t": 67312.5, "d": 4, "l": 328.125, "k": "noanim" },
-      { "t": 68062.5, "d": 7, "l": 328.125 },
-      { "t": 68625, "d": 4, "l": 328.125 },
-      { "t": 69187.5, "d": 6, "l": 421.875 },
-      { "t": 69750, "d": 5, "l": 234.375 },
-      { "t": 70125, "d": 7, "l": 234.375 },
-      { "t": 70687.5, "d": 6, "l": 421.875 },
-      { "t": 71250, "d": 5, "l": 234.375 },
-      { "t": 71625, "d": 6, "l": 234.375 },
-      { "t": 71625, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 72000, "d": 5 },
-      { "t": 72000, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 72375, "d": 7, "l": 312.500000000004 },
-      { "t": 72937.5, "d": 5, "l": 890.625 },
-      { "t": 73500, "d": 0, "l": 328.125 },
-      { "t": 73875, "d": 1, "l": 328.125 },
-      { "t": 73875, "d": 7, "l": 234.375, "k": "battle-prepare-remnants" },
-      { "t": 74250, "d": 6, "l": 218.749999999993, "k": "noanim" },
-      { "t": 74250, "d": 2, "l": 328.125, "k": "battle-dodge-remnants" },
-      { "t": 74625, "d": 5, "l": 218.749999999993 },
-      { "t": 74625, "d": 3, "l": 406.250000000004 },
-      { "t": 75000, "d": 6, "l": 515.625 },
-      { "t": 75187.5, "d": 3 },
-      { "t": 75562.5, "d": 4, "l": 875.000000000004 },
-      { "t": 75562.5, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 75750, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 76125, "d": 3 },
-      { "t": 76687.5, "d": 3 },
-      { "t": 76875, "d": 6, "k": "battle-prepare-remnants" },
-      { "t": 77062.5, "d": 1 },
-      { "t": 77250, "d": 2, "k": "battle-dodge-remnants" },
-      { "t": 77250, "d": 7, "k": "noanim" },
-      { "t": 77625, "d": 3 },
-      { "t": 77625, "d": 5, "l": 328.125 },
-      { "t": 78000, "d": 3 },
-      { "t": 78000, "d": 4, "l": 1062.49999999999 },
-      { "t": 78187.5, "d": 1 },
-      { "t": 78375, "d": 0 },
-      { "t": 78562.5, "d": 1, "k": "battle-dodge-remnants" },
+      {
+        "t": 5625,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 6000,
+        "d": 0,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 6000,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 8625,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 9000,
+        "d": 0,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 12000,
+        "d": 3,
+        "l": 375
+      },
+      {
+        "t": 12375,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 12750,
+        "d": 0,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 12750,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 13500,
+        "d": 2,
+        "l": 140.625
+      },
+      {
+        "t": 13875,
+        "d": 3,
+        "l": 328.125
+      },
+      {
+        "t": 14437.5,
+        "d": 2
+      },
+      {
+        "t": 14812.5,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 15000,
+        "d": 0,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 15375,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 15750,
+        "d": 1,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 15750,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 16500,
+        "d": 2,
+        "l": 234.375
+      },
+      {
+        "t": 16875,
+        "d": 1,
+        "l": 328.125
+      },
+      {
+        "t": 17250,
+        "d": 2
+      },
+      {
+        "t": 17625,
+        "d": 3
+      },
+      {
+        "t": 18000,
+        "d": 2,
+        "l": 328.125
+      },
+      {
+        "t": 18000,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 18562.5,
+        "d": 0,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 18562.5,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 19125,
+        "d": 3,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 19500,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 20250,
+        "d": 3
+      },
+      {
+        "t": 20250,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 20625,
+        "d": 0,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 20625,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 21000,
+        "d": 3,
+        "l": 187.5
+      },
+      {
+        "t": 21562.5,
+        "d": 2,
+        "l": 515.625
+      },
+      {
+        "t": 21750,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 22125,
+        "d": 0,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 22125,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 22500,
+        "d": 3,
+        "l": 187.5
+      },
+      {
+        "t": 23062.5,
+        "d": 2,
+        "l": 500.000000000001
+      },
+      {
+        "t": 23625,
+        "d": 0,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 24000,
+        "d": 6,
+        "k": "noanim"
+      },
+      {
+        "t": 24000,
+        "d": 1,
+        "l": 843.75,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 24375,
+        "d": 4
+      },
+      {
+        "t": 24750,
+        "d": 6
+      },
+      {
+        "t": 25125,
+        "d": 4
+      },
+      {
+        "t": 25500,
+        "d": 5
+      },
+      {
+        "t": 25875,
+        "d": 6
+      },
+      {
+        "t": 26250,
+        "d": 7
+      },
+      {
+        "t": 26625,
+        "d": 5
+      },
+      {
+        "t": 27000,
+        "d": 2
+      },
+      {
+        "t": 27375,
+        "d": 3
+      },
+      {
+        "t": 27750,
+        "d": 2
+      },
+      {
+        "t": 28125,
+        "d": 3
+      },
+      {
+        "t": 28523.4375,
+        "d": 1
+      },
+      {
+        "t": 28875,
+        "d": 2
+      },
+      {
+        "t": 29250,
+        "d": 0
+      },
+      {
+        "t": 29625,
+        "d": 0
+      },
+      {
+        "t": 30000,
+        "d": 2
+      },
+      {
+        "t": 30000,
+        "d": 5
+      },
+      {
+        "t": 30375,
+        "d": 4
+      },
+      {
+        "t": 30750,
+        "d": 5
+      },
+      {
+        "t": 31125,
+        "d": 6
+      },
+      {
+        "t": 31500,
+        "d": 7
+      },
+      {
+        "t": 31875,
+        "d": 4,
+        "l": 218.749999999998
+      },
+      {
+        "t": 32250,
+        "d": 5
+      },
+      {
+        "t": 32437.5,
+        "d": 6
+      },
+      {
+        "t": 33000,
+        "d": 7,
+        "l": 328.125
+      },
+      {
+        "t": 33000,
+        "d": 0
+      },
+      {
+        "t": 33375,
+        "d": 3
+      },
+      {
+        "t": 33750,
+        "d": 1
+      },
+      {
+        "t": 34125,
+        "d": 3
+      },
+      {
+        "t": 34500,
+        "d": 2
+      },
+      {
+        "t": 34875,
+        "d": 0
+      },
+      {
+        "t": 35062.5,
+        "d": 3
+      },
+      {
+        "t": 35250,
+        "d": 1,
+        "l": 218.749999999998
+      },
+      {
+        "t": 35625,
+        "d": 0
+      },
+      {
+        "t": 35812.5,
+        "d": 2,
+        "l": 421.875
+      },
+      {
+        "t": 36375,
+        "d": 6
+      },
+      {
+        "t": 36562.5,
+        "d": 4,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 36750,
+        "d": 1,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 36750,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 37687.5,
+        "d": 5
+      },
+      {
+        "t": 37875,
+        "d": 7
+      },
+      {
+        "t": 38250,
+        "d": 6
+      },
+      {
+        "t": 38625,
+        "d": 3,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 38625,
+        "d": 4
+      },
+      {
+        "t": 39000,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 39375,
+        "d": 7
+      },
+      {
+        "t": 39750,
+        "d": 5
+      },
+      {
+        "t": 40125,
+        "d": 4,
+        "l": 328.125
+      },
+      {
+        "t": 40125,
+        "d": 0,
+        "l": 234.375
+      },
+      {
+        "t": 40500,
+        "d": 1,
+        "l": 234.375
+      },
+      {
+        "t": 40500,
+        "d": 5,
+        "l": 328.125
+      },
+      {
+        "t": 40875,
+        "d": 7,
+        "l": 328.125
+      },
+      {
+        "t": 40875,
+        "d": 3,
+        "l": 234.375
+      },
+      {
+        "t": 41250,
+        "d": 6
+      },
+      {
+        "t": 41250,
+        "d": 2
+      },
+      {
+        "t": 42000,
+        "d": 4,
+        "l": 609.375
+      },
+      {
+        "t": 42375,
+        "d": 0
+      },
+      {
+        "t": 42562.5,
+        "d": 3,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 42750,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 43687.5,
+        "d": 1
+      },
+      {
+        "t": 43875,
+        "d": 0
+      },
+      {
+        "t": 44250,
+        "d": 2
+      },
+      {
+        "t": 44625,
+        "d": 3
+      },
+      {
+        "t": 44625,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 45000,
+        "d": 1,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 45000,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 45375,
+        "d": 3
+      },
+      {
+        "t": 45750,
+        "d": 2
+      },
+      {
+        "t": 46125,
+        "d": 3
+      },
+      {
+        "t": 46312.5,
+        "d": 0,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 46500,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 47062.5,
+        "d": 3
+      },
+      {
+        "t": 47250,
+        "d": 0
+      },
+      {
+        "t": 47390.625,
+        "d": 1
+      },
+      {
+        "t": 47507.8125,
+        "d": 3
+      },
+      {
+        "t": 47625,
+        "d": 2
+      },
+      {
+        "t": 47882.8125,
+        "d": 1
+      },
+      {
+        "t": 48000,
+        "d": 2,
+        "l": 421.875
+      },
+      {
+        "t": 48375,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 48750,
+        "d": 3,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 48750,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 49125,
+        "d": 1
+      },
+      {
+        "t": 49312.5,
+        "d": 3
+      },
+      {
+        "t": 49500,
+        "d": 0
+      },
+      {
+        "t": 49875,
+        "d": 3,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 50250,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 51000,
+        "d": 7
+      },
+      {
+        "t": 51562.5,
+        "d": 5
+      },
+      {
+        "t": 51937.5,
+        "d": 4
+      },
+      {
+        "t": 52312.5,
+        "d": 6,
+        "k": "battle-pepare-remnants"
+      },
+      {
+        "t": 52500,
+        "d": 0,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 52500,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 52875,
+        "d": 4
+      },
+      {
+        "t": 53250,
+        "d": 5
+      },
+      {
+        "t": 53625,
+        "d": 1,
+        "l": 328.125,
+        "k": "battle-pepare-remnants"
+      },
+      {
+        "t": 54000,
+        "d": 3,
+        "l": 328.125,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 54000,
+        "d": 4,
+        "l": 328.125
+      },
+      {
+        "t": 54375,
+        "d": 7,
+        "k": "battle-pepare-remnants"
+      },
+      {
+        "t": 54750,
+        "d": 0,
+        "l": 328.125,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 54750,
+        "d": 5,
+        "k": "noanim"
+      },
+      {
+        "t": 55125,
+        "d": 2,
+        "l": 890.625
+      },
+      {
+        "t": 55125,
+        "d": 5,
+        "l": 515.625
+      },
+      {
+        "t": 56062.5,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 56250,
+        "d": 0,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 56250,
+        "d": 7
+      },
+      {
+        "t": 56625,
+        "d": 1,
+        "l": 1078.125
+      },
+      {
+        "t": 56625,
+        "d": 5,
+        "l": 1078.125
+      },
+      {
+        "t": 58125,
+        "d": 2
+      },
+      {
+        "t": 58125,
+        "d": 5
+      },
+      {
+        "t": 58312.5,
+        "d": 3
+      },
+      {
+        "t": 58312.5,
+        "d": 4,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 58500,
+        "d": 1,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 58500,
+        "d": 6,
+        "k": "noanim"
+      },
+      {
+        "t": 58875,
+        "d": 7
+      },
+      {
+        "t": 58875,
+        "d": 0,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 59062.5,
+        "d": 2,
+        "l": 515.625,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 59062.5,
+        "d": 5,
+        "l": 515.625
+      },
+      {
+        "t": 60000,
+        "d": 6,
+        "l": 1265.625
+      },
+      {
+        "t": 60000,
+        "d": 0,
+        "l": 515.625
+      },
+      {
+        "t": 60750,
+        "d": 2,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 61125,
+        "d": 1,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 61875,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 61875,
+        "d": 0
+      },
+      {
+        "t": 62250,
+        "d": 2,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 62250,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 62625,
+        "d": 3
+      },
+      {
+        "t": 62812.5,
+        "d": 1,
+        "l": 843.75
+      },
+      {
+        "t": 63187.5,
+        "d": 4
+      },
+      {
+        "t": 63375,
+        "d": 7
+      },
+      {
+        "t": 63750,
+        "d": 6
+      },
+      {
+        "t": 64148.4375,
+        "d": 4
+      },
+      {
+        "t": 64687.5,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 64687.5,
+        "d": 6
+      },
+      {
+        "t": 64875,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 64875,
+        "d": 5
+      },
+      {
+        "t": 65250,
+        "d": 6,
+        "l": 218.749999999993
+      },
+      {
+        "t": 65625,
+        "d": 4,
+        "l": 218.750000000004
+      },
+      {
+        "t": 66000,
+        "d": 6,
+        "l": 328.125
+      },
+      {
+        "t": 66562.5,
+        "d": 6,
+        "l": 328.125
+      },
+      {
+        "t": 67125,
+        "d": 7,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 67312.5,
+        "d": 2,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 67312.5,
+        "d": 4,
+        "l": 328.125,
+        "k": "noanim"
+      },
+      {
+        "t": 68062.5,
+        "d": 7,
+        "l": 328.125
+      },
+      {
+        "t": 68625,
+        "d": 4,
+        "l": 328.125
+      },
+      {
+        "t": 69187.5,
+        "d": 6,
+        "l": 421.875
+      },
+      {
+        "t": 69750,
+        "d": 5,
+        "l": 234.375
+      },
+      {
+        "t": 70125,
+        "d": 7,
+        "l": 234.375
+      },
+      {
+        "t": 70687.5,
+        "d": 6,
+        "l": 421.875
+      },
+      {
+        "t": 71250,
+        "d": 5,
+        "l": 234.375
+      },
+      {
+        "t": 71625,
+        "d": 6,
+        "l": 234.375
+      },
+      {
+        "t": 71625,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 72000,
+        "d": 5
+      },
+      {
+        "t": 72000,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 72375,
+        "d": 7,
+        "l": 312.500000000004
+      },
+      {
+        "t": 72937.5,
+        "d": 5,
+        "l": 890.625
+      },
+      {
+        "t": 73500,
+        "d": 0,
+        "l": 328.125
+      },
+      {
+        "t": 73875,
+        "d": 1,
+        "l": 328.125
+      },
+      {
+        "t": 73875,
+        "d": 7,
+        "l": 234.375,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 74250,
+        "d": 6,
+        "l": 218.749999999993,
+        "k": "noanim"
+      },
+      {
+        "t": 74250,
+        "d": 2,
+        "l": 328.125,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 74625,
+        "d": 5,
+        "l": 218.749999999993
+      },
+      {
+        "t": 74625,
+        "d": 3,
+        "l": 406.250000000004
+      },
+      {
+        "t": 75000,
+        "d": 6,
+        "l": 515.625
+      },
+      {
+        "t": 75187.5,
+        "d": 3
+      },
+      {
+        "t": 75562.5,
+        "d": 4,
+        "l": 875.000000000004
+      },
+      {
+        "t": 75562.5,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 75750,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 76125,
+        "d": 3
+      },
+      {
+        "t": 76687.5,
+        "d": 3
+      },
+      {
+        "t": 76875,
+        "d": 6,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 77062.5,
+        "d": 1
+      },
+      {
+        "t": 77250,
+        "d": 2,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 77250,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 77625,
+        "d": 3
+      },
+      {
+        "t": 77625,
+        "d": 5,
+        "l": 328.125
+      },
+      {
+        "t": 78000,
+        "d": 3
+      },
+      {
+        "t": 78000,
+        "d": 4,
+        "l": 1062.49999999999
+      },
+      {
+        "t": 78187.5,
+        "d": 1
+      },
+      {
+        "t": 78375,
+        "d": 0
+      },
+      {
+        "t": 78562.5,
+        "d": 1,
+        "k": "battle-dodge-remnants"
+      },
       {
         "t": 78750,
         "d": 2,
         "l": 312.499999999993,
         "k": "battle-attack-remnants"
       },
-      { "t": 79312.5, "d": 3, "l": 328.125 },
-      { "t": 79500, "d": 7, "l": 328.125 },
-      { "t": 79875, "d": 1 },
-      { "t": 80062.5, "d": 7, "l": 328.125 },
-      { "t": 80250, "d": 0, "l": 328.125 },
-      { "t": 80625, "d": 6 },
-      { "t": 80812.5, "d": 1, "l": 328.125 },
-      { "t": 80812.5, "d": 4, "l": 515.625 },
-      { "t": 81375, "d": 0 },
-      { "t": 81562.5, "d": 3, "l": 140.625, "k": "battle-prepare-remnants" },
-      { "t": 81750, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 81937.5, "d": 6, "l": 328.125 },
-      { "t": 82125, "d": 0, "l": 218.749999999993 },
-      { "t": 82500, "d": 1 },
-      { "t": 82500, "d": 7 },
-      { "t": 82687.5, "d": 2 },
-      { "t": 82875, "d": 3 },
-      { "t": 82875, "d": 5 },
-      { "t": 83250, "d": 2 },
-      { "t": 83250, "d": 7 },
-      { "t": 83437.5, "d": 3, "l": 140.625, "k": "battle-prepare-remnants" },
+      {
+        "t": 79312.5,
+        "d": 3,
+        "l": 328.125
+      },
+      {
+        "t": 79500,
+        "d": 7,
+        "l": 328.125
+      },
+      {
+        "t": 79875,
+        "d": 1
+      },
+      {
+        "t": 80062.5,
+        "d": 7,
+        "l": 328.125
+      },
+      {
+        "t": 80250,
+        "d": 0,
+        "l": 328.125
+      },
+      {
+        "t": 80625,
+        "d": 6
+      },
+      {
+        "t": 80812.5,
+        "d": 1,
+        "l": 328.125
+      },
+      {
+        "t": 80812.5,
+        "d": 4,
+        "l": 515.625
+      },
+      {
+        "t": 81375,
+        "d": 0
+      },
+      {
+        "t": 81562.5,
+        "d": 3,
+        "l": 140.625,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 81750,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 81937.5,
+        "d": 6,
+        "l": 328.125
+      },
+      {
+        "t": 82125,
+        "d": 0,
+        "l": 218.749999999993
+      },
+      {
+        "t": 82500,
+        "d": 1
+      },
+      {
+        "t": 82500,
+        "d": 7
+      },
+      {
+        "t": 82687.5,
+        "d": 2
+      },
+      {
+        "t": 82875,
+        "d": 3
+      },
+      {
+        "t": 82875,
+        "d": 5
+      },
+      {
+        "t": 83250,
+        "d": 2
+      },
+      {
+        "t": 83250,
+        "d": 7
+      },
+      {
+        "t": 83437.5,
+        "d": 3,
+        "l": 140.625,
+        "k": "battle-prepare-remnants"
+      },
       {
         "t": 83625,
         "d": 2,
         "l": 312.512499999993,
         "k": "battle-attack-remnants"
       },
-      { "t": 83625, "d": 4 },
-      { "t": 83812.5, "d": 7, "l": 515.625 },
-      { "t": 84375.0125, "d": 2 },
-      { "t": 84750, "d": 0 },
-      { "t": 84937.5, "d": 3, "k": "battle-prepare-remnants" },
-      { "t": 85125, "d": 1, "k": "battle-attack-remnants" },
-      { "t": 85125, "d": 4 },
-      { "t": 85312.5, "d": 3 },
-      { "t": 85312.5, "d": 6, "l": 328.125 },
-      { "t": 85500, "d": 2, "l": 234.3875 },
-      { "t": 85875, "d": 0, "l": 234.3875 },
-      { "t": 85875, "d": 7 },
-      { "t": 86250, "d": 2 },
-      { "t": 86250, "d": 5 },
-      { "t": 86625, "d": 3, "l": 218.749999999993 },
-      { "t": 86625, "d": 4 },
-      { "t": 86812.5, "d": 7, "l": 796.875 },
-      { "t": 87000, "d": 0, "l": 328.125 },
-      { "t": 87375, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 87750, "d": 0, "k": "battle-attack-remnants" },
-      { "t": 88500, "d": 2, "l": 140.625 },
-      { "t": 88875, "d": 3, "l": 328.125 },
-      { "t": 89437.5, "d": 1 },
-      { "t": 89625, "d": 2, "l": 234.375 },
-      { "t": 90000, "d": 1, "l": 375 },
-      { "t": 90375, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 90750, "d": 2, "k": "battle-dodge-remnants" },
-      { "t": 90750, "d": 7, "k": "noanim" },
-      { "t": 91500, "d": 0, "l": 234.375 },
-      { "t": 91875, "d": 1, "l": 328.125 },
-      { "t": 92250, "d": 2 },
-      { "t": 92625, "d": 0, "k": "battle-prepare-remnants" },
-      { "t": 93000, "d": 2, "l": 328.125, "k": "battle-attack-remnants" },
-      { "t": 93562.5, "d": 1 },
-      { "t": 94312.5, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 94500, "d": 1, "k": "battle-dodge-remnants" },
-      { "t": 94500, "d": 7, "k": "noanim" },
-      { "t": 95250, "d": 0 },
-      { "t": 95625, "d": 3, "l": 234.375 },
-      { "t": 96000, "d": 1 },
-      { "t": 96562.5, "d": 2, "l": 515.625 },
-      { "t": 97125, "d": 3, "k": "battle-prepare-remnants" },
-      { "t": 97500, "d": 0, "l": 234.375, "k": "battle-attack-remnants" },
-      { "t": 98062.5, "d": 2, "l": 515.625 },
-      { "t": 98625, "d": 1, "l": 843.75 },
-      { "t": 99000, "d": 6 },
-      { "t": 99375, "d": 4 },
-      { "t": 99773.4375, "d": 6 },
-      { "t": 100125, "d": 4 },
-      { "t": 100500, "d": 5 },
-      { "t": 100875, "d": 4 },
-      { "t": 101250, "d": 6 },
-      { "t": 102000, "d": 2 },
-      { "t": 102375, "d": 0 },
-      { "t": 102375, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 102750, "d": 2, "l": 234.375, "k": "battle-dodge-remnants" },
-      { "t": 102750, "d": 7, "k": "noanim" },
-      { "t": 103125, "d": 3 },
-      { "t": 103500, "d": 1 },
-      { "t": 103875, "d": 3 },
-      { "t": 104250, "d": 2 },
-      { "t": 105000, "d": 5 },
-      { "t": 105375, "d": 4 },
-      { "t": 105750, "d": 5 },
-      { "t": 106125, "d": 6 },
-      { "t": 106500, "d": 5 },
-      { "t": 106875, "d": 4 },
-      { "t": 107250, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 107625, "d": 0, "k": "battle-dodge-remnants" },
-      { "t": 107625, "d": 7, "k": "noanim" },
-      { "t": 108000, "d": 1 },
-      { "t": 108375, "d": 3 },
-      { "t": 108750, "d": 1 },
-      { "t": 109125, "d": 2 },
-      { "t": 109500, "d": 1 },
-      { "t": 109875, "d": 0 },
-      { "t": 110250, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 110625, "d": 3, "l": 234.375, "k": "battle-attack-remnants" },
-      { "t": 111000, "d": 1, "l": 1453.125 },
-      { "t": 112125, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 112500, "d": 2, "k": "battle-dodge-remnants" },
-      { "t": 112500, "d": 7, "k": "noanim" }
+      {
+        "t": 83625,
+        "d": 4
+      },
+      {
+        "t": 83812.5,
+        "d": 7,
+        "l": 515.625
+      },
+      {
+        "t": 84375.0125,
+        "d": 2
+      },
+      {
+        "t": 84750,
+        "d": 0
+      },
+      {
+        "t": 84937.5,
+        "d": 3,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 85125,
+        "d": 1,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 85125,
+        "d": 4
+      },
+      {
+        "t": 85312.5,
+        "d": 3
+      },
+      {
+        "t": 85312.5,
+        "d": 6,
+        "l": 328.125
+      },
+      {
+        "t": 85500,
+        "d": 2,
+        "l": 234.3875
+      },
+      {
+        "t": 85875,
+        "d": 0,
+        "l": 234.3875
+      },
+      {
+        "t": 85875,
+        "d": 7
+      },
+      {
+        "t": 86250,
+        "d": 2
+      },
+      {
+        "t": 86250,
+        "d": 5
+      },
+      {
+        "t": 86625,
+        "d": 3,
+        "l": 218.749999999993
+      },
+      {
+        "t": 86625,
+        "d": 4
+      },
+      {
+        "t": 86812.5,
+        "d": 7,
+        "l": 796.875
+      },
+      {
+        "t": 87000,
+        "d": 0,
+        "l": 328.125
+      },
+      {
+        "t": 87375,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 87750,
+        "d": 0,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 88500,
+        "d": 2,
+        "l": 140.625
+      },
+      {
+        "t": 88875,
+        "d": 3,
+        "l": 328.125
+      },
+      {
+        "t": 89437.5,
+        "d": 1
+      },
+      {
+        "t": 89625,
+        "d": 2,
+        "l": 234.375
+      },
+      {
+        "t": 90000,
+        "d": 1,
+        "l": 375
+      },
+      {
+        "t": 90375,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 90750,
+        "d": 2,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 90750,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 91500,
+        "d": 0,
+        "l": 234.375
+      },
+      {
+        "t": 91875,
+        "d": 1,
+        "l": 328.125
+      },
+      {
+        "t": 92250,
+        "d": 2
+      },
+      {
+        "t": 92625,
+        "d": 0,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 93000,
+        "d": 2,
+        "l": 328.125,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 93562.5,
+        "d": 1
+      },
+      {
+        "t": 94312.5,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 94500,
+        "d": 1,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 94500,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 95250,
+        "d": 0
+      },
+      {
+        "t": 95625,
+        "d": 3,
+        "l": 234.375
+      },
+      {
+        "t": 96000,
+        "d": 1
+      },
+      {
+        "t": 96562.5,
+        "d": 2,
+        "l": 515.625
+      },
+      {
+        "t": 97125,
+        "d": 3,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 97500,
+        "d": 0,
+        "l": 234.375,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 98062.5,
+        "d": 2,
+        "l": 515.625
+      },
+      {
+        "t": 98625,
+        "d": 1,
+        "l": 843.75
+      },
+      {
+        "t": 99000,
+        "d": 6
+      },
+      {
+        "t": 99375,
+        "d": 4
+      },
+      {
+        "t": 99773.4375,
+        "d": 6
+      },
+      {
+        "t": 100125,
+        "d": 4
+      },
+      {
+        "t": 100500,
+        "d": 5
+      },
+      {
+        "t": 100875,
+        "d": 4
+      },
+      {
+        "t": 101250,
+        "d": 6
+      },
+      {
+        "t": 102000,
+        "d": 2
+      },
+      {
+        "t": 102375,
+        "d": 0
+      },
+      {
+        "t": 102375,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 102750,
+        "d": 2,
+        "l": 234.375,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 102750,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 103125,
+        "d": 3
+      },
+      {
+        "t": 103500,
+        "d": 1
+      },
+      {
+        "t": 103875,
+        "d": 3
+      },
+      {
+        "t": 104250,
+        "d": 2
+      },
+      {
+        "t": 105000,
+        "d": 5
+      },
+      {
+        "t": 105375,
+        "d": 4
+      },
+      {
+        "t": 105750,
+        "d": 5
+      },
+      {
+        "t": 106125,
+        "d": 6
+      },
+      {
+        "t": 106500,
+        "d": 5
+      },
+      {
+        "t": 106875,
+        "d": 4
+      },
+      {
+        "t": 107250,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 107625,
+        "d": 0,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 107625,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 108000,
+        "d": 1
+      },
+      {
+        "t": 108375,
+        "d": 3
+      },
+      {
+        "t": 108750,
+        "d": 1
+      },
+      {
+        "t": 109125,
+        "d": 2
+      },
+      {
+        "t": 109500,
+        "d": 1
+      },
+      {
+        "t": 109875,
+        "d": 0
+      },
+      {
+        "t": 110250,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 110625,
+        "d": 3,
+        "l": 234.375,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 111000,
+        "d": 1,
+        "l": 1453.125
+      },
+      {
+        "t": 112125,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 112500,
+        "d": 2,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 112500,
+        "d": 7,
+        "k": "noanim"
+      }
     ],
     "normal": [
-      { "t": 5625, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 6000, "d": 0, "k": "battle-dodge-remnants" },
-      { "t": 6000, "d": 7, "k": "noanim" },
-      { "t": 8625, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 9000, "d": 0, "k": "battle-attack-remnants" },
-      { "t": 12000, "d": 3, "l": 375 },
-      { "t": 12375, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 12750, "d": 0, "k": "battle-dodge-remnants" },
-      { "t": 12750, "d": 7, "k": "noanim" },
-      { "t": 13500, "d": 2, "l": 140.625 },
-      { "t": 13875, "d": 3, "l": 140.625 },
-      { "t": 14062.5, "d": 0, "l": 140.625 },
-      { "t": 14437.5, "d": 1 },
-      { "t": 14625, "d": 2 },
-      { "t": 14812.5, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 15000, "d": 0, "k": "battle-attack-remnants" },
-      { "t": 15375, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 15750, "d": 1, "k": "battle-dodge-remnants" },
-      { "t": 15750, "d": 7, "k": "noanim" },
-      { "t": 16500, "d": 2, "l": 234.375 },
-      { "t": 16875, "d": 1, "l": 328.125 },
-      { "t": 17250, "d": 2 },
-      { "t": 17625, "d": 3 },
-      { "t": 18000, "d": 2, "l": 328.125 },
-      { "t": 18000, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 18562.5, "d": 0, "k": "battle-dodge-remnants" },
-      { "t": 18562.5, "d": 7, "k": "noanim" },
-      { "t": 19125, "d": 3, "k": "battle-prepare-remnants" },
-      { "t": 19500, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 20250, "d": 3 },
-      { "t": 20250, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 20625, "d": 0, "k": "battle-dodge-remnants" },
-      { "t": 20625, "d": 7, "k": "noanim" },
-      { "t": 21000, "d": 3, "l": 187.5 },
-      { "t": 21562.5, "d": 2, "l": 515.625 },
-      { "t": 21750, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 22125, "d": 0, "k": "battle-dodge-remnants" },
-      { "t": 22125, "d": 7, "k": "noanim" },
-      { "t": 22500, "d": 3, "l": 187.5 },
-      { "t": 23062.5, "d": 2, "l": 500.000000000001 },
-      { "t": 23625, "d": 0, "k": "battle-prepare-remnants" },
-      { "t": 24000, "d": 6, "k": "noanim" },
-      { "t": 24000, "d": 1, "l": 843.75, "k": "battle-attack-remnants" },
-      { "t": 24375, "d": 4 },
-      { "t": 24562.5, "d": 7 },
-      { "t": 24750, "d": 6 },
-      { "t": 25125, "d": 4 },
-      { "t": 25312.5, "d": 7 },
-      { "t": 25500, "d": 5 },
-      { "t": 25875, "d": 6 },
-      { "t": 26062.5, "d": 4 },
-      { "t": 26250, "d": 7 },
-      { "t": 26625, "d": 5 },
-      { "t": 26812.5, "d": 4 },
-      { "t": 27000, "d": 2 },
-      { "t": 27375, "d": 3 },
-      { "t": 27562.5, "d": 0 },
-      { "t": 27750, "d": 2 },
-      { "t": 28125, "d": 3 },
-      { "t": 28312.5, "d": 0 },
-      { "t": 28523.4375, "d": 1 },
-      { "t": 28875, "d": 2 },
-      { "t": 29062.5, "d": 3 },
-      { "t": 29250, "d": 0 },
-      { "t": 29437.5, "d": 3 },
-      { "t": 29625, "d": 0 },
-      { "t": 29812.5, "d": 3 },
-      { "t": 30000, "d": 2 },
-      { "t": 30000, "d": 5, "l": 218.749999999998 },
-      { "t": 30375, "d": 4 },
-      { "t": 30562.5, "d": 7 },
-      { "t": 30750, "d": 5 },
-      { "t": 31125, "d": 6 },
-      { "t": 31500, "d": 7 },
-      { "t": 31875, "d": 4, "l": 218.749999999998 },
-      { "t": 32250, "d": 5 },
-      { "t": 32437.5, "d": 6 },
-      { "t": 33000, "d": 7, "l": 328.125 },
-      { "t": 33000, "d": 1 },
-      { "t": 33375, "d": 3 },
-      { "t": 33562.5, "d": 0 },
-      { "t": 33750, "d": 2 },
-      { "t": 34125, "d": 3 },
-      { "t": 34500, "d": 2 },
-      { "t": 34875, "d": 0 },
-      { "t": 35062.5, "d": 3 },
-      { "t": 35250, "d": 1, "l": 218.749999999998 },
-      { "t": 35625, "d": 0 },
-      { "t": 35812.5, "d": 2, "l": 421.875 },
-      { "t": 36375, "d": 6 },
-      { "t": 36562.5, "d": 4, "k": "battle-prepare-remnants" },
-      { "t": 36750, "d": 1, "k": "battle-dodge-remnants" },
-      { "t": 36750, "d": 7, "k": "noanim" },
-      { "t": 37687.5, "d": 5 },
-      { "t": 37875, "d": 7 },
-      { "t": 38250, "d": 6 },
-      { "t": 38625, "d": 4 },
-      { "t": 38625, "d": 3, "k": "battle-prepare-remnants" },
-      { "t": 39000, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 39375, "d": 7 },
-      { "t": 39750, "d": 5 },
-      { "t": 40125, "d": 4 },
-      { "t": 40125, "d": 0 },
-      { "t": 40312.5, "d": 7 },
-      { "t": 40312.5, "d": 3 },
-      { "t": 40500, "d": 4, "l": 328.125 },
-      { "t": 40500, "d": 1, "l": 234.375 },
-      { "t": 40875, "d": 6 },
-      { "t": 40875, "d": 0 },
-      { "t": 41062.5, "d": 7 },
-      { "t": 41062.5, "d": 1 },
-      { "t": 41250, "d": 2 },
-      { "t": 41250, "d": 6 },
-      { "t": 41625, "d": 5 },
-      { "t": 41812.5, "d": 3 },
-      { "t": 42000, "d": 4, "l": 609.375 },
-      { "t": 42375, "d": 0 },
-      { "t": 42562.5, "d": 3, "k": "battle-prepare-remnants" },
-      { "t": 42750, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 43687.5, "d": 1 },
-      { "t": 43875, "d": 0 },
-      { "t": 44250, "d": 2 },
-      { "t": 44625, "d": 3 },
-      { "t": 44625, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 45000, "d": 1, "k": "battle-dodge-remnants" },
-      { "t": 45000, "d": 7, "k": "noanim" },
-      { "t": 45375, "d": 3 },
-      { "t": 45750, "d": 2 },
-      { "t": 46125, "d": 3 },
-      { "t": 46312.5, "d": 0, "k": "battle-prepare-remnants" },
-      { "t": 46500, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 47062.5, "d": 3 },
-      { "t": 47250, "d": 0 },
-      { "t": 47390.625, "d": 2 },
-      { "t": 47625, "d": 0 },
-      { "t": 47765.625, "d": 3 },
-      { "t": 47882.8125, "d": 1 },
-      { "t": 48000, "d": 2, "l": 421.875 },
-      { "t": 48375, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 48750, "d": 3, "k": "battle-dodge-remnants" },
-      { "t": 48750, "d": 7, "k": "noanim" },
-      { "t": 49125, "d": 1 },
-      { "t": 49312.5, "d": 3 },
-      { "t": 49500, "d": 0 },
-      { "t": 49875, "d": 3, "k": "battle-prepare-remnants" },
-      { "t": 50250, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 51000, "d": 7 },
-      { "t": 51375, "d": 4 },
-      { "t": 51562.5, "d": 5 },
-      { "t": 51937.5, "d": 4 },
-      { "t": 52125, "d": 7 },
-      { "t": 52312.5, "d": 6, "k": "battle-pepare-remnants" },
-      { "t": 52500, "d": 0, "k": "battle-dodge-remnants" },
-      { "t": 52500, "d": 7, "k": "noanim" },
-      { "t": 52875, "d": 4 },
-      { "t": 53250, "d": 5 },
-      { "t": 53625, "d": 1, "l": 328.125, "k": "battle-pepare-remnants" },
-      { "t": 54000, "d": 3, "l": 328.125, "k": "battle-attack-remnants" },
-      { "t": 54000, "d": 4, "l": 328.125 },
-      { "t": 54375, "d": 7, "k": "battle-pepare-remnants" },
-      { "t": 54750, "d": 0, "l": 234.375, "k": "battle-dodge-remnants" },
-      { "t": 54750, "d": 5, "k": "noanim" },
-      { "t": 55031.25, "d": 3, "l": 46.875 },
-      { "t": 55125, "d": 2, "l": 890.625 },
-      { "t": 55125, "d": 5, "l": 515.625 },
-      { "t": 56062.5, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 56250, "d": 0, "k": "battle-attack-remnants" },
-      { "t": 56250, "d": 7 },
-      { "t": 56625, "d": 3, "l": 140.625 },
-      { "t": 56625, "d": 4, "l": 140.625 },
-      { "t": 56812.5, "d": 2, "l": 140.625 },
-      { "t": 56812.5, "d": 5, "l": 140.625 },
-      { "t": 57000, "d": 1, "l": 703.125 },
-      { "t": 57000, "d": 6, "l": 703.125 },
-      { "t": 58125, "d": 2 },
-      { "t": 58125, "d": 5 },
-      { "t": 58312.5, "d": 3 },
-      { "t": 58312.5, "d": 4, "k": "battle-prepare-remnants" },
-      { "t": 58500, "d": 1, "k": "battle-dodge-remnants" },
-      { "t": 58500, "d": 6, "k": "noanim" },
-      { "t": 58875, "d": 7 },
-      { "t": 58875, "d": 0, "k": "battle-prepare-remnants" },
-      { "t": 59062.5, "d": 2, "l": 515.625, "k": "battle-attack-remnants" },
-      { "t": 59062.5, "d": 5, "l": 515.625 },
-      { "t": 60000, "d": 6, "l": 1265.625 },
-      { "t": 60000, "d": 0, "l": 515.625 },
-      { "t": 60750, "d": 2, "k": "battle-prepare-remnants" },
-      { "t": 61125, "d": 1, "k": "battle-attack-remnants" },
-      { "t": 61687.5, "d": 0 },
-      { "t": 61875, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 61875, "d": 3 },
-      { "t": 62062.5, "d": 0 },
-      { "t": 62250, "d": 2, "k": "battle-dodge-remnants" },
-      { "t": 62250, "d": 7, "k": "noanim" },
-      { "t": 62625, "d": 3 },
-      { "t": 62812.5, "d": 1, "l": 140.625 },
-      { "t": 63000, "d": 0, "l": 656.25 },
-      { "t": 63187.5, "d": 4 },
-      { "t": 63375, "d": 7 },
-      { "t": 63750, "d": 7 },
-      { "t": 63937.5, "d": 6 },
-      { "t": 64148.4375, "d": 4 },
-      { "t": 64687.5, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 64687.5, "d": 6 },
-      { "t": 64875, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 64875, "d": 5 },
-      { "t": 65062.5, "d": 7 },
-      { "t": 65250, "d": 6, "l": 218.749999999993 },
-      { "t": 65625, "d": 4 },
-      { "t": 65812.5, "d": 7 },
-      { "t": 66000, "d": 6, "l": 328.125 },
-      { "t": 66375, "d": 5 },
-      { "t": 66562.5, "d": 6, "l": 328.125 },
-      { "t": 66937.5, "d": 5 },
-      { "t": 67125, "d": 7, "l": 140.625, "k": "battle-prepare-remnants" },
-      { "t": 67312.5, "d": 2, "k": "battle-dodge-remnants" },
-      { "t": 67312.5, "d": 4, "l": 328.125, "k": "noanim" },
-      { "t": 67687.5, "d": 6 },
-      { "t": 68062.5, "d": 7, "l": 328.125 },
-      { "t": 68625, "d": 4, "l": 234.375 },
-      { "t": 68906.25, "d": 7, "l": 46.875 },
-      { "t": 69187.5, "d": 6, "l": 406.250000000004 },
-      { "t": 69750, "d": 5 },
-      { "t": 69937.5, "d": 4, "l": 23.4375 },
-      { "t": 70125, "d": 7, "l": 218.750000000004 },
-      { "t": 70687.5, "d": 6, "l": 406.250000000004 },
-      { "t": 71250, "d": 5 },
-      { "t": 71437.5, "d": 4 },
-      { "t": 71625, "d": 6, "l": 218.750000000004 },
-      { "t": 71625, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 72000, "d": 5 },
-      { "t": 72000, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 72375, "d": 7 },
-      { "t": 72562.5, "d": 6 },
-      { "t": 72937.5, "d": 4, "l": 328.125 },
-      { "t": 73312.5, "d": 5, "l": 515.625 },
-      { "t": 73500, "d": 0 },
-      { "t": 73687.5, "d": 1 },
-      { "t": 73875, "d": 4 },
-      { "t": 73875, "d": 2 },
-      { "t": 74062.5, "d": 3 },
-      { "t": 74062.5, "d": 7, "k": "battle-prepare-remnants" },
-      { "t": 74250, "d": 2, "k": "battle-dodge-remnants" },
-      { "t": 74250, "d": 6, "k": "noanim" },
-      { "t": 74625, "d": 5 },
-      { "t": 74625, "d": 1 },
-      { "t": 74812.5, "d": 7 },
-      { "t": 74812.5, "d": 3 },
-      { "t": 75000, "d": 6, "l": 515.625 },
-      { "t": 75187.5, "d": 3 },
-      { "t": 75375, "d": 2 },
-      { "t": 75562.5, "d": 4, "l": 875.000000000004 },
-      { "t": 75562.5, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 75750, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 76125, "d": 3 },
-      { "t": 76687.5, "d": 3 },
-      { "t": 76875, "d": 2 },
-      { "t": 76875, "d": 6, "k": "battle-prepare-remnants" },
-      { "t": 77062.5, "d": 1 },
-      { "t": 77250, "d": 2, "k": "battle-dodge-remnants" },
-      { "t": 77250, "d": 7, "k": "noanim" },
-      { "t": 77625, "d": 3 },
-      { "t": 77625, "d": 5, "l": 328.125 },
-      { "t": 78000, "d": 3 },
-      { "t": 78000, "d": 4, "l": 890.625 },
-      { "t": 78187.5, "d": 1 },
-      { "t": 78281.25, "d": 0 },
-      { "t": 78562.5, "d": 1, "k": "battle-dodge-remnants" },
-      { "t": 78750, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 78937.5, "d": 3 },
-      { "t": 78937.5, "d": 7, "l": 125.000000000004 },
-      { "t": 79312.5, "d": 2, "l": 328.125 },
-      { "t": 79312.5, "d": 5 },
-      { "t": 79500, "d": 7, "l": 328.125 },
-      { "t": 79875, "d": 1 },
-      { "t": 79875, "d": 5 },
-      { "t": 80062.5, "d": 7, "l": 328.125 },
-      { "t": 80250, "d": 0, "l": 140.625 },
-      { "t": 80437.5, "d": 2, "l": 140.625 },
-      { "t": 80437.5, "d": 5 },
-      { "t": 80625, "d": 6 },
-      { "t": 80812.5, "d": 1, "l": 328.125 },
-      { "t": 80812.5, "d": 4, "l": 328.125 },
-      { "t": 81187.5, "d": 7, "l": 46.875 },
-      { "t": 81281.25, "d": 6, "l": 46.875 },
-      { "t": 81375, "d": 0 },
-      { "t": 81562.5, "d": 3, "l": 140.625, "k": "battle-prepare-remnants" },
-      { "t": 81750, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 81937.5, "d": 3 },
-      { "t": 81937.5, "d": 6, "l": 328.125 },
-      { "t": 82125, "d": 0, "l": 249.999999999996 },
-      { "t": 82500, "d": 1 },
-      { "t": 82500, "d": 7 },
-      { "t": 82593.75, "d": 2 },
-      { "t": 82875, "d": 3 },
-      { "t": 82875, "d": 5 },
-      { "t": 83062.5, "d": 0 },
-      { "t": 83250, "d": 2 },
-      { "t": 83250, "d": 7 },
-      { "t": 83437.5, "d": 3, "l": 140.625, "k": "battle-prepare-remnants" },
+      {
+        "t": 5625,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 6000,
+        "d": 0,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 6000,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 8625,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 9000,
+        "d": 0,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 12000,
+        "d": 3,
+        "l": 375
+      },
+      {
+        "t": 12375,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 12750,
+        "d": 0,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 12750,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 13500,
+        "d": 2,
+        "l": 140.625
+      },
+      {
+        "t": 13875,
+        "d": 3,
+        "l": 140.625
+      },
+      {
+        "t": 14062.5,
+        "d": 0,
+        "l": 140.625
+      },
+      {
+        "t": 14437.5,
+        "d": 1
+      },
+      {
+        "t": 14625,
+        "d": 2
+      },
+      {
+        "t": 14812.5,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 15000,
+        "d": 0,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 15375,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 15750,
+        "d": 1,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 15750,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 16500,
+        "d": 2,
+        "l": 234.375
+      },
+      {
+        "t": 16875,
+        "d": 1,
+        "l": 328.125
+      },
+      {
+        "t": 17250,
+        "d": 2
+      },
+      {
+        "t": 17625,
+        "d": 3
+      },
+      {
+        "t": 18000,
+        "d": 2,
+        "l": 328.125
+      },
+      {
+        "t": 18000,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 18562.5,
+        "d": 0,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 18562.5,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 19125,
+        "d": 3,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 19500,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 20250,
+        "d": 3
+      },
+      {
+        "t": 20250,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 20625,
+        "d": 0,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 20625,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 21000,
+        "d": 3,
+        "l": 187.5
+      },
+      {
+        "t": 21562.5,
+        "d": 2,
+        "l": 515.625
+      },
+      {
+        "t": 21750,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 22125,
+        "d": 0,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 22125,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 22500,
+        "d": 3,
+        "l": 187.5
+      },
+      {
+        "t": 23062.5,
+        "d": 2,
+        "l": 500.000000000001
+      },
+      {
+        "t": 23625,
+        "d": 0,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 24000,
+        "d": 6,
+        "k": "noanim"
+      },
+      {
+        "t": 24000,
+        "d": 1,
+        "l": 843.75,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 24375,
+        "d": 4
+      },
+      {
+        "t": 24562.5,
+        "d": 7
+      },
+      {
+        "t": 24750,
+        "d": 6
+      },
+      {
+        "t": 25125,
+        "d": 4
+      },
+      {
+        "t": 25312.5,
+        "d": 7
+      },
+      {
+        "t": 25500,
+        "d": 5
+      },
+      {
+        "t": 25875,
+        "d": 6
+      },
+      {
+        "t": 26062.5,
+        "d": 4
+      },
+      {
+        "t": 26250,
+        "d": 7
+      },
+      {
+        "t": 26625,
+        "d": 5
+      },
+      {
+        "t": 26812.5,
+        "d": 4
+      },
+      {
+        "t": 27000,
+        "d": 2
+      },
+      {
+        "t": 27375,
+        "d": 3
+      },
+      {
+        "t": 27562.5,
+        "d": 0
+      },
+      {
+        "t": 27750,
+        "d": 2
+      },
+      {
+        "t": 28125,
+        "d": 3
+      },
+      {
+        "t": 28312.5,
+        "d": 0
+      },
+      {
+        "t": 28523.4375,
+        "d": 1
+      },
+      {
+        "t": 28875,
+        "d": 2
+      },
+      {
+        "t": 29062.5,
+        "d": 3
+      },
+      {
+        "t": 29250,
+        "d": 0
+      },
+      {
+        "t": 29437.5,
+        "d": 3
+      },
+      {
+        "t": 29625,
+        "d": 0
+      },
+      {
+        "t": 29812.5,
+        "d": 3
+      },
+      {
+        "t": 30000,
+        "d": 2
+      },
+      {
+        "t": 30000,
+        "d": 5,
+        "l": 218.749999999998
+      },
+      {
+        "t": 30375,
+        "d": 4
+      },
+      {
+        "t": 30562.5,
+        "d": 7
+      },
+      {
+        "t": 30750,
+        "d": 5
+      },
+      {
+        "t": 31125,
+        "d": 6
+      },
+      {
+        "t": 31500,
+        "d": 7
+      },
+      {
+        "t": 31875,
+        "d": 4,
+        "l": 218.749999999998
+      },
+      {
+        "t": 32250,
+        "d": 5
+      },
+      {
+        "t": 32437.5,
+        "d": 6
+      },
+      {
+        "t": 33000,
+        "d": 7,
+        "l": 328.125
+      },
+      {
+        "t": 33000,
+        "d": 1
+      },
+      {
+        "t": 33375,
+        "d": 3
+      },
+      {
+        "t": 33562.5,
+        "d": 0
+      },
+      {
+        "t": 33750,
+        "d": 2
+      },
+      {
+        "t": 34125,
+        "d": 3
+      },
+      {
+        "t": 34500,
+        "d": 2
+      },
+      {
+        "t": 34875,
+        "d": 0
+      },
+      {
+        "t": 35062.5,
+        "d": 3
+      },
+      {
+        "t": 35250,
+        "d": 1,
+        "l": 218.749999999998
+      },
+      {
+        "t": 35625,
+        "d": 0
+      },
+      {
+        "t": 35812.5,
+        "d": 2,
+        "l": 421.875
+      },
+      {
+        "t": 36375,
+        "d": 6
+      },
+      {
+        "t": 36562.5,
+        "d": 4,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 36750,
+        "d": 1,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 36750,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 37687.5,
+        "d": 5
+      },
+      {
+        "t": 37875,
+        "d": 7
+      },
+      {
+        "t": 38250,
+        "d": 6
+      },
+      {
+        "t": 38625,
+        "d": 4
+      },
+      {
+        "t": 38625,
+        "d": 3,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 39000,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 39375,
+        "d": 7
+      },
+      {
+        "t": 39750,
+        "d": 5
+      },
+      {
+        "t": 40125,
+        "d": 4
+      },
+      {
+        "t": 40125,
+        "d": 0
+      },
+      {
+        "t": 40312.5,
+        "d": 7
+      },
+      {
+        "t": 40312.5,
+        "d": 3
+      },
+      {
+        "t": 40500,
+        "d": 4,
+        "l": 328.125
+      },
+      {
+        "t": 40500,
+        "d": 1,
+        "l": 234.375
+      },
+      {
+        "t": 40875,
+        "d": 6
+      },
+      {
+        "t": 40875,
+        "d": 0
+      },
+      {
+        "t": 41062.5,
+        "d": 7
+      },
+      {
+        "t": 41062.5,
+        "d": 1
+      },
+      {
+        "t": 41250,
+        "d": 2
+      },
+      {
+        "t": 41250,
+        "d": 6
+      },
+      {
+        "t": 41625,
+        "d": 5
+      },
+      {
+        "t": 41812.5,
+        "d": 3
+      },
+      {
+        "t": 42000,
+        "d": 4,
+        "l": 609.375
+      },
+      {
+        "t": 42375,
+        "d": 0
+      },
+      {
+        "t": 42562.5,
+        "d": 3,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 42750,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 43687.5,
+        "d": 1
+      },
+      {
+        "t": 43875,
+        "d": 0
+      },
+      {
+        "t": 44250,
+        "d": 2
+      },
+      {
+        "t": 44625,
+        "d": 3
+      },
+      {
+        "t": 44625,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 45000,
+        "d": 1,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 45000,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 45375,
+        "d": 3
+      },
+      {
+        "t": 45750,
+        "d": 2
+      },
+      {
+        "t": 46125,
+        "d": 3
+      },
+      {
+        "t": 46312.5,
+        "d": 0,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 46500,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 47062.5,
+        "d": 3
+      },
+      {
+        "t": 47250,
+        "d": 0
+      },
+      {
+        "t": 47390.625,
+        "d": 2
+      },
+      {
+        "t": 47625,
+        "d": 0
+      },
+      {
+        "t": 47765.625,
+        "d": 3
+      },
+      {
+        "t": 47882.8125,
+        "d": 1
+      },
+      {
+        "t": 48000,
+        "d": 2,
+        "l": 421.875
+      },
+      {
+        "t": 48375,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 48750,
+        "d": 3,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 48750,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 49125,
+        "d": 1
+      },
+      {
+        "t": 49312.5,
+        "d": 3
+      },
+      {
+        "t": 49500,
+        "d": 0
+      },
+      {
+        "t": 49875,
+        "d": 3,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 50250,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 51000,
+        "d": 7
+      },
+      {
+        "t": 51375,
+        "d": 4
+      },
+      {
+        "t": 51562.5,
+        "d": 5
+      },
+      {
+        "t": 51937.5,
+        "d": 4
+      },
+      {
+        "t": 52125,
+        "d": 7
+      },
+      {
+        "t": 52312.5,
+        "d": 6,
+        "k": "battle-pepare-remnants"
+      },
+      {
+        "t": 52500,
+        "d": 0,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 52500,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 52875,
+        "d": 4
+      },
+      {
+        "t": 53250,
+        "d": 5
+      },
+      {
+        "t": 53625,
+        "d": 1,
+        "l": 328.125,
+        "k": "battle-pepare-remnants"
+      },
+      {
+        "t": 54000,
+        "d": 3,
+        "l": 328.125,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 54000,
+        "d": 4,
+        "l": 328.125
+      },
+      {
+        "t": 54375,
+        "d": 7,
+        "k": "battle-pepare-remnants"
+      },
+      {
+        "t": 54750,
+        "d": 0,
+        "l": 234.375,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 54750,
+        "d": 5,
+        "k": "noanim"
+      },
+      {
+        "t": 55031.25,
+        "d": 3,
+        "l": 46.875
+      },
+      {
+        "t": 55125,
+        "d": 2,
+        "l": 890.625
+      },
+      {
+        "t": 55125,
+        "d": 5,
+        "l": 515.625
+      },
+      {
+        "t": 56062.5,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 56250,
+        "d": 0,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 56250,
+        "d": 7
+      },
+      {
+        "t": 56625,
+        "d": 3,
+        "l": 140.625
+      },
+      {
+        "t": 56625,
+        "d": 4,
+        "l": 140.625
+      },
+      {
+        "t": 56812.5,
+        "d": 2,
+        "l": 140.625
+      },
+      {
+        "t": 56812.5,
+        "d": 5,
+        "l": 140.625
+      },
+      {
+        "t": 57000,
+        "d": 1,
+        "l": 703.125
+      },
+      {
+        "t": 57000,
+        "d": 6,
+        "l": 703.125
+      },
+      {
+        "t": 58125,
+        "d": 2
+      },
+      {
+        "t": 58125,
+        "d": 5
+      },
+      {
+        "t": 58312.5,
+        "d": 3
+      },
+      {
+        "t": 58312.5,
+        "d": 4,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 58500,
+        "d": 1,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 58500,
+        "d": 6,
+        "k": "noanim"
+      },
+      {
+        "t": 58875,
+        "d": 7
+      },
+      {
+        "t": 58875,
+        "d": 0,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 59062.5,
+        "d": 2,
+        "l": 515.625,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 59062.5,
+        "d": 5,
+        "l": 515.625
+      },
+      {
+        "t": 60000,
+        "d": 6,
+        "l": 1265.625
+      },
+      {
+        "t": 60000,
+        "d": 0,
+        "l": 515.625
+      },
+      {
+        "t": 60750,
+        "d": 2,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 61125,
+        "d": 1,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 61687.5,
+        "d": 0
+      },
+      {
+        "t": 61875,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 61875,
+        "d": 3
+      },
+      {
+        "t": 62062.5,
+        "d": 0
+      },
+      {
+        "t": 62250,
+        "d": 2,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 62250,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 62625,
+        "d": 3
+      },
+      {
+        "t": 62812.5,
+        "d": 1,
+        "l": 140.625
+      },
+      {
+        "t": 63000,
+        "d": 0,
+        "l": 656.25
+      },
+      {
+        "t": 63187.5,
+        "d": 4
+      },
+      {
+        "t": 63375,
+        "d": 7
+      },
+      {
+        "t": 63750,
+        "d": 7
+      },
+      {
+        "t": 63937.5,
+        "d": 6
+      },
+      {
+        "t": 64148.4375,
+        "d": 4
+      },
+      {
+        "t": 64687.5,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 64687.5,
+        "d": 6
+      },
+      {
+        "t": 64875,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 64875,
+        "d": 5
+      },
+      {
+        "t": 65062.5,
+        "d": 7
+      },
+      {
+        "t": 65250,
+        "d": 6,
+        "l": 218.749999999993
+      },
+      {
+        "t": 65625,
+        "d": 4
+      },
+      {
+        "t": 65812.5,
+        "d": 7
+      },
+      {
+        "t": 66000,
+        "d": 6,
+        "l": 328.125
+      },
+      {
+        "t": 66375,
+        "d": 5
+      },
+      {
+        "t": 66562.5,
+        "d": 6,
+        "l": 328.125
+      },
+      {
+        "t": 66937.5,
+        "d": 5
+      },
+      {
+        "t": 67125,
+        "d": 7,
+        "l": 140.625,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 67312.5,
+        "d": 2,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 67312.5,
+        "d": 4,
+        "l": 328.125,
+        "k": "noanim"
+      },
+      {
+        "t": 67687.5,
+        "d": 6
+      },
+      {
+        "t": 68062.5,
+        "d": 7,
+        "l": 328.125
+      },
+      {
+        "t": 68625,
+        "d": 4,
+        "l": 234.375
+      },
+      {
+        "t": 68906.25,
+        "d": 7,
+        "l": 46.875
+      },
+      {
+        "t": 69187.5,
+        "d": 6,
+        "l": 406.250000000004
+      },
+      {
+        "t": 69750,
+        "d": 5
+      },
+      {
+        "t": 69937.5,
+        "d": 4,
+        "l": 23.4375
+      },
+      {
+        "t": 70125,
+        "d": 7,
+        "l": 218.750000000004
+      },
+      {
+        "t": 70687.5,
+        "d": 6,
+        "l": 406.250000000004
+      },
+      {
+        "t": 71250,
+        "d": 5
+      },
+      {
+        "t": 71437.5,
+        "d": 4
+      },
+      {
+        "t": 71625,
+        "d": 6,
+        "l": 218.750000000004
+      },
+      {
+        "t": 71625,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 72000,
+        "d": 5
+      },
+      {
+        "t": 72000,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 72375,
+        "d": 7
+      },
+      {
+        "t": 72562.5,
+        "d": 6
+      },
+      {
+        "t": 72937.5,
+        "d": 4,
+        "l": 328.125
+      },
+      {
+        "t": 73312.5,
+        "d": 5,
+        "l": 515.625
+      },
+      {
+        "t": 73500,
+        "d": 0
+      },
+      {
+        "t": 73687.5,
+        "d": 1
+      },
+      {
+        "t": 73875,
+        "d": 4
+      },
+      {
+        "t": 73875,
+        "d": 2
+      },
+      {
+        "t": 74062.5,
+        "d": 3
+      },
+      {
+        "t": 74062.5,
+        "d": 7,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 74250,
+        "d": 2,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 74250,
+        "d": 6,
+        "k": "noanim"
+      },
+      {
+        "t": 74625,
+        "d": 5
+      },
+      {
+        "t": 74625,
+        "d": 1
+      },
+      {
+        "t": 74812.5,
+        "d": 7
+      },
+      {
+        "t": 74812.5,
+        "d": 3
+      },
+      {
+        "t": 75000,
+        "d": 6,
+        "l": 515.625
+      },
+      {
+        "t": 75187.5,
+        "d": 3
+      },
+      {
+        "t": 75375,
+        "d": 2
+      },
+      {
+        "t": 75562.5,
+        "d": 4,
+        "l": 875.000000000004
+      },
+      {
+        "t": 75562.5,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 75750,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 76125,
+        "d": 3
+      },
+      {
+        "t": 76687.5,
+        "d": 3
+      },
+      {
+        "t": 76875,
+        "d": 2
+      },
+      {
+        "t": 76875,
+        "d": 6,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 77062.5,
+        "d": 1
+      },
+      {
+        "t": 77250,
+        "d": 2,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 77250,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 77625,
+        "d": 3
+      },
+      {
+        "t": 77625,
+        "d": 5,
+        "l": 328.125
+      },
+      {
+        "t": 78000,
+        "d": 3
+      },
+      {
+        "t": 78000,
+        "d": 4,
+        "l": 890.625
+      },
+      {
+        "t": 78187.5,
+        "d": 1
+      },
+      {
+        "t": 78281.25,
+        "d": 0
+      },
+      {
+        "t": 78562.5,
+        "d": 1,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 78750,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 78937.5,
+        "d": 3
+      },
+      {
+        "t": 78937.5,
+        "d": 7,
+        "l": 125.000000000004
+      },
+      {
+        "t": 79312.5,
+        "d": 2,
+        "l": 328.125
+      },
+      {
+        "t": 79312.5,
+        "d": 5
+      },
+      {
+        "t": 79500,
+        "d": 7,
+        "l": 328.125
+      },
+      {
+        "t": 79875,
+        "d": 1
+      },
+      {
+        "t": 79875,
+        "d": 5
+      },
+      {
+        "t": 80062.5,
+        "d": 7,
+        "l": 328.125
+      },
+      {
+        "t": 80250,
+        "d": 0,
+        "l": 140.625
+      },
+      {
+        "t": 80437.5,
+        "d": 2,
+        "l": 140.625
+      },
+      {
+        "t": 80437.5,
+        "d": 5
+      },
+      {
+        "t": 80625,
+        "d": 6
+      },
+      {
+        "t": 80812.5,
+        "d": 1,
+        "l": 328.125
+      },
+      {
+        "t": 80812.5,
+        "d": 4,
+        "l": 328.125
+      },
+      {
+        "t": 81187.5,
+        "d": 7,
+        "l": 46.875
+      },
+      {
+        "t": 81281.25,
+        "d": 6,
+        "l": 46.875
+      },
+      {
+        "t": 81375,
+        "d": 0
+      },
+      {
+        "t": 81562.5,
+        "d": 3,
+        "l": 140.625,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 81750,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 81937.5,
+        "d": 3
+      },
+      {
+        "t": 81937.5,
+        "d": 6,
+        "l": 328.125
+      },
+      {
+        "t": 82125,
+        "d": 0,
+        "l": 249.999999999996
+      },
+      {
+        "t": 82500,
+        "d": 1
+      },
+      {
+        "t": 82500,
+        "d": 7
+      },
+      {
+        "t": 82593.75,
+        "d": 2
+      },
+      {
+        "t": 82875,
+        "d": 3
+      },
+      {
+        "t": 82875,
+        "d": 5
+      },
+      {
+        "t": 83062.5,
+        "d": 0
+      },
+      {
+        "t": 83250,
+        "d": 2
+      },
+      {
+        "t": 83250,
+        "d": 7
+      },
+      {
+        "t": 83437.5,
+        "d": 3,
+        "l": 140.625,
+        "k": "battle-prepare-remnants"
+      },
       {
         "t": 83625,
         "d": 2,
         "l": 249.999999999996,
         "k": "battle-attack-remnants"
       },
-      { "t": 83625, "d": 4 },
-      { "t": 83812.5, "d": 7, "l": 328.125 },
-      { "t": 84187.5, "d": 3 },
-      { "t": 84187.5, "d": 4, "l": 125.000000000004 },
-      { "t": 84375, "d": 0 },
-      { "t": 84562.5, "d": 1 },
-      { "t": 84750, "d": 0 },
-      { "t": 84843.75, "d": 3, "k": "battle-prepare-remnants" },
-      { "t": 85125, "d": 0, "k": "battle-attack-remnants" },
-      { "t": 85125, "d": 4 },
-      { "t": 85312.5, "d": 6, "l": 328.125 },
-      { "t": 85312.5, "d": 1 },
-      { "t": 85500, "d": 2 },
-      { "t": 85687.5, "d": 2 },
-      { "t": 85875, "d": 0 },
-      { "t": 85875, "d": 7 },
-      { "t": 86062.5, "d": 0 },
-      { "t": 86062.5, "d": 4 },
-      { "t": 86250, "d": 2 },
-      { "t": 86250, "d": 5 },
-      { "t": 86437.5, "d": 5 },
-      { "t": 86625, "d": 3, "l": 218.750000000004 },
-      { "t": 86625, "d": 4 },
-      { "t": 86812.5, "d": 7, "l": 796.875 },
-      { "t": 87000, "d": 0, "l": 328.125 },
-      { "t": 87375, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 87750, "d": 0, "k": "battle-attack-remnants" },
-      { "t": 88500, "d": 2, "l": 140.625 },
-      { "t": 88875, "d": 3, "l": 140.625 },
-      { "t": 89062.5, "d": 0, "l": 140.625 },
-      { "t": 89437.5, "d": 1 },
-      { "t": 89625, "d": 3 },
-      { "t": 89812.5, "d": 0 },
-      { "t": 90000, "d": 2 },
-      { "t": 90093.75, "d": 3, "l": 281.25 },
-      { "t": 90375, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 90750, "d": 2, "k": "battle-dodge-remnants" },
-      { "t": 90750, "d": 7, "k": "noanim" },
-      { "t": 91500, "d": 0, "l": 234.375 },
-      { "t": 91875, "d": 1, "l": 328.125 },
-      { "t": 92250, "d": 2 },
-      { "t": 92625, "d": 0, "k": "battle-prepare-remnants" },
-      { "t": 93000, "d": 3, "k": "noanim" },
-      { "t": 93046.875, "d": 2, "l": 281.25, "k": "battle-attack-remnants" },
-      { "t": 93562.5, "d": 1 },
-      { "t": 94312.5, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 94500, "d": 1, "k": "battle-dodge-remnants" },
-      { "t": 94500, "d": 7, "k": "noanim" },
-      { "t": 95250, "d": 0 },
-      { "t": 95625, "d": 3, "l": 234.375 },
-      { "t": 96000, "d": 1 },
-      { "t": 96562.5, "d": 2, "l": 515.625 },
-      { "t": 97125, "d": 3, "k": "battle-prepare-remnants" },
-      { "t": 97500, "d": 0, "l": 234.375, "k": "battle-attack-remnants" },
-      { "t": 98062.5, "d": 2, "l": 515.625 },
-      { "t": 98625, "d": 1, "l": 843.75 },
-      { "t": 99000, "d": 6 },
-      { "t": 99375, "d": 4 },
-      { "t": 99562.5, "d": 7 },
-      { "t": 99773.4375, "d": 6 },
-      { "t": 100125, "d": 4 },
-      { "t": 100312.5, "d": 7 },
-      { "t": 100500, "d": 5 },
-      { "t": 100875, "d": 4 },
-      { "t": 101062.5, "d": 5 },
-      { "t": 101250, "d": 6 },
-      { "t": 101625, "d": 6 },
-      { "t": 102000, "d": 2 },
-      { "t": 102375, "d": 0 },
-      { "t": 102375, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 102562.5, "d": 3 },
-      { "t": 102750, "d": 2, "l": 234.375, "k": "battle-dodge-remnants" },
-      { "t": 102750, "d": 7, "k": "noanim" },
-      { "t": 103125, "d": 3 },
-      { "t": 103312.5, "d": 0 },
-      { "t": 103500, "d": 1 },
-      { "t": 103875, "d": 3 },
-      { "t": 104062.5, "d": 1 },
-      { "t": 104250, "d": 2 },
-      { "t": 104625, "d": 2 },
-      { "t": 105000, "d": 5 },
-      { "t": 105375, "d": 4 },
-      { "t": 105562.5, "d": 7 },
-      { "t": 105750, "d": 5 },
-      { "t": 106125, "d": 6 },
-      { "t": 106500, "d": 5 },
-      { "t": 106875, "d": 5 },
-      { "t": 107062.5, "d": 6 },
-      { "t": 107250, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 107625, "d": 0, "k": "battle-dodge-remnants" },
-      { "t": 107625, "d": 7, "k": "noanim" },
-      { "t": 108000, "d": 1 },
-      { "t": 108375, "d": 3 },
-      { "t": 108562.5, "d": 0 },
-      { "t": 108750, "d": 1 },
-      { "t": 109125, "d": 2 },
-      { "t": 109500, "d": 1 },
-      { "t": 109875, "d": 1 },
-      { "t": 110062.5, "d": 2 },
-      { "t": 110250, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 110625, "d": 3, "k": "battle-attack-remnants" },
-      { "t": 110812.5, "d": 0 },
-      { "t": 111000, "d": 1, "l": 1453.125 },
-      { "t": 112125, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 112500, "d": 2, "k": "battle-dodge-remnants" },
-      { "t": 112500, "d": 7, "k": "noanim" }
+      {
+        "t": 83625,
+        "d": 4
+      },
+      {
+        "t": 83812.5,
+        "d": 7,
+        "l": 328.125
+      },
+      {
+        "t": 84187.5,
+        "d": 3
+      },
+      {
+        "t": 84187.5,
+        "d": 4,
+        "l": 125.000000000004
+      },
+      {
+        "t": 84375,
+        "d": 0
+      },
+      {
+        "t": 84562.5,
+        "d": 1
+      },
+      {
+        "t": 84750,
+        "d": 0
+      },
+      {
+        "t": 84843.75,
+        "d": 3,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 85125,
+        "d": 0,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 85125,
+        "d": 4
+      },
+      {
+        "t": 85312.5,
+        "d": 6,
+        "l": 328.125
+      },
+      {
+        "t": 85312.5,
+        "d": 1
+      },
+      {
+        "t": 85500,
+        "d": 2
+      },
+      {
+        "t": 85687.5,
+        "d": 2
+      },
+      {
+        "t": 85875,
+        "d": 0
+      },
+      {
+        "t": 85875,
+        "d": 7
+      },
+      {
+        "t": 86062.5,
+        "d": 0
+      },
+      {
+        "t": 86062.5,
+        "d": 4
+      },
+      {
+        "t": 86250,
+        "d": 2
+      },
+      {
+        "t": 86250,
+        "d": 5
+      },
+      {
+        "t": 86437.5,
+        "d": 5
+      },
+      {
+        "t": 86625,
+        "d": 3,
+        "l": 218.750000000004
+      },
+      {
+        "t": 86625,
+        "d": 4
+      },
+      {
+        "t": 86812.5,
+        "d": 7,
+        "l": 796.875
+      },
+      {
+        "t": 87000,
+        "d": 0,
+        "l": 328.125
+      },
+      {
+        "t": 87375,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 87750,
+        "d": 0,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 88500,
+        "d": 2,
+        "l": 140.625
+      },
+      {
+        "t": 88875,
+        "d": 3,
+        "l": 140.625
+      },
+      {
+        "t": 89062.5,
+        "d": 0,
+        "l": 140.625
+      },
+      {
+        "t": 89437.5,
+        "d": 1
+      },
+      {
+        "t": 89625,
+        "d": 3
+      },
+      {
+        "t": 89812.5,
+        "d": 0
+      },
+      {
+        "t": 90000,
+        "d": 2
+      },
+      {
+        "t": 90093.75,
+        "d": 3,
+        "l": 281.25
+      },
+      {
+        "t": 90375,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 90750,
+        "d": 2,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 90750,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 91500,
+        "d": 0,
+        "l": 234.375
+      },
+      {
+        "t": 91875,
+        "d": 1,
+        "l": 328.125
+      },
+      {
+        "t": 92250,
+        "d": 2
+      },
+      {
+        "t": 92625,
+        "d": 0,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 93000,
+        "d": 3,
+        "k": "noanim"
+      },
+      {
+        "t": 93046.875,
+        "d": 2,
+        "l": 281.25,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 93562.5,
+        "d": 1
+      },
+      {
+        "t": 94312.5,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 94500,
+        "d": 1,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 94500,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 95250,
+        "d": 0
+      },
+      {
+        "t": 95625,
+        "d": 3,
+        "l": 234.375
+      },
+      {
+        "t": 96000,
+        "d": 1
+      },
+      {
+        "t": 96562.5,
+        "d": 2,
+        "l": 515.625
+      },
+      {
+        "t": 97125,
+        "d": 3,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 97500,
+        "d": 0,
+        "l": 234.375,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 98062.5,
+        "d": 2,
+        "l": 515.625
+      },
+      {
+        "t": 98625,
+        "d": 1,
+        "l": 843.75
+      },
+      {
+        "t": 99000,
+        "d": 6
+      },
+      {
+        "t": 99375,
+        "d": 4
+      },
+      {
+        "t": 99562.5,
+        "d": 7
+      },
+      {
+        "t": 99773.4375,
+        "d": 6
+      },
+      {
+        "t": 100125,
+        "d": 4
+      },
+      {
+        "t": 100312.5,
+        "d": 7
+      },
+      {
+        "t": 100500,
+        "d": 5
+      },
+      {
+        "t": 100875,
+        "d": 4
+      },
+      {
+        "t": 101062.5,
+        "d": 5
+      },
+      {
+        "t": 101250,
+        "d": 6
+      },
+      {
+        "t": 101625,
+        "d": 6
+      },
+      {
+        "t": 102000,
+        "d": 2
+      },
+      {
+        "t": 102375,
+        "d": 0
+      },
+      {
+        "t": 102375,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 102562.5,
+        "d": 3
+      },
+      {
+        "t": 102750,
+        "d": 2,
+        "l": 234.375,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 102750,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 103125,
+        "d": 3
+      },
+      {
+        "t": 103312.5,
+        "d": 0
+      },
+      {
+        "t": 103500,
+        "d": 1
+      },
+      {
+        "t": 103875,
+        "d": 3
+      },
+      {
+        "t": 104062.5,
+        "d": 1
+      },
+      {
+        "t": 104250,
+        "d": 2
+      },
+      {
+        "t": 104625,
+        "d": 2
+      },
+      {
+        "t": 105000,
+        "d": 5
+      },
+      {
+        "t": 105375,
+        "d": 4
+      },
+      {
+        "t": 105562.5,
+        "d": 7
+      },
+      {
+        "t": 105750,
+        "d": 5
+      },
+      {
+        "t": 106125,
+        "d": 6
+      },
+      {
+        "t": 106500,
+        "d": 5
+      },
+      {
+        "t": 106875,
+        "d": 5
+      },
+      {
+        "t": 107062.5,
+        "d": 6
+      },
+      {
+        "t": 107250,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 107625,
+        "d": 0,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 107625,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 108000,
+        "d": 1
+      },
+      {
+        "t": 108375,
+        "d": 3
+      },
+      {
+        "t": 108562.5,
+        "d": 0
+      },
+      {
+        "t": 108750,
+        "d": 1
+      },
+      {
+        "t": 109125,
+        "d": 2
+      },
+      {
+        "t": 109500,
+        "d": 1
+      },
+      {
+        "t": 109875,
+        "d": 1
+      },
+      {
+        "t": 110062.5,
+        "d": 2
+      },
+      {
+        "t": 110250,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 110625,
+        "d": 3,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 110812.5,
+        "d": 0
+      },
+      {
+        "t": 111000,
+        "d": 1,
+        "l": 1453.125
+      },
+      {
+        "t": 112125,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 112500,
+        "d": 2,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 112500,
+        "d": 7,
+        "k": "noanim"
+      }
     ],
     "hard": [
-      { "t": 5625, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 6000, "d": 0, "k": "battle-dodge-remnants" },
-      { "t": 6000, "d": 7, "k": "noanim" },
-      { "t": 8625, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 9000, "d": 0, "k": "battle-attack-remnants" },
-      { "t": 12000, "d": 3, "l": 375 },
-      { "t": 12375, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 12750, "d": 0, "k": "battle-dodge-remnants" },
-      { "t": 12750, "d": 7, "k": "noanim" },
-      { "t": 13500, "d": 2, "l": 140.625 },
-      { "t": 13875, "d": 3, "l": 140.625 },
-      { "t": 14062.5, "d": 0, "l": 140.625 },
-      { "t": 14437.5, "d": 1 },
-      { "t": 14625, "d": 2 },
-      { "t": 14812.5, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 15000, "d": 3, "k": "battle-attack-remnants" },
-      { "t": 15000, "d": 0, "k": "battle-attack-remnants" },
-      { "t": 15375, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 15750, "d": 1, "k": "battle-dodge-remnants" },
-      { "t": 15750, "d": 7, "k": "noanim" },
-      { "t": 16500, "d": 2, "l": 234.375 },
-      { "t": 16875, "d": 1 },
-      { "t": 17062.5, "d": 0 },
-      { "t": 17250, "d": 2 },
-      { "t": 17625, "d": 3 },
-      { "t": 18000, "d": 1, "l": 328.125 },
-      { "t": 18000, "d": 2, "l": 328.125 },
-      { "t": 18000, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 18562.5, "d": 0, "k": "battle-dodge-remnants" },
-      { "t": 18562.5, "d": 7, "k": "noanim" },
-      { "t": 19125, "d": 3, "k": "battle-prepare-remnants" },
-      { "t": 19500, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 20250, "d": 3 },
-      { "t": 20250, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 20625, "d": 1, "k": "battle-dodge-remnants" },
-      { "t": 20625, "d": 0, "k": "battle-dodge-remnants" },
-      { "t": 20625, "d": 7, "k": "noanim" },
-      { "t": 21000, "d": 3, "l": 187.5 },
-      { "t": 21562.5, "d": 2, "l": 515.625 },
-      { "t": 21750, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 22125, "d": 0, "k": "battle-dodge-remnants" },
-      { "t": 22125, "d": 7, "k": "noanim" },
-      { "t": 22500, "d": 3, "l": 187.5 },
-      { "t": 23062.5, "d": 2, "l": 500.000000000001 },
-      { "t": 23625, "d": 0, "k": "battle-prepare-remnants" },
-      { "t": 24000, "d": 1, "l": 843.75, "k": "battle-attack-remnants" },
-      { "t": 24000, "d": 6 },
-      { "t": 24375, "d": 4 },
-      { "t": 24562.5, "d": 7 },
-      { "t": 24750, "d": 6 },
-      { "t": 25125, "d": 4 },
-      { "t": 25312.5, "d": 7 },
-      { "t": 25500, "d": 5 },
-      { "t": 25687.5, "d": 7 },
-      { "t": 25875, "d": 6 },
-      { "t": 26062.5, "d": 4 },
-      { "t": 26250, "d": 6 },
-      { "t": 26250, "d": 7 },
-      { "t": 26625, "d": 5 },
-      { "t": 26812.5, "d": 4 },
-      { "t": 27000, "d": 2 },
-      { "t": 27375, "d": 3 },
-      { "t": 27562.5, "d": 0 },
-      { "t": 27750, "d": 2 },
-      { "t": 28125, "d": 3 },
-      { "t": 28312.5, "d": 0 },
-      { "t": 28523.4375, "d": 1 },
-      { "t": 28687.5, "d": 0 },
-      { "t": 28875, "d": 2 },
-      { "t": 29062.5, "d": 3 },
-      { "t": 29250, "d": 1 },
-      { "t": 29250, "d": 0 },
-      { "t": 29437.5, "d": 3 },
-      { "t": 29625, "d": 0 },
-      { "t": 29812.5, "d": 3 },
-      { "t": 30000, "d": 2 },
-      { "t": 30000, "d": 5 },
-      { "t": 30375, "d": 4 },
-      { "t": 30562.5, "d": 7 },
-      { "t": 30750, "d": 5 },
-      { "t": 31125, "d": 6 },
-      { "t": 31500, "d": 7 },
-      { "t": 31875, "d": 4 },
-      { "t": 32062.5, "d": 7 },
-      { "t": 32250, "d": 5 },
-      { "t": 32437.5, "d": 6 },
-      { "t": 32625, "d": 6 },
-      { "t": 33000, "d": 7, "l": 328.125 },
-      { "t": 33000, "d": 5 },
-      { "t": 33000, "d": 1 },
-      { "t": 33375, "d": 3 },
-      { "t": 33562.5, "d": 0 },
-      { "t": 33750, "d": 2 },
-      { "t": 34125, "d": 3 },
-      { "t": 34500, "d": 2 },
-      { "t": 34875, "d": 0 },
-      { "t": 35062.5, "d": 2 },
-      { "t": 35062.5, "d": 3 },
-      { "t": 35250, "d": 1 },
-      { "t": 35437.5, "d": 2 },
-      { "t": 35625, "d": 0 },
-      { "t": 35812.5, "d": 2, "l": 421.875 },
-      { "t": 35812.5, "d": 1 },
-      { "t": 36375, "d": 6 },
-      { "t": 36562.5, "d": 4, "k": "battle-prepare-remnants" },
-      { "t": 36750, "d": 1, "k": "battle-dodge-remnants" },
-      { "t": 36750, "d": 7, "k": "noanim" },
-      { "t": 37687.5, "d": 5 },
-      { "t": 37875, "d": 7 },
-      { "t": 38250, "d": 6 },
-      { "t": 38625, "d": 4 },
-      { "t": 38625, "d": 3, "k": "battle-prepare-remnants" },
-      { "t": 39000, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 39375, "d": 7 },
-      { "t": 39750, "d": 5 },
-      { "t": 40125, "d": 4 },
-      { "t": 40125, "d": 0 },
-      { "t": 40312.5, "d": 7 },
-      { "t": 40312.5, "d": 3 },
-      { "t": 40500, "d": 4 },
-      { "t": 40500, "d": 1 },
-      { "t": 40687.5, "d": 5 },
-      { "t": 40687.5, "d": 2 },
-      { "t": 40875, "d": 6 },
-      { "t": 40875, "d": 0 },
-      { "t": 41062.5, "d": 7 },
-      { "t": 41062.5, "d": 1 },
-      { "t": 41250, "d": 6 },
-      { "t": 41250, "d": 2 },
-      { "t": 41625, "d": 5 },
-      { "t": 41718.75, "d": 3 },
-      { "t": 41812.5, "d": 0 },
-      { "t": 42000, "d": 4, "l": 609.375 },
-      { "t": 42375, "d": 0 },
-      { "t": 42562.5, "d": 3, "k": "battle-prepare-remnants" },
-      { "t": 42750, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 43687.5, "d": 1 },
-      { "t": 43875, "d": 0 },
-      { "t": 44250, "d": 2 },
-      { "t": 44625, "d": 3 },
-      { "t": 44625, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 45000, "d": 1, "k": "battle-dodge-remnants" },
-      { "t": 45000, "d": 0, "k": "battle-dodge-remnants" },
-      { "t": 45000, "d": 7, "k": "noanim" },
-      { "t": 45375, "d": 3 },
-      { "t": 45750, "d": 2 },
-      { "t": 46125, "d": 3 },
-      { "t": 46312.5, "d": 0, "k": "battle-prepare-remnants" },
-      { "t": 46500, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 47062.5, "d": 3 },
-      { "t": 47250, "d": 0 },
-      { "t": 47390.625, "d": 2 },
-      { "t": 47507.8125, "d": 3 },
-      { "t": 47625, "d": 0 },
-      { "t": 47765.625, "d": 3 },
-      { "t": 47882.8125, "d": 1 },
-      { "t": 48000, "d": 0, "l": 421.875 },
-      { "t": 48046.875, "d": 2, "l": 375 },
-      { "t": 48375, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 48750, "d": 3, "k": "battle-dodge-remnants" },
-      { "t": 48750, "d": 7, "k": "noanim" },
-      { "t": 49125, "d": 1 },
-      { "t": 49312.5, "d": 2 },
-      { "t": 49312.5, "d": 3 },
-      { "t": 49500, "d": 0 },
-      { "t": 49875, "d": 3, "k": "battle-prepare-remnants" },
-      { "t": 50250, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 51000, "d": 7 },
-      { "t": 51375, "d": 4 },
-      { "t": 51562.5, "d": 5 },
-      { "t": 51937.5, "d": 4 },
-      { "t": 52125, "d": 7 },
-      { "t": 52312.5, "d": 6, "k": "battle-pepare-remnants" },
-      { "t": 52500, "d": 0, "k": "battle-dodge-remnants" },
-      { "t": 52500, "d": 7, "k": "noanim" },
-      { "t": 52875, "d": 4 },
-      { "t": 53250, "d": 5 },
-      { "t": 53625, "d": 1, "l": 328.125, "k": "battle-pepare-remnants" },
-      { "t": 54000, "d": 2, "k": "noanim" },
-      { "t": 54000, "d": 6 },
-      { "t": 54046.875, "d": 4, "l": 281.25 },
-      { "t": 54046.875, "d": 3, "l": 281.25, "k": "battle-attack-remnants" },
-      { "t": 54375, "d": 7, "k": "battle-pepare-remnants" },
-      { "t": 54750, "d": 0, "l": 328.125, "k": "battle-dodge-remnants" },
-      { "t": 54750, "d": 5, "k": "noanim" },
-      { "t": 55031.25, "d": 3, "l": 46.875 },
-      { "t": 55125, "d": 2, "l": 890.625 },
-      { "t": 55125, "d": 5, "l": 515.625 },
-      { "t": 56062.5, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 56250, "d": 0, "k": "battle-attack-remnants" },
-      { "t": 56250, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 56250, "d": 7 },
-      { "t": 56625, "d": 3, "l": 1078.125 },
-      { "t": 56625, "d": 4, "l": 1078.125 },
-      { "t": 56812.5, "d": 2, "l": 140.625 },
-      { "t": 56812.5, "d": 5, "l": 140.625 },
-      { "t": 57000, "d": 1, "l": 703.125 },
-      { "t": 57000, "d": 6, "l": 703.125 },
-      { "t": 58125, "d": 2 },
-      { "t": 58125, "d": 5 },
-      { "t": 58312.5, "d": 3 },
-      { "t": 58312.5, "d": 4, "k": "battle-prepare-remnants" },
-      { "t": 58500, "d": 1, "k": "battle-dodge-remnants" },
-      { "t": 58500, "d": 6, "k": "noanim" },
-      { "t": 58875, "d": 7 },
-      { "t": 58875, "d": 0, "k": "battle-prepare-remnants" },
-      { "t": 59062.5, "d": 2, "l": 515.625, "k": "battle-attack-remnants" },
-      { "t": 59062.5, "d": 5, "l": 515.625 },
-      { "t": 60000, "d": 6, "l": 1265.625 },
-      { "t": 60000, "d": 0, "l": 515.625 },
-      { "t": 60750, "d": 2, "k": "battle-prepare-remnants" },
-      { "t": 61125, "d": 1, "k": "battle-attack-remnants" },
-      { "t": 61125, "d": 3, "k": "battle-attack-remnants" },
-      { "t": 61687.5, "d": 0 },
-      { "t": 61875, "d": 2 },
-      { "t": 61875, "d": 3 },
-      { "t": 61875, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 62062.5, "d": 0 },
-      { "t": 62250, "d": 2, "k": "battle-dodge-remnants" },
-      { "t": 62250, "d": 7, "k": "noanim" },
-      { "t": 62273.4375, "d": 3, "k": "battle-dodge-remnants" },
-      { "t": 62625, "d": 3 },
-      { "t": 62812.5, "d": 1, "l": 140.625 },
-      { "t": 63000, "d": 0, "l": 656.25 },
-      { "t": 63187.5, "d": 4 },
-      { "t": 63375, "d": 7 },
-      { "t": 63562.5, "d": 5 },
-      { "t": 63750, "d": 7 },
-      { "t": 63937.5, "d": 6 },
-      { "t": 64148.4375, "d": 4 },
-      { "t": 64687.5, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 64687.5, "d": 6 },
-      { "t": 64875, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 64875, "d": 4 },
-      { "t": 64875, "d": 5 },
-      { "t": 65062.5, "d": 7 },
-      { "t": 65250, "d": 4 },
-      { "t": 65437.5, "d": 5 },
-      { "t": 65625, "d": 4 },
-      { "t": 65812.5, "d": 7 },
-      { "t": 66000, "d": 6, "l": 328.125 },
-      { "t": 66375, "d": 5 },
-      { "t": 66562.5, "d": 6, "l": 328.125 },
-      { "t": 66937.5, "d": 5 },
-      { "t": 67125, "d": 7, "l": 328.125, "k": "battle-prepare-remnants" },
-      { "t": 67312.5, "d": 2, "k": "battle-dodge-remnants" },
-      { "t": 67312.5, "d": 4, "l": 328.125, "k": "noanim" },
-      { "t": 67687.5, "d": 6 },
-      { "t": 68062.5, "d": 5 },
-      { "t": 68062.5, "d": 7, "l": 328.125 },
-      { "t": 68625, "d": 4, "l": 328.125 },
-      { "t": 68906.25, "d": 7 },
-      { "t": 68953.125, "d": 5 },
-      { "t": 69187.5, "d": 6 },
-      { "t": 69375, "d": 7 },
-      { "t": 69750, "d": 5 },
-      { "t": 69937.5, "d": 4, "l": 23.4375 },
-      { "t": 70125, "d": 7 },
-      { "t": 70312.5, "d": 6 },
-      { "t": 70687.5, "d": 6 },
-      { "t": 70875, "d": 7 },
-      { "t": 71250, "d": 5 },
-      { "t": 71437.5, "d": 4 },
-      { "t": 71625, "d": 6 },
-      { "t": 71625, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 71812.5, "d": 7 },
-      { "t": 72000, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 72000, "d": 5 },
-      { "t": 72375, "d": 7 },
-      { "t": 72562.5, "d": 6 },
-      { "t": 72937.5, "d": 4, "l": 328.125 },
-      { "t": 73312.5, "d": 5, "l": 515.625 },
-      { "t": 73500, "d": 0 },
-      { "t": 73687.5, "d": 1 },
-      { "t": 73875, "d": 4 },
-      { "t": 73875, "d": 2 },
-      { "t": 74062.5, "d": 3 },
-      { "t": 74062.5, "d": 7, "k": "battle-prepare-remnants" },
-      { "t": 74250, "d": 2, "k": "battle-dodge-remnants" },
-      { "t": 74250, "d": 1, "k": "battle-dodge-remnants" },
-      { "t": 74250, "d": 6, "k": "noanim" },
-      { "t": 74437.5, "d": 7 },
-      { "t": 74437.5, "d": 0 },
-      { "t": 74625, "d": 5 },
-      { "t": 74625, "d": 2 },
-      { "t": 74812.5, "d": 7 },
-      { "t": 74812.5, "d": 3 },
-      { "t": 75000, "d": 6, "l": 515.625 },
-      { "t": 75187.5, "d": 3 },
-      { "t": 75375, "d": 2 },
-      { "t": 75562.5, "d": 4, "l": 875.000000000004 },
-      { "t": 75562.5, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 75750, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 75750, "d": 0, "k": "battle-attack-remnants" },
-      { "t": 76125, "d": 3 },
-      { "t": 76687.5, "d": 3 },
-      { "t": 76875, "d": 2 },
-      { "t": 76875, "d": 6, "k": "battle-prepare-remnants" },
-      { "t": 77062.5, "d": 1 },
-      { "t": 77250, "d": 0, "k": "battle-dodge-remnants" },
-      { "t": 77250, "d": 2, "k": "battle-dodge-remnants" },
-      { "t": 77250, "d": 7, "k": "noanim" },
-      { "t": 77625, "d": 3 },
-      { "t": 77625, "d": 5, "l": 328.125 },
-      { "t": 77812.5, "d": 0 },
-      { "t": 78000, "d": 2 },
-      { "t": 78000, "d": 3 },
-      { "t": 78000, "d": 4, "l": 890.625 },
-      { "t": 78187.5, "d": 1 },
-      { "t": 78281.25, "d": 3 },
-      { "t": 78375, "d": 0 },
-      { "t": 78562.5, "d": 1, "k": "battle-dodge-remnants" },
-      { "t": 78750, "d": 0, "k": "battle-attack-remnants" },
-      { "t": 78750, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 78937.5, "d": 3 },
-      { "t": 78937.5, "d": 7 },
-      { "t": 79031.25, "d": 4 },
-      { "t": 79312.5, "d": 2, "l": 328.125 },
-      { "t": 79312.5, "d": 5 },
-      { "t": 79500, "d": 7, "l": 328.125 },
-      { "t": 79875, "d": 1 },
-      { "t": 79875, "d": 5 },
-      { "t": 80062.5, "d": 7, "l": 328.125 },
-      { "t": 80250, "d": 0, "l": 328.125 },
-      { "t": 80437.5, "d": 2, "l": 140.625 },
-      { "t": 80437.5, "d": 5 },
-      { "t": 80625, "d": 6 },
-      { "t": 80812.5, "d": 3, "l": 328.125 },
-      { "t": 80812.5, "d": 1, "l": 328.125 },
-      { "t": 80812.5, "d": 4, "l": 515.625 },
-      { "t": 81187.5, "d": 7 },
-      { "t": 81281.25, "d": 6 },
-      { "t": 81375, "d": 0 },
-      { "t": 81562.5, "d": 3, "l": 140.625, "k": "battle-prepare-remnants" },
-      { "t": 81750, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 81937.5, "d": 3 },
-      { "t": 81937.5, "d": 6, "l": 328.125 },
-      { "t": 82125, "d": 0 },
-      { "t": 82312.5, "d": 2 },
-      { "t": 82500, "d": 1 },
-      { "t": 82500, "d": 7 },
-      { "t": 82593.75, "d": 3 },
-      { "t": 82687.5, "d": 2 },
-      { "t": 82875, "d": 3 },
-      { "t": 82875, "d": 5 },
-      { "t": 83062.5, "d": 0 },
-      { "t": 83250, "d": 2 },
-      { "t": 83250, "d": 7 },
-      { "t": 83437.5, "d": 3, "l": 140.625, "k": "battle-prepare-remnants" },
-      { "t": 83625, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 83625, "d": 4 },
-      { "t": 83812.5, "d": 0 },
-      { "t": 83812.5, "d": 7, "l": 515.625 },
-      { "t": 84187.5, "d": 3 },
-      { "t": 84187.5, "d": 4 },
-      { "t": 84281.25, "d": 6 },
-      { "t": 84375, "d": 0 },
-      { "t": 84562.5, "d": 1 },
-      { "t": 84750, "d": 0 },
-      { "t": 84843.75, "d": 1 },
-      { "t": 84937.5, "d": 3, "k": "battle-prepare-remnants" },
-      { "t": 85125, "d": 1, "k": "battle-attack-remnants" },
-      { "t": 85125, "d": 0, "k": "battle-attack-remnants" },
-      { "t": 85125, "d": 4 },
-      { "t": 85312.5, "d": 3 },
-      { "t": 85312.5, "d": 6, "l": 328.125 },
-      { "t": 85500, "d": 2 },
-      { "t": 85687.5, "d": 2 },
-      { "t": 85875, "d": 0 },
-      { "t": 85875, "d": 7 },
-      { "t": 86062.5, "d": 0 },
-      { "t": 86062.5, "d": 4 },
-      { "t": 86250, "d": 2 },
-      { "t": 86250, "d": 5 },
-      { "t": 86437.5, "d": 5 },
-      { "t": 86625, "d": 3, "l": 140.625 },
-      { "t": 86625, "d": 4 },
-      { "t": 86812.5, "d": 7, "l": 796.875 },
-      { "t": 86812.5, "d": 2 },
-      { "t": 87000, "d": 0, "l": 328.125 },
-      { "t": 87375, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 87750, "d": 0, "k": "battle-attack-remnants" },
-      { "t": 88500, "d": 2, "l": 140.625 },
-      { "t": 88875, "d": 3, "l": 140.625 },
-      { "t": 89062.5, "d": 0, "l": 140.625 },
-      { "t": 89437.5, "d": 1 },
-      { "t": 89625, "d": 3 },
-      { "t": 89812.5, "d": 0 },
-      { "t": 90000, "d": 1 },
-      { "t": 90000, "d": 2 },
-      { "t": 90093.75, "d": 3, "l": 281.25 },
-      { "t": 90375, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 90750, "d": 2, "k": "battle-dodge-remnants" },
-      { "t": 90750, "d": 7, "k": "noanim" },
-      { "t": 91500, "d": 0, "l": 234.375 },
-      { "t": 91875, "d": 1 },
-      { "t": 92062.5, "d": 3 },
-      { "t": 92250, "d": 2 },
-      { "t": 92625, "d": 0, "k": "battle-prepare-remnants" },
-      { "t": 93000, "d": 3, "k": "noanim" },
-      { "t": 93046.875, "d": 2, "l": 281.25, "k": "battle-attack-remnants" },
-      { "t": 93562.5, "d": 1 },
-      { "t": 94312.5, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 94500, "d": 1, "k": "battle-dodge-remnants" },
-      { "t": 94500, "d": 7, "k": "noanim" },
-      { "t": 95250, "d": 0 },
-      { "t": 95625, "d": 3 },
-      { "t": 95812.5, "d": 2 },
-      { "t": 96000, "d": 1 },
-      { "t": 96562.5, "d": 2, "l": 515.625 },
-      { "t": 97125, "d": 3, "k": "battle-prepare-remnants" },
-      { "t": 97500, "d": 1, "k": "battle-attack-remnants" },
-      { "t": 97500, "d": 0, "k": "battle-attack-remnants" },
-      { "t": 98062.5, "d": 2, "l": 515.625 },
-      { "t": 98625, "d": 1, "l": 843.75 },
-      { "t": 99000, "d": 6 },
-      { "t": 99375, "d": 4 },
-      { "t": 99562.5, "d": 7 },
-      { "t": 99773.4375, "d": 6 },
-      { "t": 100125, "d": 4 },
-      { "t": 100312.5, "d": 7 },
-      { "t": 100500, "d": 5 },
-      { "t": 100687.5, "d": 7 },
-      { "t": 100875, "d": 4 },
-      { "t": 101062.5, "d": 5 },
-      { "t": 101250, "d": 6 },
-      { "t": 101625, "d": 6 },
-      { "t": 102000, "d": 2 },
-      { "t": 102000, "d": 6 },
-      { "t": 102375, "d": 0 },
-      { "t": 102375, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 102562.5, "d": 3 },
-      { "t": 102750, "d": 1, "k": "battle-dodge-remnants" },
-      { "t": 102750, "d": 2, "l": 234.375, "k": "battle-dodge-remnants" },
-      { "t": 102750, "d": 7, "k": "noanim" },
-      { "t": 103125, "d": 3 },
-      { "t": 103312.5, "d": 0 },
-      { "t": 103500, "d": 1 },
-      { "t": 103687.5, "d": 0 },
-      { "t": 103875, "d": 3 },
-      { "t": 104062.5, "d": 1 },
-      { "t": 104250, "d": 2 },
-      { "t": 104625, "d": 2 },
-      { "t": 105000, "d": 5 },
-      { "t": 105375, "d": 4 },
-      { "t": 105562.5, "d": 7 },
-      { "t": 105750, "d": 5 },
-      { "t": 106125, "d": 6 },
-      { "t": 106500, "d": 5 },
-      { "t": 106875, "d": 5 },
-      { "t": 107062.5, "d": 6 },
-      { "t": 107250, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 107625, "d": 0, "k": "battle-dodge-remnants" },
-      { "t": 107625, "d": 7, "k": "noanim" },
-      { "t": 108000, "d": 1 },
-      { "t": 108375, "d": 3 },
-      { "t": 108562.5, "d": 0 },
-      { "t": 108750, "d": 1 },
-      { "t": 109125, "d": 2 },
-      { "t": 109500, "d": 1 },
-      { "t": 109875, "d": 1 },
-      { "t": 110062.5, "d": 2 },
-      { "t": 110250, "d": 1, "k": "battle-prepare-remnants" },
-      { "t": 110625, "d": 2, "k": "battle-attack-remnants" },
-      { "t": 110625, "d": 3, "k": "battle-attack-remnants" },
-      { "t": 110812.5, "d": 0 },
-      { "t": 111000, "d": 1, "l": 1453.125 },
-      { "t": 112125, "d": 5, "k": "battle-prepare-remnants" },
-      { "t": 112500, "d": 2, "k": "battle-dodge-remnants" },
-      { "t": 112500, "d": 7, "k": "noanim" }
+      {
+        "t": 5625,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 6000,
+        "d": 0,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 6000,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 8625,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 9000,
+        "d": 0,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 12000,
+        "d": 3,
+        "l": 375
+      },
+      {
+        "t": 12375,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 12750,
+        "d": 0,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 12750,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 13500,
+        "d": 2,
+        "l": 140.625
+      },
+      {
+        "t": 13875,
+        "d": 3,
+        "l": 140.625
+      },
+      {
+        "t": 14062.5,
+        "d": 0,
+        "l": 140.625
+      },
+      {
+        "t": 14437.5,
+        "d": 1
+      },
+      {
+        "t": 14625,
+        "d": 2
+      },
+      {
+        "t": 14812.5,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 15000,
+        "d": 3,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 15000,
+        "d": 0,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 15375,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 15750,
+        "d": 1,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 15750,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 16500,
+        "d": 2,
+        "l": 234.375
+      },
+      {
+        "t": 16875,
+        "d": 1
+      },
+      {
+        "t": 17062.5,
+        "d": 0
+      },
+      {
+        "t": 17250,
+        "d": 2
+      },
+      {
+        "t": 17625,
+        "d": 3
+      },
+      {
+        "t": 18000,
+        "d": 1,
+        "l": 328.125
+      },
+      {
+        "t": 18000,
+        "d": 2,
+        "l": 328.125
+      },
+      {
+        "t": 18000,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 18562.5,
+        "d": 0,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 18562.5,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 19125,
+        "d": 3,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 19500,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 20250,
+        "d": 3
+      },
+      {
+        "t": 20250,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 20625,
+        "d": 1,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 20625,
+        "d": 0,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 20625,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 21000,
+        "d": 3,
+        "l": 187.5
+      },
+      {
+        "t": 21562.5,
+        "d": 2,
+        "l": 515.625
+      },
+      {
+        "t": 21750,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 22125,
+        "d": 0,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 22125,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 22500,
+        "d": 3,
+        "l": 187.5
+      },
+      {
+        "t": 23062.5,
+        "d": 2,
+        "l": 500.000000000001
+      },
+      {
+        "t": 23625,
+        "d": 0,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 24000,
+        "d": 1,
+        "l": 843.75,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 24000,
+        "d": 6
+      },
+      {
+        "t": 24375,
+        "d": 4
+      },
+      {
+        "t": 24562.5,
+        "d": 7
+      },
+      {
+        "t": 24750,
+        "d": 6
+      },
+      {
+        "t": 25125,
+        "d": 4
+      },
+      {
+        "t": 25312.5,
+        "d": 7
+      },
+      {
+        "t": 25500,
+        "d": 5
+      },
+      {
+        "t": 25687.5,
+        "d": 7
+      },
+      {
+        "t": 25875,
+        "d": 6
+      },
+      {
+        "t": 26062.5,
+        "d": 4
+      },
+      {
+        "t": 26250,
+        "d": 6
+      },
+      {
+        "t": 26250,
+        "d": 7
+      },
+      {
+        "t": 26625,
+        "d": 5
+      },
+      {
+        "t": 26812.5,
+        "d": 4
+      },
+      {
+        "t": 27000,
+        "d": 2
+      },
+      {
+        "t": 27375,
+        "d": 3
+      },
+      {
+        "t": 27562.5,
+        "d": 0
+      },
+      {
+        "t": 27750,
+        "d": 2
+      },
+      {
+        "t": 28125,
+        "d": 3
+      },
+      {
+        "t": 28312.5,
+        "d": 0
+      },
+      {
+        "t": 28523.4375,
+        "d": 1
+      },
+      {
+        "t": 28687.5,
+        "d": 0
+      },
+      {
+        "t": 28875,
+        "d": 2
+      },
+      {
+        "t": 29062.5,
+        "d": 3
+      },
+      {
+        "t": 29250,
+        "d": 1
+      },
+      {
+        "t": 29250,
+        "d": 0
+      },
+      {
+        "t": 29437.5,
+        "d": 3
+      },
+      {
+        "t": 29625,
+        "d": 0
+      },
+      {
+        "t": 29812.5,
+        "d": 3
+      },
+      {
+        "t": 30000,
+        "d": 2
+      },
+      {
+        "t": 30000,
+        "d": 5
+      },
+      {
+        "t": 30375,
+        "d": 4
+      },
+      {
+        "t": 30562.5,
+        "d": 7
+      },
+      {
+        "t": 30750,
+        "d": 5
+      },
+      {
+        "t": 31125,
+        "d": 6
+      },
+      {
+        "t": 31500,
+        "d": 7
+      },
+      {
+        "t": 31875,
+        "d": 4
+      },
+      {
+        "t": 32062.5,
+        "d": 7
+      },
+      {
+        "t": 32250,
+        "d": 5
+      },
+      {
+        "t": 32437.5,
+        "d": 6
+      },
+      {
+        "t": 32625,
+        "d": 6
+      },
+      {
+        "t": 33000,
+        "d": 7,
+        "l": 328.125
+      },
+      {
+        "t": 33000,
+        "d": 5
+      },
+      {
+        "t": 33000,
+        "d": 1
+      },
+      {
+        "t": 33375,
+        "d": 3
+      },
+      {
+        "t": 33562.5,
+        "d": 0
+      },
+      {
+        "t": 33750,
+        "d": 2
+      },
+      {
+        "t": 34125,
+        "d": 3
+      },
+      {
+        "t": 34500,
+        "d": 2
+      },
+      {
+        "t": 34875,
+        "d": 0
+      },
+      {
+        "t": 35062.5,
+        "d": 2
+      },
+      {
+        "t": 35062.5,
+        "d": 3
+      },
+      {
+        "t": 35250,
+        "d": 1
+      },
+      {
+        "t": 35437.5,
+        "d": 2
+      },
+      {
+        "t": 35625,
+        "d": 0
+      },
+      {
+        "t": 35812.5,
+        "d": 2,
+        "l": 421.875
+      },
+      {
+        "t": 35812.5,
+        "d": 1
+      },
+      {
+        "t": 36375,
+        "d": 6
+      },
+      {
+        "t": 36562.5,
+        "d": 4,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 36750,
+        "d": 1,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 36750,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 37687.5,
+        "d": 5
+      },
+      {
+        "t": 37875,
+        "d": 7
+      },
+      {
+        "t": 38250,
+        "d": 6
+      },
+      {
+        "t": 38625,
+        "d": 4
+      },
+      {
+        "t": 38625,
+        "d": 3,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 39000,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 39375,
+        "d": 7
+      },
+      {
+        "t": 39750,
+        "d": 5
+      },
+      {
+        "t": 40125,
+        "d": 4
+      },
+      {
+        "t": 40125,
+        "d": 0
+      },
+      {
+        "t": 40312.5,
+        "d": 7
+      },
+      {
+        "t": 40312.5,
+        "d": 3
+      },
+      {
+        "t": 40500,
+        "d": 4
+      },
+      {
+        "t": 40500,
+        "d": 1
+      },
+      {
+        "t": 40687.5,
+        "d": 5
+      },
+      {
+        "t": 40687.5,
+        "d": 2
+      },
+      {
+        "t": 40875,
+        "d": 6
+      },
+      {
+        "t": 40875,
+        "d": 0
+      },
+      {
+        "t": 41062.5,
+        "d": 7
+      },
+      {
+        "t": 41062.5,
+        "d": 1
+      },
+      {
+        "t": 41250,
+        "d": 6
+      },
+      {
+        "t": 41250,
+        "d": 2
+      },
+      {
+        "t": 41625,
+        "d": 5
+      },
+      {
+        "t": 41718.75,
+        "d": 3
+      },
+      {
+        "t": 41812.5,
+        "d": 0
+      },
+      {
+        "t": 42000,
+        "d": 4,
+        "l": 609.375
+      },
+      {
+        "t": 42375,
+        "d": 0
+      },
+      {
+        "t": 42562.5,
+        "d": 3,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 42750,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 43687.5,
+        "d": 1
+      },
+      {
+        "t": 43875,
+        "d": 0
+      },
+      {
+        "t": 44250,
+        "d": 2
+      },
+      {
+        "t": 44625,
+        "d": 3
+      },
+      {
+        "t": 44625,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 45000,
+        "d": 1,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 45000,
+        "d": 0,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 45000,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 45375,
+        "d": 3
+      },
+      {
+        "t": 45750,
+        "d": 2
+      },
+      {
+        "t": 46125,
+        "d": 3
+      },
+      {
+        "t": 46312.5,
+        "d": 0,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 46500,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 47062.5,
+        "d": 3
+      },
+      {
+        "t": 47250,
+        "d": 0
+      },
+      {
+        "t": 47390.625,
+        "d": 2
+      },
+      {
+        "t": 47507.8125,
+        "d": 3
+      },
+      {
+        "t": 47625,
+        "d": 0
+      },
+      {
+        "t": 47765.625,
+        "d": 3
+      },
+      {
+        "t": 47882.8125,
+        "d": 1
+      },
+      {
+        "t": 48000,
+        "d": 0,
+        "l": 421.875
+      },
+      {
+        "t": 48046.875,
+        "d": 2,
+        "l": 375
+      },
+      {
+        "t": 48375,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 48750,
+        "d": 3,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 48750,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 49125,
+        "d": 1
+      },
+      {
+        "t": 49312.5,
+        "d": 2
+      },
+      {
+        "t": 49312.5,
+        "d": 3
+      },
+      {
+        "t": 49500,
+        "d": 0
+      },
+      {
+        "t": 49875,
+        "d": 3,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 50250,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 51000,
+        "d": 7
+      },
+      {
+        "t": 51375,
+        "d": 4
+      },
+      {
+        "t": 51562.5,
+        "d": 5
+      },
+      {
+        "t": 51937.5,
+        "d": 4
+      },
+      {
+        "t": 52125,
+        "d": 7
+      },
+      {
+        "t": 52312.5,
+        "d": 6,
+        "k": "battle-pepare-remnants"
+      },
+      {
+        "t": 52500,
+        "d": 0,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 52500,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 52875,
+        "d": 4
+      },
+      {
+        "t": 53250,
+        "d": 5
+      },
+      {
+        "t": 53625,
+        "d": 1,
+        "l": 328.125,
+        "k": "battle-pepare-remnants"
+      },
+      {
+        "t": 54000,
+        "d": 2,
+        "k": "noanim"
+      },
+      {
+        "t": 54000,
+        "d": 6
+      },
+      {
+        "t": 54046.875,
+        "d": 4,
+        "l": 281.25
+      },
+      {
+        "t": 54046.875,
+        "d": 3,
+        "l": 281.25,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 54375,
+        "d": 7,
+        "k": "battle-pepare-remnants"
+      },
+      {
+        "t": 54750,
+        "d": 0,
+        "l": 328.125,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 54750,
+        "d": 5,
+        "k": "noanim"
+      },
+      {
+        "t": 55031.25,
+        "d": 3,
+        "l": 46.875
+      },
+      {
+        "t": 55125,
+        "d": 2,
+        "l": 890.625
+      },
+      {
+        "t": 55125,
+        "d": 5,
+        "l": 515.625
+      },
+      {
+        "t": 56062.5,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 56250,
+        "d": 0,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 56250,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 56250,
+        "d": 7
+      },
+      {
+        "t": 56625,
+        "d": 3,
+        "l": 1078.125
+      },
+      {
+        "t": 56625,
+        "d": 4,
+        "l": 1078.125
+      },
+      {
+        "t": 56812.5,
+        "d": 2,
+        "l": 140.625
+      },
+      {
+        "t": 56812.5,
+        "d": 5,
+        "l": 140.625
+      },
+      {
+        "t": 57000,
+        "d": 1,
+        "l": 703.125
+      },
+      {
+        "t": 57000,
+        "d": 6,
+        "l": 703.125
+      },
+      {
+        "t": 58125,
+        "d": 2
+      },
+      {
+        "t": 58125,
+        "d": 5
+      },
+      {
+        "t": 58312.5,
+        "d": 3
+      },
+      {
+        "t": 58312.5,
+        "d": 4,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 58500,
+        "d": 1,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 58500,
+        "d": 6,
+        "k": "noanim"
+      },
+      {
+        "t": 58875,
+        "d": 7
+      },
+      {
+        "t": 58875,
+        "d": 0,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 59062.5,
+        "d": 2,
+        "l": 515.625,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 59062.5,
+        "d": 5,
+        "l": 515.625
+      },
+      {
+        "t": 60000,
+        "d": 6,
+        "l": 1265.625
+      },
+      {
+        "t": 60000,
+        "d": 0,
+        "l": 515.625
+      },
+      {
+        "t": 60750,
+        "d": 2,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 61125,
+        "d": 1,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 61125,
+        "d": 3,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 61687.5,
+        "d": 0
+      },
+      {
+        "t": 61875,
+        "d": 2
+      },
+      {
+        "t": 61875,
+        "d": 3
+      },
+      {
+        "t": 61875,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 62062.5,
+        "d": 0
+      },
+      {
+        "t": 62250,
+        "d": 2,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 62250,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 62273.4375,
+        "d": 3,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 62625,
+        "d": 3
+      },
+      {
+        "t": 62812.5,
+        "d": 1,
+        "l": 140.625
+      },
+      {
+        "t": 63000,
+        "d": 0,
+        "l": 656.25
+      },
+      {
+        "t": 63187.5,
+        "d": 4
+      },
+      {
+        "t": 63375,
+        "d": 7
+      },
+      {
+        "t": 63562.5,
+        "d": 5
+      },
+      {
+        "t": 63750,
+        "d": 7
+      },
+      {
+        "t": 63937.5,
+        "d": 6
+      },
+      {
+        "t": 64148.4375,
+        "d": 4
+      },
+      {
+        "t": 64687.5,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 64687.5,
+        "d": 6
+      },
+      {
+        "t": 64875,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 64875,
+        "d": 4
+      },
+      {
+        "t": 64875,
+        "d": 5
+      },
+      {
+        "t": 65062.5,
+        "d": 7
+      },
+      {
+        "t": 65250,
+        "d": 4
+      },
+      {
+        "t": 65437.5,
+        "d": 5
+      },
+      {
+        "t": 65625,
+        "d": 4
+      },
+      {
+        "t": 65812.5,
+        "d": 7
+      },
+      {
+        "t": 66000,
+        "d": 6,
+        "l": 328.125
+      },
+      {
+        "t": 66375,
+        "d": 5
+      },
+      {
+        "t": 66562.5,
+        "d": 6,
+        "l": 328.125
+      },
+      {
+        "t": 66937.5,
+        "d": 5
+      },
+      {
+        "t": 67125,
+        "d": 7,
+        "l": 328.125,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 67312.5,
+        "d": 2,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 67312.5,
+        "d": 4,
+        "l": 328.125,
+        "k": "noanim"
+      },
+      {
+        "t": 67687.5,
+        "d": 6
+      },
+      {
+        "t": 68062.5,
+        "d": 5
+      },
+      {
+        "t": 68062.5,
+        "d": 7,
+        "l": 328.125
+      },
+      {
+        "t": 68625,
+        "d": 4,
+        "l": 328.125
+      },
+      {
+        "t": 68906.25,
+        "d": 7
+      },
+      {
+        "t": 68953.125,
+        "d": 5
+      },
+      {
+        "t": 69187.5,
+        "d": 6
+      },
+      {
+        "t": 69375,
+        "d": 7
+      },
+      {
+        "t": 69750,
+        "d": 5
+      },
+      {
+        "t": 69937.5,
+        "d": 4,
+        "l": 23.4375
+      },
+      {
+        "t": 70125,
+        "d": 7
+      },
+      {
+        "t": 70312.5,
+        "d": 6
+      },
+      {
+        "t": 70687.5,
+        "d": 6
+      },
+      {
+        "t": 70875,
+        "d": 7
+      },
+      {
+        "t": 71250,
+        "d": 5
+      },
+      {
+        "t": 71437.5,
+        "d": 4
+      },
+      {
+        "t": 71625,
+        "d": 6
+      },
+      {
+        "t": 71625,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 71812.5,
+        "d": 7
+      },
+      {
+        "t": 72000,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 72000,
+        "d": 5
+      },
+      {
+        "t": 72375,
+        "d": 7
+      },
+      {
+        "t": 72562.5,
+        "d": 6
+      },
+      {
+        "t": 72937.5,
+        "d": 4,
+        "l": 328.125
+      },
+      {
+        "t": 73312.5,
+        "d": 5,
+        "l": 515.625
+      },
+      {
+        "t": 73500,
+        "d": 0
+      },
+      {
+        "t": 73687.5,
+        "d": 1
+      },
+      {
+        "t": 73875,
+        "d": 4
+      },
+      {
+        "t": 73875,
+        "d": 2
+      },
+      {
+        "t": 74062.5,
+        "d": 3
+      },
+      {
+        "t": 74062.5,
+        "d": 7,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 74250,
+        "d": 2,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 74250,
+        "d": 1,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 74250,
+        "d": 6,
+        "k": "noanim"
+      },
+      {
+        "t": 74437.5,
+        "d": 7
+      },
+      {
+        "t": 74437.5,
+        "d": 0
+      },
+      {
+        "t": 74625,
+        "d": 5
+      },
+      {
+        "t": 74625,
+        "d": 2
+      },
+      {
+        "t": 74812.5,
+        "d": 7
+      },
+      {
+        "t": 74812.5,
+        "d": 3
+      },
+      {
+        "t": 75000,
+        "d": 6,
+        "l": 515.625
+      },
+      {
+        "t": 75187.5,
+        "d": 3
+      },
+      {
+        "t": 75375,
+        "d": 2
+      },
+      {
+        "t": 75562.5,
+        "d": 4,
+        "l": 875.000000000004
+      },
+      {
+        "t": 75562.5,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 75750,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 75750,
+        "d": 0,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 76125,
+        "d": 3
+      },
+      {
+        "t": 76687.5,
+        "d": 3
+      },
+      {
+        "t": 76875,
+        "d": 2
+      },
+      {
+        "t": 76875,
+        "d": 6,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 77062.5,
+        "d": 1
+      },
+      {
+        "t": 77250,
+        "d": 0,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 77250,
+        "d": 2,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 77250,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 77625,
+        "d": 3
+      },
+      {
+        "t": 77625,
+        "d": 5,
+        "l": 328.125
+      },
+      {
+        "t": 77812.5,
+        "d": 0
+      },
+      {
+        "t": 78000,
+        "d": 2
+      },
+      {
+        "t": 78000,
+        "d": 3
+      },
+      {
+        "t": 78000,
+        "d": 4,
+        "l": 890.625
+      },
+      {
+        "t": 78187.5,
+        "d": 1
+      },
+      {
+        "t": 78281.25,
+        "d": 3
+      },
+      {
+        "t": 78375,
+        "d": 0
+      },
+      {
+        "t": 78562.5,
+        "d": 1,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 78750,
+        "d": 0,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 78750,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 78937.5,
+        "d": 3
+      },
+      {
+        "t": 78937.5,
+        "d": 7
+      },
+      {
+        "t": 79031.25,
+        "d": 4
+      },
+      {
+        "t": 79312.5,
+        "d": 2,
+        "l": 328.125
+      },
+      {
+        "t": 79312.5,
+        "d": 5
+      },
+      {
+        "t": 79500,
+        "d": 7,
+        "l": 328.125
+      },
+      {
+        "t": 79875,
+        "d": 1
+      },
+      {
+        "t": 79875,
+        "d": 5
+      },
+      {
+        "t": 80062.5,
+        "d": 7,
+        "l": 328.125
+      },
+      {
+        "t": 80250,
+        "d": 0,
+        "l": 328.125
+      },
+      {
+        "t": 80437.5,
+        "d": 2,
+        "l": 140.625
+      },
+      {
+        "t": 80437.5,
+        "d": 5
+      },
+      {
+        "t": 80625,
+        "d": 6
+      },
+      {
+        "t": 80812.5,
+        "d": 3,
+        "l": 328.125
+      },
+      {
+        "t": 80812.5,
+        "d": 1,
+        "l": 328.125
+      },
+      {
+        "t": 80812.5,
+        "d": 4,
+        "l": 515.625
+      },
+      {
+        "t": 81187.5,
+        "d": 7
+      },
+      {
+        "t": 81281.25,
+        "d": 6
+      },
+      {
+        "t": 81375,
+        "d": 0
+      },
+      {
+        "t": 81562.5,
+        "d": 3,
+        "l": 140.625,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 81750,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 81937.5,
+        "d": 3
+      },
+      {
+        "t": 81937.5,
+        "d": 6,
+        "l": 328.125
+      },
+      {
+        "t": 82125,
+        "d": 0
+      },
+      {
+        "t": 82312.5,
+        "d": 2
+      },
+      {
+        "t": 82500,
+        "d": 1
+      },
+      {
+        "t": 82500,
+        "d": 7
+      },
+      {
+        "t": 82593.75,
+        "d": 3
+      },
+      {
+        "t": 82687.5,
+        "d": 2
+      },
+      {
+        "t": 82875,
+        "d": 3
+      },
+      {
+        "t": 82875,
+        "d": 5
+      },
+      {
+        "t": 83062.5,
+        "d": 0
+      },
+      {
+        "t": 83250,
+        "d": 2
+      },
+      {
+        "t": 83250,
+        "d": 7
+      },
+      {
+        "t": 83437.5,
+        "d": 3,
+        "l": 140.625,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 83625,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 83625,
+        "d": 4
+      },
+      {
+        "t": 83812.5,
+        "d": 0
+      },
+      {
+        "t": 83812.5,
+        "d": 7,
+        "l": 515.625
+      },
+      {
+        "t": 84187.5,
+        "d": 3
+      },
+      {
+        "t": 84187.5,
+        "d": 4
+      },
+      {
+        "t": 84281.25,
+        "d": 6
+      },
+      {
+        "t": 84375,
+        "d": 0
+      },
+      {
+        "t": 84562.5,
+        "d": 1
+      },
+      {
+        "t": 84750,
+        "d": 0
+      },
+      {
+        "t": 84843.75,
+        "d": 1
+      },
+      {
+        "t": 84937.5,
+        "d": 3,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 85125,
+        "d": 1,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 85125,
+        "d": 0,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 85125,
+        "d": 4
+      },
+      {
+        "t": 85312.5,
+        "d": 3
+      },
+      {
+        "t": 85312.5,
+        "d": 6,
+        "l": 328.125
+      },
+      {
+        "t": 85500,
+        "d": 2
+      },
+      {
+        "t": 85687.5,
+        "d": 2
+      },
+      {
+        "t": 85875,
+        "d": 0
+      },
+      {
+        "t": 85875,
+        "d": 7
+      },
+      {
+        "t": 86062.5,
+        "d": 0
+      },
+      {
+        "t": 86062.5,
+        "d": 4
+      },
+      {
+        "t": 86250,
+        "d": 2
+      },
+      {
+        "t": 86250,
+        "d": 5
+      },
+      {
+        "t": 86437.5,
+        "d": 5
+      },
+      {
+        "t": 86625,
+        "d": 3,
+        "l": 140.625
+      },
+      {
+        "t": 86625,
+        "d": 4
+      },
+      {
+        "t": 86812.5,
+        "d": 7,
+        "l": 796.875
+      },
+      {
+        "t": 86812.5,
+        "d": 2
+      },
+      {
+        "t": 87000,
+        "d": 0,
+        "l": 328.125
+      },
+      {
+        "t": 87375,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 87750,
+        "d": 0,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 88500,
+        "d": 2,
+        "l": 140.625
+      },
+      {
+        "t": 88875,
+        "d": 3,
+        "l": 140.625
+      },
+      {
+        "t": 89062.5,
+        "d": 0,
+        "l": 140.625
+      },
+      {
+        "t": 89437.5,
+        "d": 1
+      },
+      {
+        "t": 89625,
+        "d": 3
+      },
+      {
+        "t": 89812.5,
+        "d": 0
+      },
+      {
+        "t": 90000,
+        "d": 1
+      },
+      {
+        "t": 90000,
+        "d": 2
+      },
+      {
+        "t": 90093.75,
+        "d": 3,
+        "l": 281.25
+      },
+      {
+        "t": 90375,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 90750,
+        "d": 2,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 90750,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 91500,
+        "d": 0,
+        "l": 234.375
+      },
+      {
+        "t": 91875,
+        "d": 1
+      },
+      {
+        "t": 92062.5,
+        "d": 3
+      },
+      {
+        "t": 92250,
+        "d": 2
+      },
+      {
+        "t": 92625,
+        "d": 0,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 93000,
+        "d": 3,
+        "k": "noanim"
+      },
+      {
+        "t": 93046.875,
+        "d": 2,
+        "l": 281.25,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 93562.5,
+        "d": 1
+      },
+      {
+        "t": 94312.5,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 94500,
+        "d": 1,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 94500,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 95250,
+        "d": 0
+      },
+      {
+        "t": 95625,
+        "d": 3
+      },
+      {
+        "t": 95812.5,
+        "d": 2
+      },
+      {
+        "t": 96000,
+        "d": 1
+      },
+      {
+        "t": 96562.5,
+        "d": 2,
+        "l": 515.625
+      },
+      {
+        "t": 97125,
+        "d": 3,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 97500,
+        "d": 1,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 97500,
+        "d": 0,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 98062.5,
+        "d": 2,
+        "l": 515.625
+      },
+      {
+        "t": 98625,
+        "d": 1,
+        "l": 843.75
+      },
+      {
+        "t": 99000,
+        "d": 6
+      },
+      {
+        "t": 99375,
+        "d": 4
+      },
+      {
+        "t": 99562.5,
+        "d": 7
+      },
+      {
+        "t": 99773.4375,
+        "d": 6
+      },
+      {
+        "t": 100125,
+        "d": 4
+      },
+      {
+        "t": 100312.5,
+        "d": 7
+      },
+      {
+        "t": 100500,
+        "d": 5
+      },
+      {
+        "t": 100687.5,
+        "d": 7
+      },
+      {
+        "t": 100875,
+        "d": 4
+      },
+      {
+        "t": 101062.5,
+        "d": 5
+      },
+      {
+        "t": 101250,
+        "d": 6
+      },
+      {
+        "t": 101625,
+        "d": 6
+      },
+      {
+        "t": 102000,
+        "d": 2
+      },
+      {
+        "t": 102000,
+        "d": 6
+      },
+      {
+        "t": 102375,
+        "d": 0
+      },
+      {
+        "t": 102375,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 102562.5,
+        "d": 3
+      },
+      {
+        "t": 102750,
+        "d": 1,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 102750,
+        "d": 2,
+        "l": 234.375,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 102750,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 103125,
+        "d": 3
+      },
+      {
+        "t": 103312.5,
+        "d": 0
+      },
+      {
+        "t": 103500,
+        "d": 1
+      },
+      {
+        "t": 103687.5,
+        "d": 0
+      },
+      {
+        "t": 103875,
+        "d": 3
+      },
+      {
+        "t": 104062.5,
+        "d": 1
+      },
+      {
+        "t": 104250,
+        "d": 2
+      },
+      {
+        "t": 104625,
+        "d": 2
+      },
+      {
+        "t": 105000,
+        "d": 5
+      },
+      {
+        "t": 105375,
+        "d": 4
+      },
+      {
+        "t": 105562.5,
+        "d": 7
+      },
+      {
+        "t": 105750,
+        "d": 5
+      },
+      {
+        "t": 106125,
+        "d": 6
+      },
+      {
+        "t": 106500,
+        "d": 5
+      },
+      {
+        "t": 106875,
+        "d": 5
+      },
+      {
+        "t": 107062.5,
+        "d": 6
+      },
+      {
+        "t": 107250,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 107625,
+        "d": 0,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 107625,
+        "d": 7,
+        "k": "noanim"
+      },
+      {
+        "t": 108000,
+        "d": 1
+      },
+      {
+        "t": 108375,
+        "d": 3
+      },
+      {
+        "t": 108562.5,
+        "d": 0
+      },
+      {
+        "t": 108750,
+        "d": 1
+      },
+      {
+        "t": 109125,
+        "d": 2
+      },
+      {
+        "t": 109500,
+        "d": 1
+      },
+      {
+        "t": 109875,
+        "d": 1
+      },
+      {
+        "t": 110062.5,
+        "d": 2
+      },
+      {
+        "t": 110250,
+        "d": 1,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 110625,
+        "d": 2,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 110625,
+        "d": 3,
+        "k": "battle-attack-remnants"
+      },
+      {
+        "t": 110812.5,
+        "d": 0
+      },
+      {
+        "t": 111000,
+        "d": 1,
+        "l": 1453.125
+      },
+      {
+        "t": 112125,
+        "d": 5,
+        "k": "battle-prepare-remnants"
+      },
+      {
+        "t": 112500,
+        "d": 2,
+        "k": "battle-dodge-remnants"
+      },
+      {
+        "t": 112500,
+        "d": 7,
+        "k": "noanim"
+      }
     ]
   },
-  "generatedBy": "Friday Night Funkin' - v0.8.3 (develop : ec868f8) PROTOTYPE"
+  "_editor": {
+    "eventLayers": [],
+    "comments": [],
+    "subBeatSnaps": {}
+  },
+  "generatedBy": "Friday Night Funkin' - v0.8.7"
 }

@@ -1,9 +1,9 @@
 {
   "version": "2.0.0",
   "scrollSpeed": {
-    "easy": 2.2,
-    "normal": 2.4,
-    "hard": 2.6
+    "easy": 2.3,
+    "normal": 2.5,
+    "hard": 2.7
   },
   "events": [
     {
@@ -14,6 +14,8 @@
         "ease": "INSTANT",
         "easeDir": "Out",
         "mode": "direct",
+        "widescreenScaleX": 0,
+        "widescreenScaleY": 0,
         "zoom": 0.6
       }
     },
@@ -69,6 +71,22 @@
       }
     },
     {
+      "t": 0,
+      "e": "RemnantsHudOpacity",
+      "v": {
+        "disable": true,
+        "disableAfter": false,
+        "duration": 4,
+        "ease": "linear",
+        "easeDir": "In",
+        "endOpacity": 0,
+        "restartTween": false,
+        "retro": false,
+        "retroSteps": 5,
+        "startOpacity": 0
+      }
+    },
+    {
       "t": 75,
       "e": "SetCameraBop",
       "v": {
@@ -97,7 +115,25 @@
         "ease": "smootherStep",
         "easeDir": "InOut",
         "mode": "direct",
+        "widescreenScaleX": 0,
+        "widescreenScaleY": 0,
         "zoom": 0.5
+      }
+    },
+    {
+      "t": 18000,
+      "e": "RemnantsHudOpacity",
+      "v": {
+        "disable": false,
+        "disableAfter": false,
+        "duration": 16,
+        "ease": "smootherStep",
+        "easeDir": "InOut",
+        "endOpacity": 1,
+        "restartTween": true,
+        "retro": false,
+        "retroSteps": 5,
+        "startOpacity": 0
       }
     },
     {
@@ -8845,13 +8881,13 @@
         "t": 131250,
         "d": 1,
         "l": 575.000000000006,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 131550,
         "d": 3,
         "l": 275.000000000006,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 131868.75,
@@ -8861,12 +8897,12 @@
       {
         "t": 131868.75,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 132000,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 132000,
@@ -8876,22 +8912,22 @@
       {
         "t": 132075,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 132150,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 132225,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 132300,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 132300,
@@ -8901,107 +8937,107 @@
       {
         "t": 132375,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 132450,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 132525,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 132600,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 132675,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 132750,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 132825,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 132900,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 132975,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 133050,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 133125,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 133200,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 133275,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 133350,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 133425,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 133500,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 133575,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 133650,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 133725,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 133800,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 133875,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 133875,
@@ -9011,28 +9047,28 @@
       {
         "t": 133950,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 134025,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 134100,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 134175,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 134250,
         "d": 0,
         "l": 112.5,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 134400,
@@ -9045,5 +9081,10 @@
       }
     ]
   },
-  "generatedBy": "Friday Night Funkin' - v0.8.5"
+  "_editor": {
+    "eventLayers": [],
+    "comments": [],
+    "subBeatSnaps": {}
+  },
+  "generatedBy": "Friday Night Funkin' - v0.8.7"
 }

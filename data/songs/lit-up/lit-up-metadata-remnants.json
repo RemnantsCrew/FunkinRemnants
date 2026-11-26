@@ -1,5 +1,5 @@
 {
-  "version": "2.2.4",
+  "version": "2.2.8",
   "songName": "Lit Up (Remnants Mix)",
   "artist": "DagaiTai (ft. yusxki)",
   "charter": "Sammy The Goog",
@@ -17,10 +17,23 @@
     },
     "stage": "phillyStreetsRemnants",
     "noteStyle": "funkin",
-    "ratings": { "easy": 3, "normal": 4, "hard": 5 },
+    "ratings": {
+      "easy": 3,
+      "normal": 5,
+      "hard": 8
+    },
     "album": "remnants",
-    "stickerPack": "remnants-pico-weekend1"
+    "stickerPack": "remnants-pico-weekend1",
+    "previewStart": 0.434693603767977,
+    "previewEnd": 0.608586984173464
   },
-  "generatedBy": "Friday Night Funkin' - v0.8.3 (develop : ec868f8) PROTOTYPE",
-  "timeChanges": [{ "t": 0, "b": 0, "bpm": 176, "bt": [4, 4, 4, 4] }]
+  "generatedBy": "Friday Night Funkin' - v0.8.7",
+  "timeChanges": [
+    {
+      "t": 0,
+      "b": 0,
+      "bpm": 176,
+      "bt": [4, 4, 4, 4]
+    }
+  ]
 }

@@ -1,14 +1,14 @@
 {
-  "version": "2.2.4",
+  "version": "2.2.8",
   "songName": "Remnants Erect!",
   "artist": "Jotacast (ft. MarkedAman & Lunarzova)",
-  "charter": "Plush",
+  "charter": "Plush + Sammy The Goog",
   "offsets": {},
   "playData": {
     "difficulties": ["erect", "nightmare"],
     "characters": {
       "player": "bf-default-remnants",
-      "girlfriend": "podium-girls",
+      "girlfriend": "gf-podium",
       "opponent": "bf-remnants-opponent",
       "instrumental": "erect",
       "opponentVocals": ["bf-remnants-opponent"],
@@ -16,10 +16,22 @@
     },
     "stage": "sketchRemnantsErect",
     "noteStyle": "funkin",
-    "ratings": { "erect": 10, "nightmare": 11 },
+    "ratings": {
+      "erect": 9,
+      "nightmare": 10
+    },
     "album": "remnants",
-    "stickerPack": "remnants-test"
+    "stickerPack": "remnants-test",
+    "previewStart": 0.505244662045252,
+    "previewEnd": 0.729815388393907
   },
-  "generatedBy": "Friday Night Funkin' - v0.8.3 (develop : ec868f8) PROTOTYPE",
-  "timeChanges": [{ "t": 0, "b": 0, "bpm": 150, "bt": [4, 4, 4, 4] }]
+  "generatedBy": "Friday Night Funkin' - v0.8.7",
+  "timeChanges": [
+    {
+      "t": 0,
+      "b": 0,
+      "bpm": 150,
+      "bt": [4, 4, 4, 4]
+    }
+  ]
 }

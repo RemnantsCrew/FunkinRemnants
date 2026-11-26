@@ -1,5 +1,5 @@
 {
-  "version": "2.2.4",
+  "version": "2.2.8",
   "songName": "Eggnog (Remnants Mix)",
   "artist": "Jotacast (ft. TRAF & PrinceLOLZ)",
   "charter": "RhysRJJ",
@@ -10,13 +10,29 @@
       "player": "bf-remnants-christmas",
       "girlfriend": "gf-remnants-christmas",
       "opponent": "parents-christmas-remnants",
-      "instrumental": "remnants"
+      "instrumental": "remnants",
+      "opponentVocals": ["parents-christmas-remnants"],
+      "playerVocals": ["bf-remnants-christmas"]
     },
     "stage": "mallXmasRemnants",
     "noteStyle": "funkin",
-    "ratings": { "easy": 4, "normal": 5, "hard": 6 },
-    "album": "remnants"
+    "ratings": {
+      "easy": 2,
+      "normal": 4,
+      "hard": 6
+    },
+    "album": "remnants",
+    "stickerPack": "remnants-default",
+    "previewStart": 0.261863392409301,
+    "previewEnd": 0.452270727315609
   },
-  "generatedBy": "Friday Night Funkin' - v0.8.3 (develop : ec868f8) PROTOTYPE",
-  "timeChanges": [{ "t": 0, "b": 0, "bpm": 150, "bt": [4, 4, 4, 4] }]
+  "generatedBy": "Friday Night Funkin' - v0.8.7",
+  "timeChanges": [
+    {
+      "t": 0,
+      "b": 0,
+      "bpm": 150,
+      "bt": [4, 4, 4, 4]
+    }
+  ]
 }

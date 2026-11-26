@@ -1,5 +1,5 @@
 {
-  "version": "2.2.4",
+  "version": "2.2.8",
   "songName": "Guns (Remnants Mix)",
   "artist": "The Funkin' Remnants Crew",
   "charter": "Sammy The Goog + RhysRJJ",
@@ -16,9 +16,23 @@
     },
     "stage": "tankmanBattlefieldRemnants",
     "noteStyle": "funkin",
-    "ratings": { "easy": 3, "normal": 4, "hard": 5 },
-    "album": "remnants"
+    "ratings": {
+      "easy": 4,
+      "normal": 5,
+      "hard": 8
+    },
+    "album": "remnants",
+    "stickerPack": "remnants-default",
+    "previewStart": 0.500672837003175,
+    "previewEnd": 0.643714342919732
   },
-  "generatedBy": "Friday Night Funkin' - v0.8.3 (develop : ec868f8) PROTOTYPE",
-  "timeChanges": [{ "t": 0, "b": 0, "bpm": 185, "bt": [4, 4, 4, 4] }]
+  "generatedBy": "Friday Night Funkin' - v0.8.7",
+  "timeChanges": [
+    {
+      "t": 0,
+      "b": 0,
+      "bpm": 185,
+      "bt": [4, 4, 4, 4]
+    }
+  ]
 }

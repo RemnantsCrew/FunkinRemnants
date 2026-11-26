@@ -1,5 +1,5 @@
 {
-  "version": "2.2.4",
+  "version": "2.2.8",
   "songName": "Remnants! (Remnants Mix)",
   "artist": "fishgarden",
   "charter": "Sammy The Goog",
@@ -8,25 +8,25 @@
     "difficulties": ["easy", "normal", "hard"],
     "characters": {
       "player": "bf-remnants",
-      "girlfriend": "podium-women",
-      "opponent": "bf-prototype-opponent",
+      "girlfriend": "gf-podium-prototype",
+      "opponent": "bf-prototype",
       "instrumental": "remnants",
-      "opponentVocals": ["bf-prototype-opponent"],
+      "opponentVocals": ["bf-prototype"],
       "playerVocals": ["bf-remnants"]
     },
     "stage": "sketchRemnantsRemnants",
     "noteStyle": "funkin",
     "ratings": {
-      "easy": 5,
-      "normal": 7,
-      "hard": 8
+      "easy": 2,
+      "normal": 3,
+      "hard": 7
     },
     "album": "remnants",
     "stickerPack": "remnants-remnants-test",
-    "previewStart": 0.0560756501,
-    "previewEnd": 0.170141844
+    "previewStart": 0.53192672354203,
+    "previewEnd": 0.68087471677225
   },
-  "generatedBy": "Friday Night Funkin' - v0.8.4",
+  "generatedBy": "Friday Night Funkin' - v0.8.7",
   "timeChanges": [
     {
       "t": 0,

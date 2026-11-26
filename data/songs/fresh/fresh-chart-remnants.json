@@ -2188,63 +2188,63 @@
       {
         "t": 88000,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 88500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 88750,
         "d": 0,
         "l": 187.5,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 90000,
         "d": 2,
         "l": 166.666666666657,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 90500,
         "d": 2,
         "l": 208.333333333329,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 90781.25,
         "d": 0,
         "l": 260.416666666657,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 92281.25,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 92781.25,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 94031.25,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 94281.25,
         "d": 3,
         "l": 114.583333333329,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 94562.5,
         "d": 0,
         "l": 270.833333333329,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 96000,
@@ -2254,49 +2254,49 @@
       {
         "t": 96250,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 96468.75,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 97000,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 97250,
         "d": 0,
         "l": 291.666666666657,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 97750,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 98250,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 98500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 98750,
         "d": 0,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 99000,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 99000.018,
@@ -2306,13 +2306,13 @@
       {
         "t": 99250,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 99500,
         "d": 2,
         "l": 291.684666666626,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 100000,
@@ -2322,57 +2322,57 @@
       {
         "t": 100000,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 100531.25,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 100781.25,
         "d": 1,
         "l": 156.25,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 101000,
         "d": 2,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 101250,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 101500,
         "d": 0,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 101750,
         "d": 1,
         "l": 187.5,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 102500,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 102718.75,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 103000,
         "d": 1,
         "l": 145.833333333329,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 103000.018,
@@ -2387,7 +2387,7 @@
         "t": 103500,
         "d": 1,
         "l": 250,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 103500.018,
@@ -2402,57 +2402,57 @@
       {
         "t": 104187.5,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 104354.166666667,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 104500,
         "d": 3,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 105000,
         "d": 0,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 105500,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 105750,
         "d": 0,
         "l": 375.017999999983,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 106250,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 106468.75,
         "d": 2,
         "l": 156.25,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 107000,
         "d": 0,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 107468.75,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 107500.018,
@@ -2463,7 +2463,7 @@
         "t": 107750,
         "d": 0,
         "l": 375.017999999983,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 108000,
@@ -2473,49 +2473,49 @@
       {
         "t": 108750,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 109000,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 109250,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 109500,
         "d": 0,
         "l": 250,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 110125,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 110500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 110718.768,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 111000,
         "d": 2,
         "l": 375.017999999983,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 111500,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 111500,
@@ -2525,7 +2525,7 @@
       {
         "t": 111750,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 112000,
@@ -2535,41 +2535,41 @@
       {
         "t": 112250,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 112500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 113000,
         "d": 1,
         "l": 312.517999999983,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 113500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 113750.018,
         "d": 3,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 114458.333333333,
         "d": 2,
         "l": 166.666666667012,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 114958.333333333,
         "d": 3,
         "l": 145.83333333367,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 115500,
@@ -2580,7 +2580,7 @@
         "t": 115500,
         "d": 0,
         "l": 166.666666666657,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 116000,
@@ -2590,7 +2590,7 @@
       {
         "t": 116218.75,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 116250,
@@ -2601,29 +2601,29 @@
         "t": 116500,
         "d": 3,
         "l": 187.5,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 116750,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 116958.333333333,
         "d": 2,
         "l": 125.000000000341,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 117218.75,
         "d": 0,
         "l": 125.000000000341,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 117479.166666667,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 117500.018,
@@ -2637,7 +2637,7 @@
       {
         "t": 118250,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 118500,
@@ -2647,17 +2647,17 @@
       {
         "t": 118500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 118718.75,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 119031.25,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 119500,
@@ -2667,7 +2667,7 @@
       {
         "t": 119531.25,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 120000,
@@ -2677,47 +2677,47 @@
       {
         "t": 120187.5,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 120500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 121000,
         "d": 1,
         "l": 312.517999999983,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 121500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 121750,
         "d": 3,
         "l": 125.017999999983,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 122437.5,
         "d": 2,
         "l": 187.5,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 122968.75,
         "d": 3,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 123479.166666667,
         "d": 0,
         "l": 208.333333332988,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 123500,
@@ -2730,7 +2730,7 @@
       {
         "t": 123750.018,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 124000,
@@ -2740,18 +2740,18 @@
       {
         "t": 124218.75,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 124500,
         "d": 3,
         "l": 187.5,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 124750,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 124750,
@@ -2762,18 +2762,18 @@
         "t": 124968.75,
         "d": 2,
         "l": 135.416666666657,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 125239.583333333,
         "d": 0,
         "l": 114.58333333367,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 125479.166666667,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 125500,
@@ -2788,17 +2788,17 @@
       {
         "t": 126250,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 126500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 126718.75,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 127000.018,
@@ -2808,13 +2808,13 @@
       {
         "t": 127031.25,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 127531.268,
         "d": 0,
         "l": 281.251699999999,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 128000,
@@ -3093,7 +3093,7 @@
         "t": 145791.684666667,
         "d": 1,
         "l": 208.333333333343,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 146000,
@@ -3103,7 +3103,7 @@
         "t": 146062.5,
         "d": 0,
         "l": 187.517999999983,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 146250,
@@ -3116,12 +3116,12 @@
       {
         "t": 146500,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 146750,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 146875,
@@ -3131,7 +3131,7 @@
         "t": 147000,
         "d": 2,
         "l": 291.68466666664,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 147125,
@@ -3149,7 +3149,7 @@
         "t": 147500,
         "d": 1,
         "l": 250,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 147750,
@@ -3184,7 +3184,7 @@
         "t": 149812.518,
         "d": 3,
         "l": 187.517999999983,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 150000,
@@ -3194,7 +3194,7 @@
         "t": 150062.518,
         "d": 1,
         "l": 187.5,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 150500,
@@ -3203,12 +3203,12 @@
       {
         "t": 150500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 150750,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 150875,
@@ -3218,7 +3218,7 @@
         "t": 151000,
         "d": 1,
         "l": 291.68466666664,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 151125,
@@ -3236,7 +3236,7 @@
         "t": 151500,
         "d": 0,
         "l": 250,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 151750,
@@ -3250,29 +3250,29 @@
       {
         "t": 152250,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 152500,
         "d": 1,
         "l": 104.166666666657,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 153000,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 153250,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 153500,
         "d": 3,
         "l": 312.5,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 153750,
@@ -3282,13 +3282,13 @@
       {
         "t": 154000,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 154250,
         "d": 1,
         "l": 208.333333333314,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 154500,
@@ -3298,17 +3298,17 @@
       {
         "t": 154531.25,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 154750,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 155000,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 155250,
@@ -3317,13 +3317,13 @@
       {
         "t": 155250,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 155500,
         "d": 0,
         "l": 354.166666666657,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 155500,
@@ -3338,27 +3338,27 @@
       {
         "t": 156250,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 156500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 157000,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 157250,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 157531.25,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 158000,
@@ -3368,28 +3368,28 @@
       {
         "t": 158000,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 158250,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 158500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 159000,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 159541.684666667,
         "d": 2,
         "l": 187.5,
-        "k": "perfect"
+        "k": "perfect-remnants"
       }
     ],
     "normal": [
@@ -4768,72 +4768,72 @@
       {
         "t": 88000,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 88500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 88750,
         "d": 0,
         "l": 187.5,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 90000,
         "d": 2,
         "l": 166.666666666657,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 90500,
         "d": 2,
         "l": 208.333333333329,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 90781.25,
         "d": 0,
         "l": 260.416666666657,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 92281.25,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 92531.25,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 92781.25,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 94031.25,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 94281.25,
         "d": 3,
         "l": 114.583333333329,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 94562.5,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 94812.5,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 96000,
@@ -4843,32 +4843,32 @@
       {
         "t": 96250,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 96468.75,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 97000,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 97250,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 97500,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 97750,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 98000,
@@ -4878,23 +4878,23 @@
       {
         "t": 98250,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 98343.75,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 98500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 98750,
         "d": 0,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 99000,
@@ -4904,12 +4904,12 @@
       {
         "t": 99000,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 99333.3513333333,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 99500,
@@ -4918,12 +4918,12 @@
       {
         "t": 99500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 99750,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 100000,
@@ -4933,67 +4933,67 @@
       {
         "t": 100000,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 100531.25,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 100625,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 100781.25,
         "d": 1,
         "l": 156.25,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 101000,
         "d": 2,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 101250,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 101500,
         "d": 0,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 101750,
         "d": 1,
         "l": 187.5,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 102500,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 102718.75,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 102812.5,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 103000,
         "d": 1,
         "l": 145.833333333329,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 103000.018,
@@ -5008,7 +5008,7 @@
         "t": 103500,
         "d": 1,
         "l": 250,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 103500.018,
@@ -5028,72 +5028,72 @@
       {
         "t": 104187.5,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 104354.166666667,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 104500,
         "d": 3,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 104750,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 105000,
         "d": 0,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 105500,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 105750,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 106000,
         "d": 0,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 106250,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 106468.75,
         "d": 2,
         "l": 156.25,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 106750,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 107000,
         "d": 0,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 107468.75,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 107500.018,
@@ -5103,7 +5103,7 @@
       {
         "t": 107750,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 107750.018,
@@ -5119,75 +5119,75 @@
         "t": 108000,
         "d": 0,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 108750,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 109000,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 109062.518,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 109250,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 109500,
         "d": 0,
         "l": 250,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 110125,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 110218.75,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 110500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 110718.75,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 110812.5,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 111000,
         "d": 2,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 111250,
         "d": 3,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 111500,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 111500,
@@ -5197,7 +5197,7 @@
       {
         "t": 111750,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 111750,
@@ -5211,57 +5211,57 @@
       {
         "t": 112250,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 112500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 112718.75,
         "d": 0,
         "l": 156.25,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 113000,
         "d": 1,
         "l": 312.517999999983,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 113500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 113750.018,
         "d": 3,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 114250,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 114458.333333333,
         "d": 2,
         "l": 166.666666667012,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 114958.333333333,
         "d": 3,
         "l": 145.83333333367,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 115250,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 115500,
@@ -5272,7 +5272,7 @@
         "t": 115500,
         "d": 0,
         "l": 166.666666666657,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 115750,
@@ -5281,7 +5281,7 @@
       {
         "t": 115812.5,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 116000,
@@ -5294,7 +5294,7 @@
       {
         "t": 116218.75,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 116250,
@@ -5304,35 +5304,35 @@
       {
         "t": 116312.5,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 116500,
         "d": 3,
         "l": 187.5,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 116750,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 116958.333333333,
         "d": 2,
         "l": 125.000000000341,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 117218.75,
         "d": 0,
         "l": 125.000000000341,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 117479.166666667,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 117500,
@@ -5347,7 +5347,7 @@
       {
         "t": 117750,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 118250,
@@ -5356,12 +5356,12 @@
       {
         "t": 118250,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 118375,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 118500,
@@ -5371,7 +5371,7 @@
       {
         "t": 118718.75,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 118750,
@@ -5381,17 +5381,17 @@
       {
         "t": 118833.333333333,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 119031.25,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 119281.25,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 119500,
@@ -5401,7 +5401,7 @@
       {
         "t": 119531.25,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 119750.018,
@@ -5416,62 +5416,62 @@
       {
         "t": 120187.5,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 120500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 120750,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 121000.018,
         "d": 1,
         "l": 312.517999999983,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 121500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 121750,
         "d": 3,
         "l": 125.017999999983,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 122250,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 122437.5,
         "d": 2,
         "l": 187.5,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 122968.75,
         "d": 3,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 123260.416666667,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 123479.166666667,
         "d": 0,
         "l": 208.333333332988,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 123500,
@@ -5484,7 +5484,7 @@
       {
         "t": 123750.018,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 123875,
@@ -5498,18 +5498,18 @@
       {
         "t": 124218.75,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 124312.5,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 124500,
         "d": 3,
         "l": 187.5,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 124500,
@@ -5523,19 +5523,19 @@
       {
         "t": 124843.75,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 124968.75,
         "d": 2,
         "l": 135.416666666657,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 125239.583333333,
         "d": 0,
         "l": 114.58333333367,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 125250,
@@ -5544,7 +5544,7 @@
       {
         "t": 125479.166666667,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 125500,
@@ -5559,7 +5559,7 @@
       {
         "t": 125750,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 126000,
@@ -5569,22 +5569,22 @@
       {
         "t": 126250,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 126375,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 126718.75,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 126833.333333333,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 127000,
@@ -5594,12 +5594,12 @@
       {
         "t": 127031.25,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 127281.25,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 127500,
@@ -5610,7 +5610,7 @@
         "t": 127531.25,
         "d": 0,
         "l": 281.251699999999,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 128000,
@@ -5964,13 +5964,13 @@
         "t": 145750,
         "d": 3,
         "l": 312.5,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 145791.684666667,
         "d": 1,
         "l": 208.333333333343,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 145875,
@@ -5983,12 +5983,12 @@
       {
         "t": 146062.5,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 146250,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 146250,
@@ -5997,7 +5997,7 @@
       {
         "t": 146375,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 146500,
@@ -6010,12 +6010,12 @@
       {
         "t": 146875,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 147000,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 147125,
@@ -6028,7 +6028,7 @@
       {
         "t": 147250,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 147500,
@@ -6038,7 +6038,7 @@
         "t": 147500,
         "d": 1,
         "l": 250,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 147875,
@@ -6076,7 +6076,7 @@
         "t": 149812.518,
         "d": 3,
         "l": 187.517999999983,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 149875,
@@ -6089,7 +6089,7 @@
       {
         "t": 150062.518,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 150250,
@@ -6098,12 +6098,12 @@
       {
         "t": 150250,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 150375,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 150500,
@@ -6116,13 +6116,13 @@
       {
         "t": 150875,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 151000,
         "d": 1,
         "l": 104.166666666657,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 151125,
@@ -6135,7 +6135,7 @@
       {
         "t": 151250,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 151500,
@@ -6145,7 +6145,7 @@
         "t": 151500,
         "d": 0,
         "l": 250,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 151875,
@@ -6159,39 +6159,39 @@
       {
         "t": 152250,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 152375,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 152500,
         "d": 1,
         "l": 104.166666666657,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 153000,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 153250,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 153375,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 153500,
         "d": 3,
         "l": 312.5,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 153750,
@@ -6205,18 +6205,18 @@
       {
         "t": 154000,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 154125,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 154250,
         "d": 1,
         "l": 208.333333333314,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 154500,
@@ -6226,7 +6226,7 @@
       {
         "t": 154531.25,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 154750,
@@ -6235,17 +6235,17 @@
       {
         "t": 154750,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 154875,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 155000.0001,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 155250,
@@ -6254,13 +6254,13 @@
       {
         "t": 155250,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 155500,
         "d": 0,
         "l": 354.166666666657,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 155500.0001,
@@ -6279,32 +6279,32 @@
       {
         "t": 156375,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 156500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 156750,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 157000,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 157375,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 157531.25,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 158000,
@@ -6314,38 +6314,38 @@
       {
         "t": 158000,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 158343.75,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 158500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 159000,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 159250,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 159541.666666667,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 159541.684666667,
         "d": 2,
         "l": 187.5,
-        "k": "perfect"
+        "k": "perfect-remnants"
       }
     ],
     "hard": [
@@ -8264,7 +8264,7 @@
       {
         "t": 88000,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 88000,
@@ -8274,77 +8274,77 @@
       {
         "t": 88250,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 88500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 88750,
         "d": 0,
         "l": 187.5,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 90000,
         "d": 2,
         "l": 166.666666666657,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 90281.25,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 90500,
         "d": 2,
         "l": 208.333333333329,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 90781.25,
         "d": 0,
         "l": 260.416666666657,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 92281.25,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 92531.25,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 92781.25,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 94031.25,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 94281.25,
         "d": 3,
         "l": 114.583333333329,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 94562.5,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 94812.5,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 96000,
@@ -8354,42 +8354,42 @@
       {
         "t": 96250,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 96468.75,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 96750,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 97000,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 97250,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 97500,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 97750,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 97750,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 98000,
@@ -8399,33 +8399,33 @@
       {
         "t": 98250,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 98343.75,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 98500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 98625,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 98750,
         "d": 0,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 99000,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 99000.018,
@@ -8435,17 +8435,17 @@
       {
         "t": 99000.018,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 99250,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 99333.3333333333,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 99500,
@@ -8454,12 +8454,12 @@
       {
         "t": 99500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 99750,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 100000,
@@ -8469,7 +8469,7 @@
       {
         "t": 100000,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 100000.018,
@@ -8479,72 +8479,72 @@
       {
         "t": 100531.25,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 100625,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 100781.25,
         "d": 1,
         "l": 156.25,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 101000,
         "d": 2,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 101250,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 101312.5,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 101500,
         "d": 0,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 101750,
         "d": 1,
         "l": 187.5,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 102500,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 102625,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 102718.75,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 102812.5,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 103000,
         "d": 1,
         "l": 145.833333333329,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 103000.018,
@@ -8554,7 +8554,7 @@
       {
         "t": 103250,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 103250.018,
@@ -8567,7 +8567,7 @@
       {
         "t": 103500.018,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 103500.018,
@@ -8578,7 +8578,7 @@
         "t": 103531.25,
         "d": 1,
         "l": 218.767999999997,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 103750.018,
@@ -8598,101 +8598,101 @@
       {
         "t": 104187.5,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 104270.833333333,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 104354.166666667,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 104500,
         "d": 3,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 104750,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 105000.018,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 105000.018,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 105250,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 105500,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 105500.018,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 105750,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 105875,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 106000,
         "d": 0,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 106250,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 106468.75,
         "d": 2,
         "l": 156.25,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 106750,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 107000,
         "d": 0,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 107250.018,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 107468.75,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 107500.018,
@@ -8706,7 +8706,7 @@
       {
         "t": 107718.768,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 107750.018,
@@ -8724,90 +8724,90 @@
       {
         "t": 108000.018,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 108000.018,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 108750,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 109000,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 109062.5,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 109250.018,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 109500.018,
         "d": 2,
         "l": 250,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 110125,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 110218.75,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 110312.5,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 110500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 110593.75,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 110718.75,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 110812.5,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 111000,
         "d": 2,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 111250,
         "d": 3,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 111500,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 111500,
@@ -8821,12 +8821,12 @@
       {
         "t": 111750.018,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 111750.018,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 112000,
@@ -8836,78 +8836,78 @@
       {
         "t": 112250,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 112312.5,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 112500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 112718.75,
         "d": 0,
         "l": 156.25,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 113000,
         "d": 1,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 113250,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 113500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 113750.018,
         "d": 0,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 113750.018,
         "d": 3,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 114250,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 114458.333333333,
         "d": 2,
         "l": 166.666666667012,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 114729.166666667,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 114958.333333333,
         "d": 3,
         "l": 145.83333333367,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 115250,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 115500,
@@ -8918,7 +8918,7 @@
         "t": 115500,
         "d": 0,
         "l": 166.666666666657,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 115750,
@@ -8927,12 +8927,12 @@
       {
         "t": 115750.018,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 115750.018,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 116000,
@@ -8945,7 +8945,7 @@
       {
         "t": 116218.75,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 116250,
@@ -8955,40 +8955,40 @@
       {
         "t": 116312.5,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 116500,
         "d": 3,
         "l": 187.5,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 116750,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 116833.333333333,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 116958.333333333,
         "d": 2,
         "l": 125.000000000341,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 117218.75,
         "d": 0,
         "l": 125.000000000341,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 117479.166666667,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 117500,
@@ -9006,7 +9006,7 @@
       {
         "t": 117750,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 118250,
@@ -9015,12 +9015,12 @@
       {
         "t": 118250,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 118375,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 118500,
@@ -9029,7 +9029,7 @@
       {
         "t": 118500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 118562.5,
@@ -9038,12 +9038,12 @@
       {
         "t": 118583.333333333,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 118718.75,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 118750,
@@ -9053,17 +9053,17 @@
       {
         "t": 118833.333333333,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 119031.25,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 119281.25,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 119500.018,
@@ -9078,7 +9078,7 @@
       {
         "t": 119531.25,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 119750.018,
@@ -9087,7 +9087,7 @@
       {
         "t": 119781.25,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 119875.018,
@@ -9106,83 +9106,83 @@
       {
         "t": 120187.5,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 120291.666666667,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 120500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 120750,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 121000,
         "d": 1,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 121250,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 121500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 121750.018,
         "d": 0,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 121750.018,
         "d": 3,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 122250,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 122437.5,
         "d": 2,
         "l": 187.5,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 122708.333333333,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 122968.75,
         "d": 3,
         "l": 125,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 123260.416666667,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 123479.166666667,
         "d": 0,
         "l": 208.333333332988,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 123500,
@@ -9199,12 +9199,12 @@
       {
         "t": 123750.018,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 123750.018,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 123875,
@@ -9218,18 +9218,18 @@
       {
         "t": 124218.75,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 124312.5,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 124500,
         "d": 3,
         "l": 187.5,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 124500,
@@ -9238,7 +9238,7 @@
       {
         "t": 124750,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 124750,
@@ -9248,19 +9248,19 @@
       {
         "t": 124843.75,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 124968.75,
         "d": 2,
         "l": 135.416666666657,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 125239.583333333,
         "d": 0,
         "l": 114.58333333367,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 125250,
@@ -9269,7 +9269,7 @@
       {
         "t": 125479.166666667,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 125500,
@@ -9282,7 +9282,7 @@
       {
         "t": 125750,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 125750.018,
@@ -9297,32 +9297,32 @@
       {
         "t": 126250,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 126375,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 126500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 126562.5,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 126718.75,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 126833.333333333,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 127000.018,
@@ -9332,12 +9332,12 @@
       {
         "t": 127031.25,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 127281.25,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 127500.018,
@@ -9347,12 +9347,12 @@
       {
         "t": 127531.25,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 127781.25,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 128000.018,
@@ -9822,7 +9822,7 @@
         "t": 145791.684666667,
         "d": 1,
         "l": 208.333333333002,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 145875,
@@ -9835,7 +9835,7 @@
       {
         "t": 146062.518,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 146250,
@@ -9844,12 +9844,12 @@
       {
         "t": 146250,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 146375,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 146500,
@@ -9858,12 +9858,12 @@
       {
         "t": 146500,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 146750,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 146875,
@@ -9872,12 +9872,12 @@
       {
         "t": 146875,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 147000,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 147125,
@@ -9890,7 +9890,7 @@
       {
         "t": 147250,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 147500,
@@ -9900,7 +9900,7 @@
         "t": 147500,
         "d": 1,
         "l": 250,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 147750,
@@ -9946,7 +9946,7 @@
         "t": 149812.5,
         "d": 3,
         "l": 187.517999999983,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 149875,
@@ -9959,7 +9959,7 @@
       {
         "t": 150062.518,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 150250,
@@ -9968,12 +9968,12 @@
       {
         "t": 150250,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 150375,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 150500,
@@ -9982,12 +9982,12 @@
       {
         "t": 150500,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 150750,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 150875,
@@ -9996,13 +9996,13 @@
       {
         "t": 150875,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 151000,
         "d": 1,
         "l": 104.166666666657,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 151125,
@@ -10015,7 +10015,7 @@
       {
         "t": 151250,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 151500,
@@ -10025,13 +10025,13 @@
         "t": 151500,
         "d": 0,
         "l": 250,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 151500.018,
         "d": 3,
         "l": 250,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 151750,
@@ -10049,43 +10049,43 @@
       {
         "t": 152250,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 152375,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 152500,
         "d": 1,
         "l": 104.166666666657,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 152750,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 153000,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 153250,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 153375,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 153500.018,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 153750,
@@ -10095,7 +10095,7 @@
       {
         "t": 153750.018,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 154000,
@@ -10104,23 +10104,23 @@
       {
         "t": 154000.018,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 154125.018,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 154250.018,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 154281.268,
         "d": 1,
         "l": 177.083333333286,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 154500,
@@ -10130,12 +10130,12 @@
       {
         "t": 154531.268,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 154531.268,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 154750,
@@ -10144,22 +10144,22 @@
       {
         "t": 154750,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 154875,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 155000,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 155093.75,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 155250,
@@ -10168,12 +10168,12 @@
       {
         "t": 155250,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 155343.75,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 155500,
@@ -10182,7 +10182,7 @@
       {
         "t": 155500,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 155625,
@@ -10195,7 +10195,7 @@
       {
         "t": 155750,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 156000,
@@ -10209,52 +10209,52 @@
       {
         "t": 156250,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 156375.018,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 156500.018,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 156750,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 157000,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 157000.018,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 157250.018,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 157375.018,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 157500.018,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 157750.018,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 158000,
@@ -10264,48 +10264,48 @@
       {
         "t": 158000.018,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 158250.018,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 158343.768,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 158500.018,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 158750.018,
         "d": 2,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 159000.018,
         "d": 1,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 159250,
         "d": 0,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 159500.018,
         "d": 3,
-        "k": "perfect"
+        "k": "perfect-remnants"
       },
       {
         "t": 159541.684666667,
         "d": 2,
         "l": 187.499999999659,
-        "k": "perfect"
+        "k": "perfect-remnants"
       }
     ]
   },
@@ -10313,5 +10313,5 @@
     "eventLayers": [],
     "comments": []
   },
-  "generatedBy": "Friday Night Funkin' - v0.8.5"
+  "generatedBy": "Friday Night Funkin' - v0.8.7"
 }

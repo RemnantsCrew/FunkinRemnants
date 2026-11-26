@@ -13648,5 +13648,10 @@
       }
     ]
   },
-  "generatedBy": "Friday Night Funkin' - v0.8.5"
+  "_editor": {
+    "eventLayers": [],
+    "comments": [],
+    "subBeatSnaps": {}
+  },
+  "generatedBy": "Friday Night Funkin' - v0.8.7"
 }

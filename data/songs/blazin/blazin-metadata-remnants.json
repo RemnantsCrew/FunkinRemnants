@@ -1,5 +1,5 @@
 {
-  "version": "2.2.4",
+  "version": "2.2.8",
   "songName": "Blazin' (Remnants Mix)",
   "artist": "RubyyyButCool",
   "charter": "Sammy The Goog",
@@ -14,10 +14,23 @@
     },
     "stage": "phillyBlazinRemnants",
     "noteStyle": "funkin",
-    "ratings": { "easy": 12, "normal": 13, "hard": 15 },
+    "ratings": {
+      "easy": 11,
+      "normal": 17,
+      "hard": 19
+    },
     "album": "remnants",
-    "stickerPack": "remnants-pico-weekend1"
+    "stickerPack": "remnants-pico-weekend1",
+    "previewStart": 0.565230989979267,
+    "previewEnd": 0.762244581020284
   },
-  "generatedBy": "Friday Night Funkin' - v0.8.3 (develop : ec868f8) PROTOTYPE",
-  "timeChanges": [{ "t": 0, "b": 0, "bpm": 180, "bt": [4, 4, 4, 4] }]
+  "generatedBy": "Friday Night Funkin' - v0.8.7",
+  "timeChanges": [
+    {
+      "t": 0,
+      "b": 0,
+      "bpm": 180,
+      "bt": [4, 4, 4, 4]
+    }
+  ]
 }

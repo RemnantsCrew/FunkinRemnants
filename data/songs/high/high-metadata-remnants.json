@@ -1,5 +1,5 @@
 {
-  "version": "2.2.4",
+  "version": "2.2.8",
   "songName": "High (Remnants Mix)",
   "artist": "TRAF (ft. Loopy & LunarzNova)",
   "charter": "Plush + Sammy The Goog",
@@ -16,9 +16,23 @@
     },
     "stage": "limoRideRemnants",
     "noteStyle": "funkin",
-    "ratings": { "easy": 4, "normal": 5, "hard": 6 },
-    "album": "remnants"
+    "ratings": {
+      "easy": 2,
+      "normal": 5,
+      "hard": 6
+    },
+    "album": "remnants",
+    "stickerPack": "remnants-default",
+    "previewStart": 0.479904151888835,
+    "previewEnd": 0.639886866042579
   },
-  "generatedBy": "Friday Night Funkin' - v0.8.3 (develop : ec868f8) PROTOTYPE",
-  "timeChanges": [{ "t": 0, "b": 0, "bpm": 132, "bt": [4, 4, 4, 4] }]
+  "generatedBy": "Friday Night Funkin' - v0.8.7",
+  "timeChanges": [
+    {
+      "t": 0,
+      "b": 0,
+      "bpm": 132,
+      "bt": [4, 4, 4, 4]
+    }
+  ]
 }

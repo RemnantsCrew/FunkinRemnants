@@ -1,5 +1,5 @@
 {
-  "version": "2.2.4",
+  "version": "2.2.8",
   "songName": "Cocoa (Remnants Mix)",
   "artist": "yusxki",
   "charter": "Sammy The Goog",
@@ -17,13 +17,16 @@
     "stage": "mallXmasRemnants",
     "noteStyle": "funkin",
     "ratings": {
-      "easy": 3,
+      "easy": 2,
       "normal": 4,
-      "hard": 5
+      "hard": 7
     },
-    "album": "remnants"
+    "album": "remnants",
+    "stickerPack": "remnants-default",
+    "previewStart": 0.549377670410818,
+    "previewEnd": 0.686709570131107
   },
-  "generatedBy": "Friday Night Funkin' - v0.8.5",
+  "generatedBy": "Friday Night Funkin' - v0.8.7",
   "timeChanges": [
     {
       "t": 0,

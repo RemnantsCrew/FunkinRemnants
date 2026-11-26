@@ -1,5 +1,5 @@
 {
-  "version": "2.2.4",
+  "version": "2.2.8",
   "songName": "Glitcher (Remnants Mix)",
   "artist": "LunarzNova",
   "charter": "TRWario",
@@ -7,17 +7,31 @@
   "playData": {
     "difficulties": ["easy", "normal", "hard"],
     "characters": {
-      "player": "bf-glitcher-normal",
-      "girlfriend": "gf-glitcher-normal",
-      "opponent": "hex-glitcher-normal",
-      "opponentVocals": ["hex-glitcher-normal"],
-      "playerVocals": ["bf-glitcher-normal"]
+      "player": "bf-glitcher-remnants",
+      "girlfriend": "gf-glitcher-remnants",
+      "opponent": "hex-glitcher-remnants",
+      "opponentVocals": ["hex-glitcher-remnants"],
+      "playerVocals": ["bf-glitcher-remnants"]
     },
-    "stage": "glitcherRemnants",
+    "stage": "courtGlitcherRemnants",
     "noteStyle": "funkin",
-    "ratings": { "easy": 1, "normal": 2, "hard": 3 },
-    "album": "remnants"
+    "ratings": {
+      "easy": 3,
+      "normal": 5,
+      "hard": 6
+    },
+    "album": "remnants",
+    "stickerPack": "remnants-default",
+    "previewStart": 0.433323900216202,
+    "previewEnd": 0.56666766409504
   },
-  "generatedBy": "Friday Night Funkin' - v0.8.3 (develop : ec868f8) PROTOTYPE",
-  "timeChanges": [{ "t": 0, "b": 0, "bpm": 192, "bt": [4, 4, 4, 4] }]
+  "generatedBy": "Friday Night Funkin' - v0.8.7",
+  "timeChanges": [
+    {
+      "t": 0,
+      "b": 0,
+      "bpm": 192,
+      "bt": [4, 4, 4, 4]
+    }
+  ]
 }

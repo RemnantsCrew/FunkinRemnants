@@ -10,15 +10,16 @@
       "t": 0,
       "e": "FocusCamera",
       "v": {
-        "char": 1
+        "char": 1,
+        "duration": 4
       }
     },
     {
       "t": 0,
       "e": "SetCameraBop",
       "v": {
-        "rate": 1,
-        "intensity": 0.4
+        "intensity": 0.4,
+        "rate": 1
       }
     },
     {
@@ -26,6 +27,7 @@
       "e": "PlayAnimation",
       "v": {
         "anim": "ugh",
+        "duration": 4,
         "force": true,
         "target": "dad"
       }
@@ -36,10 +38,11 @@
       "v": {
         "duration": 4,
         "ease": "cube",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1.05,
-        "easeDir": "Out"
-      }
+        "zoom": 1.05
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 6000,
@@ -47,29 +50,30 @@
       "v": {
         "duration": 18,
         "ease": "smoothStep",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 0.95,
-        "easeDir": "Out"
-      }
+        "zoom": 0.95
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 6000,
       "e": "FocusCamera",
       "v": {
-        "duration": 17.5,
-        "x": 0,
-        "y": 0,
-        "ease": "smoothStep",
         "char": 0,
-        "easeDir": "Out"
+        "duration": 17.5,
+        "ease": "smoothStep",
+        "easeDir": "Out",
+        "x": 0,
+        "y": 0
       }
     },
     {
       "t": 6000,
       "e": "SetCameraBop",
       "v": {
-        "rate": 1,
-        "intensity": 0.6
+        "intensity": 0.6,
+        "rate": 1
       }
     },
     {
@@ -78,10 +82,11 @@
       "v": {
         "duration": 5,
         "ease": "cube",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1.1,
-        "easeDir": "Out"
-      }
+        "zoom": 1.1
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 11625,
@@ -98,47 +103,49 @@
       "v": {
         "duration": 18,
         "ease": "smoothStep",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 0.95,
-        "easeDir": "Out"
-      }
+        "zoom": 0.95
+      },
+      "_layer": "FocusCamera 2"
     },
     {
       "t": 12000,
       "e": "FocusCamera",
       "v": {
+        "char": 1,
         "duration": 4,
-        "x": 0,
-        "y": 0,
         "ease": "CLASSIC",
-        "char": 1
+        "x": 0,
+        "y": 0
       }
     },
     {
       "t": 12000,
       "e": "SetCameraBop",
       "v": {
-        "rate": 2,
-        "intensity": 1.1
+        "intensity": 1.1,
+        "rate": 2
       }
     },
     {
       "t": 18000,
       "e": "FocusCamera",
       "v": {
-        "char": 0
+        "char": 0,
+        "duration": 4
       }
     },
     {
       "t": 23250,
       "e": "FocusCamera",
       "v": {
-        "duration": 4.5,
-        "x": 0,
-        "y": 0,
         "char": 1,
+        "duration": 4.5,
         "ease": "cube",
-        "easeDir": "Out"
+        "easeDir": "Out",
+        "x": 0,
+        "y": 0
       }
     },
     {
@@ -147,30 +154,33 @@
       "v": {
         "duration": 5.5,
         "ease": "sine",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1.05,
-        "easeDir": "Out"
-      }
+        "zoom": 1.05
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 23250,
       "e": "PlayAnimation",
       "v": {
-        "force": false,
         "anim": "laugh",
+        "duration": 4,
+        "force": false,
         "target": "dad"
-      }
+      },
+      "_layer": "FocusCamera 2"
     },
     {
       "t": 24000,
       "e": "FocusCamera",
       "v": {
-        "duration": 16.5,
-        "x": 0,
-        "y": 160,
         "char": 2,
+        "duration": 16.5,
         "ease": "sine",
-        "easeDir": "Out"
+        "easeDir": "Out",
+        "x": 0,
+        "y": 160
       }
     },
     {
@@ -179,24 +189,26 @@
       "v": {
         "duration": 16.5,
         "ease": "sine",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 0.95,
-        "easeDir": "Out"
-      }
+        "zoom": 0.95
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 24000,
       "e": "SetCameraBop",
       "v": {
-        "rate": 1,
-        "intensity": 1
+        "intensity": 1,
+        "rate": 1
       }
     },
     {
       "t": 27000,
       "e": "FocusCamera",
       "v": {
-        "char": 0
+        "char": 0,
+        "duration": 4
       }
     },
     {
@@ -205,31 +217,34 @@
       "v": {
         "duration": 13,
         "ease": "sine",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1.05,
-        "easeDir": "Out"
-      }
+        "zoom": 1.05
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 30000,
       "e": "FocusCamera",
       "v": {
-        "char": 1
+        "char": 1,
+        "duration": 4
       }
     },
     {
       "t": 33000,
       "e": "FocusCamera",
       "v": {
-        "char": 0
+        "char": 0,
+        "duration": 4
       }
     },
     {
       "t": 33000,
       "e": "SetCameraBop",
       "v": {
-        "rate": 1,
-        "intensity": 0.6
+        "intensity": 0.6,
+        "rate": 1
       }
     },
     {
@@ -238,10 +253,11 @@
       "v": {
         "duration": 5.5,
         "ease": "sine",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1.1,
-        "easeDir": "Out"
-      }
+        "zoom": 1.1
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 35625,
@@ -249,16 +265,18 @@
       "v": {
         "duration": 4.5,
         "ease": "sine",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1.15,
-        "easeDir": "Out"
-      }
+        "zoom": 1.15
+      },
+      "_layer": "FocusCamera 2"
     },
     {
       "t": 36000,
       "e": "FocusCamera",
       "v": {
-        "char": 1
+        "char": 1,
+        "duration": 4
       }
     },
     {
@@ -267,51 +285,57 @@
       "v": {
         "duration": 8,
         "ease": "sine",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1,
-        "easeDir": "Out"
-      }
+        "zoom": 1
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 36000,
       "e": "SetCameraBop",
       "v": {
-        "rate": 2,
-        "intensity": 0.6
+        "intensity": 0.6,
+        "rate": 2
       }
     },
     {
       "t": 37500,
       "e": "FocusCamera",
       "v": {
-        "char": 0
+        "char": 0,
+        "duration": 4
       }
+    },
+    {
+      "t": 37500,
+      "e": "ZoomCamera",
+      "v": {
+        "duration": 4.5,
+        "ease": "cube",
+        "easeDir": "Out",
+        "mode": "stage",
+        "zoom": 1.1
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 37500,
       "e": "PlayAnimation",
       "v": {
         "anim": "augh",
+        "duration": 4,
         "force": true,
         "target": "dad"
-      }
-    },
-    {
-      "t": 37500,
-      "e": "ZoomCamera",
-      "v": {
-        "duration": 4.5,
-        "ease": "cube",
-        "mode": "stage",
-        "zoom": 1.1,
-        "easeDir": "Out"
-      }
+      },
+      "_layer": "FocusCamera 2"
     },
     {
       "t": 39000,
       "e": "FocusCamera",
       "v": {
-        "char": 1
+        "char": 1,
+        "duration": 4
       }
     },
     {
@@ -320,20 +344,21 @@
       "v": {
         "duration": 4.5,
         "ease": "cube",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1,
-        "easeDir": "Out"
-      }
+        "zoom": 1
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 40500,
       "e": "FocusCamera",
       "v": {
+        "char": 2,
         "duration": 4,
-        "x": 0,
-        "y": 160,
         "ease": "CLASSIC",
-        "char": 2
+        "x": 0,
+        "y": 160
       }
     },
     {
@@ -342,29 +367,32 @@
       "v": {
         "duration": 6.5,
         "ease": "cube",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 0.95,
-        "easeDir": "Out"
-      }
+        "zoom": 0.95
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 41625,
       "e": "PlayAnimation",
       "v": {
         "anim": "ugh",
+        "duration": 4,
         "force": true,
         "target": "dad"
-      }
+      },
+      "_layer": "FocusCamera 2"
     },
     {
       "t": 41625,
       "e": "FocusCamera",
       "v": {
+        "char": 1,
         "duration": 4,
-        "x": 0,
-        "y": 10,
         "ease": "CLASSIC",
-        "char": 1
+        "x": 0,
+        "y": 10
       }
     },
     {
@@ -373,20 +401,21 @@
       "v": {
         "duration": 4,
         "ease": "cube",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1.05,
-        "easeDir": "Out"
-      }
+        "zoom": 1.05
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 42000,
       "e": "FocusCamera",
       "v": {
+        "char": 0,
         "duration": 4,
-        "x": 0,
-        "y": 0,
         "ease": "CLASSIC",
-        "char": 0
+        "x": 0,
+        "y": 0
       }
     },
     {
@@ -395,10 +424,11 @@
       "v": {
         "duration": 11,
         "ease": "smoothStep",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1,
-        "easeDir": "Out"
-      }
+        "zoom": 1
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 47250,
@@ -406,39 +436,41 @@
       "v": {
         "duration": 5.5,
         "ease": "sine",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 0.9,
-        "easeDir": "Out"
-      }
+        "zoom": 0.9
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 47250,
       "e": "FocusCamera",
       "v": {
-        "duration": 6.5,
-        "x": -20,
-        "y": 160,
         "char": 2,
-        "ease": "CLASSIC"
+        "duration": 4,
+        "ease": "CLASSIC",
+        "x": -20,
+        "y": 160
       }
     },
     {
-      "t": 47671.875,
+      "t": 47625,
       "e": "ZoomCamera",
       "v": {
         "duration": 3.5,
         "ease": "cube",
+        "easeDir": "In",
         "mode": "stage",
-        "zoom": 1.05,
-        "easeDir": "In"
-      }
+        "zoom": 1.05
+      },
+      "_layer": "FocusCamera 2"
     },
     {
       "t": 48000,
       "e": "SetCameraBop",
       "v": {
-        "rate": 1,
-        "intensity": 1.1
+        "intensity": 1.1,
+        "rate": 1
       }
     },
     {
@@ -447,10 +479,11 @@
       "v": {
         "duration": 13.5,
         "ease": "sine",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 0.9,
-        "easeDir": "Out"
-      }
+        "zoom": 0.9
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 49125,
@@ -465,24 +498,25 @@
       "t": 54000,
       "e": "FocusCamera",
       "v": {
+        "char": 0,
         "duration": 4,
-        "x": 0,
-        "y": 0,
         "ease": "CLASSIC",
-        "char": 0
+        "x": 0,
+        "y": 0
       }
     },
     {
       "t": 54000,
       "e": "FocusCamera",
       "v": {
-        "duration": 12,
-        "x": 0,
-        "y": 0,
-        "ease": "sine",
         "char": 0,
-        "easeDir": "Out"
-      }
+        "duration": 12,
+        "ease": "sine",
+        "easeDir": "Out",
+        "x": 0,
+        "y": 0
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 54000,
@@ -490,10 +524,11 @@
       "v": {
         "duration": 8.5,
         "ease": "sine",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1.05,
-        "easeDir": "Out"
-      }
+        "zoom": 1.05
+      },
+      "_layer": "FocusCamera 2"
     },
     {
       "t": 55125,
@@ -501,10 +536,11 @@
       "v": {
         "duration": 4,
         "ease": "cube",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1.1,
-        "easeDir": "Out"
-      }
+        "zoom": 1.1
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 55125,
@@ -521,17 +557,18 @@
       "v": {
         "duration": 9.5,
         "ease": "cube",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1,
-        "easeDir": "Out"
-      }
+        "zoom": 1
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 58500,
       "e": "SetCameraBop",
       "v": {
-        "rate": 2,
-        "intensity": 1
+        "intensity": 1,
+        "rate": 2
       }
     },
     {
@@ -540,28 +577,47 @@
       "v": {
         "duration": 4.5,
         "ease": "sine",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1.15,
-        "easeDir": "Out"
-      }
+        "zoom": 1.15
+      },
+      "_layer": "FocusCamera 1"
+    },
+    {
+      "t": 59625,
+      "e": "CustomEvent",
+      "v": {
+        "duration": 32,
+        "ease": "sine",
+        "easeDir": "Out",
+        "name": "sandstorm",
+        "offset": 0,
+        "params": [
+          {
+            "name": "alpha",
+            "value": "1"
+          }
+        ]
+      },
+      "_layer": "ZoomCamera 1"
     },
     {
       "t": 60000,
       "e": "SetCameraBop",
       "v": {
-        "rate": 1,
-        "intensity": 1.3
+        "intensity": 1.3,
+        "rate": 1
       }
     },
     {
       "t": 60000,
       "e": "FocusCamera",
       "v": {
-        "duration": 4,
-        "x": -30,
-        "y": 160,
         "char": 2,
-        "ease": "CLASSIC"
+        "duration": 4,
+        "ease": "CLASSIC",
+        "x": -30,
+        "y": 160
       }
     },
     {
@@ -570,16 +626,18 @@
       "v": {
         "duration": 12.5,
         "ease": "smoothStep",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 0.9,
-        "easeDir": "Out"
-      }
+        "zoom": 0.9
+      },
+      "_layer": "FocusCamera 2"
     },
     {
       "t": 66000,
       "e": "FocusCamera",
       "v": {
-        "char": 0
+        "char": 0,
+        "duration": 4
       }
     },
     {
@@ -588,10 +646,11 @@
       "v": {
         "duration": 10.5,
         "ease": "smoothStep",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1.05,
-        "easeDir": "Out"
-      }
+        "zoom": 1.05
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 68250,
@@ -599,10 +658,11 @@
       "v": {
         "duration": 4,
         "ease": "smoothStep",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1.1,
-        "easeDir": "Out"
-      }
+        "zoom": 1.1
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 68625,
@@ -610,10 +670,11 @@
       "v": {
         "duration": 3,
         "ease": "smoothStep",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1.15,
-        "easeDir": "Out"
-      }
+        "zoom": 1.15
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 68906.25,
@@ -621,10 +682,11 @@
       "v": {
         "duration": 3.5,
         "ease": "smoothStep",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1.1,
-        "easeDir": "Out"
-      }
+        "zoom": 1.1
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 71250,
@@ -632,20 +694,21 @@
       "v": {
         "duration": 7.5,
         "ease": "smoothStep",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1.15,
-        "easeDir": "Out"
-      }
+        "zoom": 1.15
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 72000,
       "e": "FocusCamera",
       "v": {
+        "char": 1,
         "duration": 4,
-        "x": 0,
-        "y": 0,
         "ease": "CLASSIC",
-        "char": 1
+        "x": 0,
+        "y": 0
       }
     },
     {
@@ -654,17 +717,18 @@
       "v": {
         "duration": 23.5,
         "ease": "smoothStep",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1,
-        "easeDir": "Out"
-      }
+        "zoom": 1
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 72000,
       "e": "SetCameraBop",
       "v": {
-        "rate": 2,
-        "intensity": 0.8
+        "intensity": 0.8,
+        "rate": 2
       }
     },
     {
@@ -681,7 +745,8 @@
       "e": "FocusCamera",
       "v": {
         "char": 0
-      }
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 82500,
@@ -689,10 +754,11 @@
       "v": {
         "duration": 5,
         "ease": "cube",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1.05,
-        "easeDir": "Out"
-      }
+        "zoom": 1.05
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 83250,
@@ -700,17 +766,18 @@
       "v": {
         "duration": 17,
         "ease": "quart",
+        "easeDir": "Out",
         "mode": "stage",
-        "zoom": 1,
-        "easeDir": "Out"
-      }
+        "zoom": 1
+      },
+      "_layer": "FocusCamera 1"
     },
     {
       "t": 83250,
       "e": "SetCameraBop",
       "v": {
-        "rate": 8,
-        "intensity": 1.5
+        "intensity": 1.5,
+        "rate": 8
       }
     }
   ],
@@ -7472,5 +7539,10 @@
       }
     ]
   },
-  "generatedBy": "Friday Night Funkin' - v0.8.3"
+  "_editor": {
+    "eventLayers": [],
+    "comments": [],
+    "subBeatSnaps": {}
+  },
+  "generatedBy": "Friday Night Funkin' - v0.8.7"
 }

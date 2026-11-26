@@ -1,5 +1,5 @@
 {
-  "version": "2.2.4",
+  "version": "2.2.8",
   "songName": "Stress (Remnants Mix)",
   "artist": "Jotacast (ft. LunarzNova)",
   "charter": "Plush + LunarzNova + Sammy The Goog",
@@ -17,14 +17,16 @@
     "stage": "tankmanBattlefieldRemnants",
     "noteStyle": "funkin",
     "ratings": {
-      "easy": 7,
-      "normal": 8,
-      "hard": 9
+      "easy": 2,
+      "normal": 6,
+      "hard": 7
     },
     "album": "remnants",
-    "stickerPack": "remnants-default"
+    "stickerPack": "remnants-default",
+    "previewStart": 0.277545457133145,
+    "previewEnd": 0.462581479759549
   },
-  "generatedBy": "Friday Night Funkin' - v0.8.6",
+  "generatedBy": "Friday Night Funkin' - v0.8.7",
   "timeChanges": [
     {
       "t": 0,

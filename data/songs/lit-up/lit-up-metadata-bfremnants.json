@@ -1,5 +1,5 @@
 {
-  "version": "2.2.4",
+  "version": "2.2.8",
   "songName": "Lit Up (BF Remnants Mix)",
   "artist": "LunarzNova",
   "charter": "RhysRJJ",
@@ -16,10 +16,23 @@
     },
     "stage": "phillyStreetsRemnants",
     "noteStyle": "funkin",
-    "ratings": { "easy": 2, "normal": 3, "hard": 4 },
+    "ratings": {
+      "easy": 3,
+      "normal": 5,
+      "hard": 6
+    },
     "album": "remnants",
-    "stickerPack": "remnants-weekend1"
+    "stickerPack": "remnants-weekend1",
+    "previewStart": 0.559864236193226,
+    "previewEnd": 0.719821257148687
   },
-  "generatedBy": "Friday Night Funkin' - v0.8.3 (develop : ec868f8) PROTOTYPE",
-  "timeChanges": [{ "t": 0, "b": 0, "bpm": 176, "bt": [4, 4, 4, 4] }]
+  "generatedBy": "Friday Night Funkin' - v0.8.7",
+  "timeChanges": [
+    {
+      "t": 0,
+      "b": 0,
+      "bpm": 176,
+      "bt": [4, 4, 4, 4]
+    }
+  ]
 }

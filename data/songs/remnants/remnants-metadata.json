@@ -1,26 +1,39 @@
 {
-  "version": "2.2.4",
+  "version": "2.2.8",
   "songName": "Remnants!",
   "artist": "MarkedAman",
-  "charter": "RhysRJJ + Plush + Sammy The Goog",
+  "charter": "RhysRJJ + Sammy The Goog",
   "offsets": {},
   "playData": {
     "songVariations": ["erect", "pico", "remnants"],
     "difficulties": ["easy", "normal", "hard"],
     "characters": {
       "player": "bf-default-remnants",
-      "girlfriend": "podium-girls",
+      "girlfriend": "gf-podium",
       "opponent": "bf-remnants-opponent",
       "altInstrumentals": ["pico"],
-      "opponentVocals": ["bf-remnants-opponent-remnants"],
+      "opponentVocals": ["bf-remnants-opponent"],
       "playerVocals": ["bf-remnants"]
     },
     "stage": "sketchRemnants",
     "noteStyle": "funkin",
-    "ratings": { "easy": 5, "normal": 6, "hard": 7 },
+    "ratings": {
+      "easy": 2,
+      "normal": 3,
+      "hard": 6
+    },
     "album": "remnants",
-    "stickerPack": "remnants-test"
+    "stickerPack": "remnants-test",
+    "previewStart": 0.271332407746695,
+    "previewEnd": 0.488423658091073
   },
-  "generatedBy": "Friday Night Funkin' - v0.8.3 (develop : ec868f8) PROTOTYPE",
-  "timeChanges": [{ "t": 0, "b": 0, "bpm": 140, "bt": [4, 4, 4, 4] }]
+  "generatedBy": "Friday Night Funkin' - v0.8.7",
+  "timeChanges": [
+    {
+      "t": 0,
+      "b": 0,
+      "bpm": 140,
+      "bt": [4, 4, 4, 4]
+    }
+  ]
 }

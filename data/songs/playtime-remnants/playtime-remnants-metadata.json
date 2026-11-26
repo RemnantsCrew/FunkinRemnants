@@ -1,8 +1,8 @@
 {
-  "version": "2.2.4",
+  "version": "2.2.8",
   "songName": "Playtime (Remnants Mix)",
   "artist": "Loopy",
-  "charter": "Sammy The Goog + Plush",
+  "charter": "Sammy The Goog",
   "offsets": {},
   "playData": {
     "difficulties": ["easy", "normal", "hard"],
@@ -16,9 +16,23 @@
     },
     "stage": "playtimeRemnants",
     "noteStyle": "funkin",
-    "ratings": { "easy": 2, "normal": 3, "hard": 4 },
-    "album": "remnants"
+    "ratings": {
+      "easy": 1,
+      "normal": 2,
+      "hard": 5
+    },
+    "album": "remnants",
+    "stickerPack": "remnants-default",
+    "previewStart": 0.659540316153091,
+    "previewEnd": 0.824415948896374
   },
-  "generatedBy": "Friday Night Funkin' - v0.8.3 (develop : ec868f8) PROTOTYPE",
-  "timeChanges": [{ "t": 0, "b": 0, "bpm": 110, "bt": [4, 4, 4, 4] }]
+  "generatedBy": "Friday Night Funkin' - v0.8.7",
+  "timeChanges": [
+    {
+      "t": 0,
+      "b": 0,
+      "bpm": 110,
+      "bt": [4, 4, 4, 4]
+    }
+  ]
 }

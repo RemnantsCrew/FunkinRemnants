@@ -1,5 +1,5 @@
 {
-  "version": "2.2.4",
+  "version": "2.2.8",
   "songName": "Remnants! (Pico Mix)",
   "artist": "LunarzNova",
   "charter": "TRWario",
@@ -8,7 +8,7 @@
     "difficulties": ["easy", "normal", "hard"],
     "characters": {
       "player": "pico-default-remnants",
-      "girlfriend": "podium-ladies",
+      "girlfriend": "nene-podium",
       "opponent": "pico-remnants",
       "instrumental": "pico",
       "altInstrumentals": [""],
@@ -17,11 +17,23 @@
     },
     "stage": "sketchRemnantsPico",
     "noteStyle": "funkin",
-    "ratings": { "easy": 2, "normal": 3, "hard": 4 },
+    "ratings": {
+      "easy": 2,
+      "normal": 3,
+      "hard": 4
+    },
     "album": "remnants",
     "stickerPack": "remnants-pico-test",
-    "previewEnd": 15000
+    "previewStart": 0.756594045461282,
+    "previewEnd": 0.972768276131188
   },
-  "generatedBy": "Friday Night Funkin' - v0.8.3 (develop : ec868f8) PROTOTYPE",
-  "timeChanges": [{ "t": 0, "b": 0, "bpm": 140, "bt": [4, 4, 4, 4] }]
+  "generatedBy": "Friday Night Funkin' - v0.8.7",
+  "timeChanges": [
+    {
+      "t": 0,
+      "b": 0,
+      "bpm": 140,
+      "bt": [4, 4, 4, 4]
+    }
+  ]
 }

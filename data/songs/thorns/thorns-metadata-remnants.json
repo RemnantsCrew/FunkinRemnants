@@ -1,5 +1,5 @@
 {
-  "version": "2.2.4",
+  "version": "2.2.8",
   "songName": "Thorns (Remnants Mix)",
   "artist": "LunarzNova",
   "charter": "RhysRJJ",
@@ -16,9 +16,23 @@
     },
     "stage": "schoolEvilRemnants",
     "noteStyle": "pixel",
-    "ratings": { "easy": 10, "normal": 12, "hard": 13 },
-    "album": "remnants"
+    "ratings": {
+      "easy": 5,
+      "normal": 9,
+      "hard": 10
+    },
+    "album": "remnants",
+    "stickerPack": "remnants-default",
+    "previewStart": 0.469336923056843,
+    "previewEnd": 0.603435481580964
   },
-  "generatedBy": "Friday Night Funkin' - v0.8.3 (develop : ec868f8) PROTOTYPE",
-  "timeChanges": [{ "t": 0, "b": 0, "bpm": 230, "bt": [4, 4, 4, 4] }]
+  "generatedBy": "Friday Night Funkin' - v0.8.7",
+  "timeChanges": [
+    {
+      "t": 0,
+      "b": 0,
+      "bpm": 230,
+      "bt": [4, 4, 4, 4]
+    }
+  ]
 }

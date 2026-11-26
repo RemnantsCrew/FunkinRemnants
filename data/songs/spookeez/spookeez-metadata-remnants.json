@@ -1,5 +1,5 @@
 {
-  "version": "2.2.4",
+  "version": "2.2.8",
   "songName": "Spookeez (Remnants Mix)",
   "artist": "The Funkin' Remnants Crew",
   "charter": "RhysRJJ + Sammy The Goog",
@@ -17,9 +17,23 @@
     },
     "stage": "spookyMansionRemnants",
     "noteStyle": "funkin",
-    "ratings": { "easy": 1, "normal": 1, "hard": 2 },
-    "album": "remnants"
+    "ratings": {
+      "easy": 2,
+      "normal": 3,
+      "hard": 4
+    },
+    "album": "remnants",
+    "stickerPack": "remnants-default",
+    "previewStart": 0.0628828627938847,
+    "previewEnd": 0.314355379702512
   },
-  "generatedBy": "Friday Night Funkin' - v0.8.3 (develop : ec868f8) PROTOTYPE",
-  "timeChanges": [{ "t": 0, "b": 0, "bpm": 150, "bt": [4, 4, 4, 4] }]
+  "generatedBy": "Friday Night Funkin' - v0.8.7",
+  "timeChanges": [
+    {
+      "t": 0,
+      "b": 0,
+      "bpm": 150,
+      "bt": [4, 4, 4, 4]
+    }
+  ]
 }
