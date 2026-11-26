@@ -677,8 +677,6 @@ class StressRemnantsMixSong extends Song
     if (!RemnantsOptions.getPerformanceOption()
       && PlayState.instance.currentStage.storm0?.alpha > 0) PlayState.instance.currentStage.storm(0, 1);
 
-    PlayState.instance.disableKeys = false;
-
     // resets the tankmen!
     tankmanGroup?.reset(0, 0);
 
@@ -702,16 +700,7 @@ class StressRemnantsMixSong extends Song
   {
     sequence?.destroy();
 
-    var sequenceData = [
-      {
-        time: Conductor.instance.getBeatTimeInMs(352) / 1000,
-        callback: () -> {
-          for (i in 0...4)
-            PlayState.instance.playerStrumline.releaseKey(i);
-          PlayState.instance.disableKeys = true;
-        }
-      },
-    ];
+    var sequenceData = [];
 
     if (!RemnantsOptions.getPerformanceOption())
     {

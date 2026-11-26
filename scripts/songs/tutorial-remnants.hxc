@@ -1,11 +1,10 @@
 package funkin.remnants.songs;
 
 import funkin.mobile.input.ControlsHandler;
+import funkin.modding.module.ModuleHandler;
 
 class TutorialRemnantsMixSong extends Song
 {
-  var ending:Bool = false;
-
   public function new()
   {
     super('tutorial',
@@ -20,21 +19,11 @@ class TutorialRemnantsMixSong extends Song
     return false;
   }
 
-  var black:FunkinSprite;
   var intro:FunkinSprite;
-  var introTween:FlxTween;
 
   override public function onCreate(event:ScriptEvent):Void
   {
     super.onCreate(event);
-
-    black = new FunkinSprite();
-    black.makeSolidColor(FlxG.width * 1.5, FlxG.height * 1.5, 0xFF000000);
-    black.screenCenter();
-    black.cameras = [PlayState.instance?.camCutscene];
-    black.zIndex = -1000;
-    PlayState.instance?.add(black);
-    PlayState.instace?.refresh();
 
     intro = FunkinSprite.createTextureAtlas(0, -52.15, 'remnants/gf opening', 'week1');
     intro.anim.addByTimeline('anim', intro.anim.getDefaultTimeline(), 24, false);
@@ -48,8 +37,6 @@ class TutorialRemnantsMixSong extends Song
       FlxG.stage.window.onResize.add(onResizeWindow);
       trace("Added resize signal.");
     }
-
-    ending = false;
 
     PlayState.instance.comboPopUps.offsets =
       {
@@ -98,13 +85,7 @@ class TutorialRemnantsMixSong extends Song
     super.onSongEnd(event);
   }
 
-  function onCountdownStart(event:ScriptEvent):Void
-  {
-    super.onCountdownStart(event);
-
-    if (PlayState.instance.camHUD.alpha < 1) PlayState.instance.camHUD.alpha = 1;
-    if (!PlayState.instance.disableKeys) PlayState.instance.disableKeys = true;
-  }
+  var myAwesomeTween:FlxTween = null;
 
   public function onSongEvent(event:SongEventScriptEvent)
   {
@@ -117,42 +98,26 @@ class TutorialRemnantsMixSong extends Song
         intro.alpha = 1;
 
       case 'fadeAwayIntro':
-        PlayState.instance.disableKeys = false;
-        introTween = FlxTween.num(1, 0, 0.5,
+        myAwesomeTween = FlxTween.tween(intro, {alpha: 0.0001}, 0.5,
           {
-            onComplete: () -> introTween = null
-          }, (value:Float) -> {
-            intro.alpha = value;
-            black.alpha = value;
+            onComplete: _ -> myAwesomeTween = null
           });
 
       case 'ending':
-        if (PlayState.instance.currentChart.difficulty == 'easy'
-          || PlayState.instance.currentChart.difficulty == 'normal') // Didnt just do "!= hard" just in case people make fan charts under new difficulties
+        for (i in ['easy', 'normal'])
         {
-          FlxTween.tween(black, {alpha: 1}, 6.72, {ease: FlxEase.expoIn});
-          ending = true;
+          if (PlayState.instance.currentChart.difficulty == i)
+          {
+            ModuleHandler.getModule("RemnantsOverlayHandler")?.fadeTween?.cancel();
+            var overlay:FunkinSprite = ModuleHandler.getModule("RemnantsOverlayHandler").overlay;
+
+            myAwesomeTween = FlxTween.tween(overlay, {alpha: 1}, 6.72,
+            {
+              ease: FlxEase.expoIn,
+              onComplete: _ -> myAwesomeTween = null
+            });
+          }
         }
-    }
-  }
-
-  function onSongRetry(event:ScriptEvent)
-  {
-    super.onSongRetry(event);
-
-    if (!PlayState.instance.disableKeys) PlayState.instance.disableKeys = true;
-
-    if (black.alpha != 1 && !ending)
-    {
-      black.alpha = 0;
-      intro.alpha = 0;
-      introTween = FlxTween.tween(black, {alpha: 1}, 0.5, {onComplete: (_) -> introTween = null});
-    }
-    else
-    {
-      black.alpha = 1;
-      intro.alpha = 0;
-      ending = false;
     }
   }
 
@@ -160,21 +125,27 @@ class TutorialRemnantsMixSong extends Song
   {
     super.onPause(event);
 
-    FlxTweenUtil.pauseTweensOf(black);
+    if (myAwesomeTween != null) myAwesomeTween.active = false;
   }
 
   function onResume(event:ScriptEvent):Void
   {
     super.onResume(event);
 
-    FlxTweenUtil.resumeTweensOf(black);
+    if (myAwesomeTween != null) myAwesomeTween.active = true;
   }
 
-  function onGameOver(event:ScriptEvent):Void
+  override public function onSongRetry(event:ScriptEvent)
   {
-    super.onGameOver(event);
+    super.onSongRetry(event);
 
-    PlayState.instance.camHUD.alpha = 0;
-    ending = true;
+    if (myAwesomeTween != null)
+    {
+      myAwesomeTween.cancel();
+      intro.alpha = 0.0001;
+    }
+
+    var overlay:FunkinSprite = ModuleHandler.getModule("RemnantsOverlayHandler").overlay;
+    FlxTween.cancelTweensOf(overlay, ['alpha']);
   }
 }

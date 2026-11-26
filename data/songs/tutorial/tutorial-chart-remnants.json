@@ -47,17 +47,7 @@
         "white": false
       }
     },
-    {
-      "t": 0,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 0.5,
-        "ease": "linear",
-        "easeDir": "InOut",
-        "name": "playIntro",
-        "offset": 0
-      }
-    },
+    { "t": 0, "e": "tutorialEvents", "v": "playIntro" },
     {
       "t": 0,
       "e": "FocusCamera",
@@ -85,14 +75,8 @@
     },
     {
       "t": 23534.4827586207,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 10,
-        "ease": "linear",
-        "easeDir": "InOut",
-        "name": "fadeAwayIntro",
-        "offset": 0
-      }
+      "e": "tutorialEvents",
+      "v": "fadeAwayIntro"
     },
     {
       "t": 23534.4827586207,
@@ -689,16 +673,8 @@
     },
     {
       "t": 84310.3448275862,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 52,
-        "ease": "expo",
-        "easeDir": "In",
-        "name": "ending",
-        "offset": 0,
-        "params": []
-      },
-      "_layer": "Layer 4"
+      "e": "tutorialEvents",
+      "v": "ending"
     },
     {
       "t": 86379.3103448276,

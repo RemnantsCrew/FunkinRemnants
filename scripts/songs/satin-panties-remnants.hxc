@@ -2,7 +2,6 @@ package funkin.remnants.songs;
 
 class SatinPantiesRemnantsMixSong extends Song
 {
-  var outro:Bool = false;
   var sequence:SongSequence;
 
   public function new()
@@ -19,6 +18,8 @@ class SatinPantiesRemnantsMixSong extends Song
     return false;
   }
 
+  var outro:Bool = false;
+
   function onCreate(event:ScriptEvent):Void
   {
     super.onCreate(event);
@@ -34,37 +35,12 @@ class SatinPantiesRemnantsMixSong extends Song
     boyfriend.shouldAlternate = null;
     boyfriend.idleSuffix = '';
 
-    if (!outro) return;
-    FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-
-    PlayState.instance.camHUD.alpha = 1;
-    PlayState.instance.tweenCameraToPosition(787, 400, 0);
-    PlayState.instance.disableKeys = false;
-    outro = false;
-  }
-
-  function onGameOver(event:ScriptEvent):Void
-  {
-    super.onGameOver(event);
-    sequence?.destroy();
-
-    PlayState.instance.camCutscene?.stopFX();
-    PlayState.instance.camHUD.alpha = 0;
-    outro = true;
-  }
-
-  function onPause(event:ScriptEvent):Void
-  {
-    super.onPause(event);
-
-    FlxTweenUtil.pauseTweensOf(PlayState.instance.camHUD);
-  }
-
-  function onResume(event:ScriptEvent):Void
-  {
-    super.onResume(event);
-
-    FlxTweenUtil.resumeTweensOf(PlayState.instance.camHUD);
+    // Reset camera if you restart the song during the ending zoom
+    if (outro)
+    {
+      PlayState.instance.tweenCameraToPosition(787, 400, 0);
+      outro = false;
+    }
   }
 
   function onSongLoaded(event:SongLoadScriptEvent)
@@ -85,18 +61,19 @@ class SatinPantiesRemnantsMixSong extends Song
         time: Conductor.instance.getBeatTimeInMs(176) / 1000,
         callback: () -> {
           outro = true;
-          FlxTween.tween(PlayState.instance.camHUD, {alpha: 0}, 1,
-            {
-              onComplete: (_) -> {
-                PlayState.instance.disableKeys = true;
-              }
-            });
         }
       },
     ];
 
     sequence = new SongSequence(sequenceData);
     sequence.startTime = 0;
+  }
+
+  function onGameOver(event:ScriptEvent):Void
+  {
+    super.onGameOver(event);
+
+    sequence?.destroy();
   }
 
   function onDestroy(event:ScriptEvent):Void

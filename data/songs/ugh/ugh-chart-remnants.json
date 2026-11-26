@@ -584,24 +584,6 @@
       "_layer": "FocusCamera 1"
     },
     {
-      "t": 59625,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 32,
-        "ease": "sine",
-        "easeDir": "Out",
-        "name": "sandstorm",
-        "offset": 0,
-        "params": [
-          {
-            "name": "alpha",
-            "value": "1"
-          }
-        ]
-      },
-      "_layer": "ZoomCamera 1"
-    },
-    {
       "t": 60000,
       "e": "SetCameraBop",
       "v": {

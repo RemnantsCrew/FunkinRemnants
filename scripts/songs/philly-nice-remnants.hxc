@@ -2,8 +2,6 @@ package funkin.remnants.songs;
 
 class PhillyNiceRemnantsMixSong extends Song
 {
-  var sequence:SongSequence;
-
   public function new()
   {
     super('philly-nice',
@@ -39,82 +37,5 @@ class PhillyNiceRemnantsMixSong extends Song
     }
 
     if (hasBeatenRemnantsMix) return results;
-  }
-
-  function onCountdownStart(event:CountdownScriptEvent):Void
-  {
-    super.onCountdownStart(event);
-
-    if (!PlayState.instance.disableKeys) PlayState.instance.disableKeys = true;
-  }
-
-  function onSongRetry(event:ScriptEvent)
-  {
-    super.onSongRetry(event);
-
-    FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-    if (!PlayState.instance.disableKeys) PlayState.instance.disableKeys = true;
-  }
-
-  function onGameOver(event:ScriptEvent):Void
-  {
-    super.onGameOver(event);
-    sequence?.destroy();
-
-    FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-    PlayState.instance.camHUD.alpha = 0;
-  }
-
-  function onPause(event:ScriptEvent):Void
-  {
-    super.onPause(event);
-
-    FlxTweenUtil.pauseTweensOf(PlayState.instance.camHUD);
-  }
-
-  function onResume(event:ScriptEvent):Void
-  {
-    super.onResume(event);
-
-    FlxTweenUtil.resumeTweensOf(PlayState.instance.camHUD);
-  }
-
-  function onSongLoaded(event:SongLoadScriptEvent)
-  {
-    sequence?.destroy();
-
-    var sequenceData = [
-      {
-        time: Conductor.instance.getBeatTimeInMs(3) / 1000,
-        callback: () -> {
-          PlayState.instance.camHUD.alpha = 0;
-          PlayState.instance.disableKeys = false;
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(6) / 1000,
-        callback: () -> {
-          FlxTween.tween(PlayState.instance.camHUD, {alpha: 1}, 0.69);
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(328) / 1000,
-        callback: () -> {
-          FlxTween.tween(PlayState.instance.camHUD, {alpha: 0}, 2.74, {ease: FlxEase.smootherStepInOut});
-        }
-      },
-    ];
-
-    sequence = new SongSequence(sequenceData);
-    sequence.startTime = 0;
-  }
-
-  function onDestroy(event:ScriptEvent):Void
-  {
-    super.onDestroy(event);
-
-    sequence?.destroy();
   }
 }

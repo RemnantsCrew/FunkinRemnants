@@ -38,45 +38,6 @@ class SouthRemnantsMixSong extends Song
     gf.idleSuffix = '-spooky';
   }
 
-  function onSongRetry(event:ScriptEvent)
-  {
-    super.onSongRetry(event);
-
-    FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-    FlxTween.cancelTweensOf(PlayState.instance.playerStrumline.holdNotes);
-    FlxTween.cancelTweensOf(PlayState.instance.opponentStrumline.holdNotes);
-
-    PlayState.instance.playerStrumline.holdNotes.alpha = 1;
-    PlayState.instance.opponentStrumline.holdNotes.alpha = 1;
-  }
-
-  function onGameOver(event:ScriptEvent):Void
-  {
-    super.onGameOver(event);
-    sequence?.destroy();
-
-    FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-    PlayState.instance.camHUD.alpha = 0.0001;
-  }
-
-  function onPause(event:ScriptEvent):Void
-  {
-    super.onPause(event);
-
-    FlxTweenUtil.pauseTweensOf(PlayState.instance.camHUD);
-    FlxTweenUtil.pauseTweensOf(PlayState.instance.playerStrumline.holdNotes);
-    FlxTweenUtil.pauseTweensOf(PlayState.instance.opponentStrumline.holdNotes);
-  }
-
-  function onResume(event:ScriptEvent):Void
-  {
-    super.onResume(event);
-
-    FlxTweenUtil.resumeTweensOf(PlayState.instance.camHUD);
-    FlxTweenUtil.resumeTweensOf(PlayState.instance.playerStrumline.holdNotes);
-    FlxTweenUtil.resumeTweensOf(PlayState.instance.opponentStrumline.holdNotes);
-  }
-
   function onSongLoaded(event:SongLoadScriptEvent)
   {
     sequence?.destroy();
@@ -85,7 +46,6 @@ class SouthRemnantsMixSong extends Song
       {
         time: 0,
         callback: () -> {
-          PlayState.instance.camHUD.alpha = 0.0001;
           PlayState.instance.currentStage.vignette.alpha = 1;
         }
       },
@@ -94,7 +54,6 @@ class SouthRemnantsMixSong extends Song
         time: Conductor.instance.getBeatTimeInMs(29) / 1000,
         callback: () -> {
           PlayState.instance.currentStage.changeAmbiance(true, 1);
-          FlxTween.tween(PlayState.instance.camHUD, {alpha: 1}, 1);
           FlxTween.tween(PlayState.instance.currentStage.vignette, {alpha: 0.75}, 1);
         }
       },
@@ -177,15 +136,19 @@ class SouthRemnantsMixSong extends Song
         time: Conductor.instance.getBeatTimeInMs(224) / 1000,
         callback: () -> {
           FlxTween.tween(PlayState.instance.currentStage.vignette, {alpha: 1}, 2.5);
-          FlxTween.tween(PlayState.instance.camHUD, {alpha: 0.0001}, 2.5);
-          FlxTween.tween(PlayState.instance.playerStrumline.holdNotes, {alpha: 0.0001}, 2.5);
-          FlxTween.tween(PlayState.instance.opponentStrumline.holdNotes, {alpha: 0.0001}, 2.5);
         }
       },
     ];
 
     sequence = new SongSequence(sequenceData);
     sequence.startTime = 0;
+  }
+
+  function onGameOver(event:ScriptEvent):Void
+  {
+    super.onGameOver(event);
+
+    sequence?.destroy();
   }
 
   function onDestroy(event:ScriptEvent):Void

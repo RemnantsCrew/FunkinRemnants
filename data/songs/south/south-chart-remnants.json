@@ -63,24 +63,6 @@
       }
     },
     {
-      "t": 0,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 0.5,
-        "ease": "linear",
-        "easeDir": "InOut",
-        "name": "changeVignette",
-        "offset": 0,
-        "params": [
-          {
-            "name": "alpha",
-            "value": "1"
-          }
-        ]
-      },
-      "_layer": "FocusCamera 2"
-    },
-    {
       "t": 14.7058823529412,
       "e": "ZoomCamera",
       "v": {
@@ -338,42 +320,6 @@
     },
     {
       "t": 10235.2941176471,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 12,
-        "ease": "linear",
-        "easeDir": "InOut",
-        "name": "changeVignette",
-        "offset": 0,
-        "params": [
-          {
-            "name": "alpha",
-            "value": "0.75"
-          }
-        ]
-      },
-      "_layer": "Layer 5"
-    },
-    {
-      "t": 10235.2941176471,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 12,
-        "ease": "linear",
-        "easeDir": "InOut",
-        "name": "changeAmbiance",
-        "offset": 0,
-        "params": [
-          {
-            "name": "dark",
-            "value": "true"
-          }
-        ]
-      },
-      "_layer": "FocusCamera 2"
-    },
-    {
-      "t": 10235.2941176471,
       "e": "FocusCamera",
       "v": {
         "char": 2,
@@ -552,24 +498,6 @@
     },
     {
       "t": 21529.4117647059,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 4,
-        "ease": "back",
-        "easeDir": "In",
-        "name": "changeVignette",
-        "offset": 0,
-        "params": [
-          {
-            "name": "alpha",
-            "value": "1"
-          }
-        ]
-      },
-      "_layer": "FocusCamera 2"
-    },
-    {
-      "t": 21529.4117647059,
       "e": "FocusCamera",
       "v": {
         "char": 0,
@@ -633,42 +561,6 @@
         "zoom": 0.8
       },
       "_layer": "FocusCamera 1"
-    },
-    {
-      "t": 22588.2352941176,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 16,
-        "ease": "cube",
-        "easeDir": "Out",
-        "name": "changeVignette",
-        "offset": 0,
-        "params": [
-          {
-            "name": "alpha",
-            "value": "0.0001"
-          }
-        ]
-      },
-      "_layer": "Layer 5"
-    },
-    {
-      "t": 22588.2352941176,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 16,
-        "ease": "cube",
-        "easeDir": "Out",
-        "name": "changeAmbiance",
-        "offset": 0,
-        "params": [
-          {
-            "name": "dark",
-            "value": "false"
-          }
-        ]
-      },
-      "_layer": "FocusCamera 2"
     },
     {
       "t": 27529.4117647059,
@@ -777,42 +669,6 @@
     },
     {
       "t": 33882.3529411765,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 16,
-        "ease": "sine",
-        "easeDir": "InOut",
-        "name": "changeVignette",
-        "offset": 0,
-        "params": [
-          {
-            "name": "alpha",
-            "value": "0.75"
-          }
-        ]
-      },
-      "_layer": "Layer 5"
-    },
-    {
-      "t": 33882.3529411765,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 16,
-        "ease": "sine",
-        "easeDir": "InOut",
-        "name": "changeAmbiance",
-        "offset": 0,
-        "params": [
-          {
-            "name": "dark",
-            "value": "true"
-          }
-        ]
-      },
-      "_layer": "FocusCamera 2"
-    },
-    {
-      "t": 33882.3529411765,
       "e": "FocusCamera",
       "v": {
         "char": 1,
@@ -908,42 +764,6 @@
       "_layer": "FocusCamera 1"
     },
     {
-      "t": 44470.5882352941,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 6,
-        "ease": "cube",
-        "easeDir": "Out",
-        "name": "changeVignette",
-        "offset": 0,
-        "params": [
-          {
-            "name": "alpha",
-            "value": "1"
-          }
-        ]
-      },
-      "_layer": "FocusCamera 2"
-    },
-    {
-      "t": 45176.4705882353,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 16,
-        "ease": "sine",
-        "easeDir": "Out",
-        "name": "changeVignette",
-        "offset": 0,
-        "params": [
-          {
-            "name": "alpha",
-            "value": "0.6"
-          }
-        ]
-      },
-      "_layer": "FocusCamera 2"
-    },
-    {
       "t": 45176.4705882353,
       "e": "FocusCamera",
       "v": {
@@ -1014,24 +834,6 @@
     },
     {
       "t": 54705.8823529412,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 4,
-        "ease": "cube",
-        "easeDir": "Out",
-        "name": "changeVignette",
-        "offset": 0,
-        "params": [
-          {
-            "name": "alpha",
-            "value": "0.8"
-          }
-        ]
-      },
-      "_layer": "FocusCamera 2"
-    },
-    {
-      "t": 54705.8823529412,
       "e": "FocusCamera",
       "v": {
         "char": 0,
@@ -1065,24 +867,6 @@
         "zoom": 2
       },
       "_layer": "FocusCamera 1"
-    },
-    {
-      "t": 55411.7647058823,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 12,
-        "ease": "linear",
-        "easeDir": "Out",
-        "name": "changeVignette",
-        "offset": 0,
-        "params": [
-          {
-            "name": "alpha",
-            "value": "1"
-          }
-        ]
-      },
-      "_layer": "FocusCamera 2"
     },
     {
       "t": 56382.3529411765,
@@ -1132,24 +916,6 @@
         "zoom": 1
       },
       "_layer": "FocusCamera 1"
-    },
-    {
-      "t": 56470.5882352941,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 0,
-        "ease": "linear",
-        "easeDir": "Out",
-        "name": "changeVignette",
-        "offset": 0,
-        "params": [
-          {
-            "name": "alpha",
-            "value": "0.75"
-          }
-        ]
-      },
-      "_layer": "FocusCamera 2"
     },
     {
       "t": 57882.3529411765,
@@ -1272,42 +1038,6 @@
       "_layer": "FocusCamera 1"
     },
     {
-      "t": 67764.7058823529,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 16,
-        "ease": "cube",
-        "easeDir": "Out",
-        "name": "changeVignette",
-        "offset": 0,
-        "params": [
-          {
-            "name": "alpha",
-            "value": "0.0001"
-          }
-        ]
-      },
-      "_layer": "Layer 5"
-    },
-    {
-      "t": 67764.7058823529,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 16,
-        "ease": "cube",
-        "easeDir": "Out",
-        "name": "changeAmbiance",
-        "offset": 0,
-        "params": [
-          {
-            "name": "dark",
-            "value": "false"
-          }
-        ]
-      },
-      "_layer": "FocusCamera 2"
-    },
-    {
       "t": 73411.7647058823,
       "e": "ZoomCamera",
       "v": {
@@ -1399,42 +1129,6 @@
         "offset": 0,
         "rate": 2
       }
-    },
-    {
-      "t": 78352.9411764706,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 20,
-        "ease": "cube",
-        "easeDir": "InOut",
-        "name": "changeVignette",
-        "offset": 0,
-        "params": [
-          {
-            "name": "alpha",
-            "value": "1"
-          }
-        ]
-      },
-      "_layer": "Layer 5"
-    },
-    {
-      "t": 78352.9411764706,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 20,
-        "ease": "cube",
-        "easeDir": "InOut",
-        "name": "changeAmbiance",
-        "offset": 0,
-        "params": [
-          {
-            "name": "dark",
-            "value": "true"
-          }
-        ]
-      },
-      "_layer": "FocusCamera 2"
     },
     {
       "t": 78352.9411764706,
@@ -1532,23 +1226,6 @@
         "intensity": 0,
         "offset": 0,
         "rate": 8
-      }
-    },
-    {
-      "t": 84352.9411764706,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 0,
-        "ease": "linear",
-        "easeDir": "InOut",
-        "name": "stopThunders",
-        "offset": 0,
-        "params": [
-          {
-            "name": "stop",
-            "value": "true"
-          }
-        ]
       }
     }
   ],

@@ -7,7 +7,6 @@ class GrievingRemnantsSong extends Song
   var utterShock:Bool = false;
   var playedDialogue:Bool = false;
 
-  var fadeOut:Bool = false;
   var emotional:Bool = false;
   var sequence:SongSequence;
 
@@ -29,7 +28,6 @@ class GrievingRemnantsSong extends Song
   {
     super.onCountdownStart(event);
 
-    if (!PlayState.instance.disableKeys) PlayState.instance.disableKeys = true;
     if (PlayState.instance.isChartingMode && !playedDialogue) playedDialogue = true;
 
     if (!playedDialogue)
@@ -88,9 +86,7 @@ class GrievingRemnantsSong extends Song
   {
     super.onCreate(event);
 
-    fadeOut = false;
     emotional = false;
-
     playedDialogue = false;
 
     PlayState.instance.comboPopUps.offsets =
@@ -116,26 +112,16 @@ class GrievingRemnantsSong extends Song
     PlayState.instance.comboPopUps.offsets[0] += (FlxG.width - FlxG.initialWidth) / 2;
   }
 
-  function onSongRetry(event:ScriptEvent)
-  {
-    super.onSongRetry(event);
-
-    FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-    if (!PlayState.instance.disableKeys) PlayState.instance.disableKeys = true;
-  }
-
   function onGameOver(event:ScriptEvent):Void
   {
     super.onGameOver(event);
     sequence?.destroy();
 
-    // Makes sure the game over shows during the flashbacks
-    if (PlayState.instance.currentStage.getBoyfriend().alpha < 1) PlayState.instance.currentStage.getBoyfriend().alpha = 1;
-
-    FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-    PlayState.instance.camHUD.alpha = 0;
-    fadeOut = false;
     emotional = true;
+
+    // Makes sure the game over shows during the flashbacks
+    FlxTween.cancelTweensOf(PlayState.instance.currentStage.getBoyfriend());
+    PlayState.instance.currentStage.getBoyfriend().alpha = 1;
   }
 
   function onPause(event:ScriptEvent):Void
@@ -196,28 +182,6 @@ class GrievingRemnantsSong extends Song
     sequence?.destroy();
 
     var sequenceData = [
-      {
-        time: Conductor.instance.getBeatTimeInMs(0) / 1000,
-        callback: () -> {
-          PlayState.instance.camHUD.alpha = 0;
-        }
-      },
-
-      // Hi hi Hud
-      {
-        time: Conductor.instance.getBeatTimeInMs(26) / 1000,
-        callback: () -> {
-          FlxTween.tween(PlayState.instance.camHUD, {alpha: 1}, 2.57,
-            {
-              ease: FlxEase.linear,
-              onComplete: function(_) {
-                fadeOut = true;
-                PlayState.instance.disableKeys = false;
-              }
-            });
-        }
-      },
-
       {
         time: Conductor.instance.getBeatTimeInMs(32) / 1000,
         callback: () -> {
@@ -327,13 +291,6 @@ class GrievingRemnantsSong extends Song
 
           boobies.setPosition(3150, 50);
           tweenMemory('BOOBIES', -3550, 4.2);
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(354) / 1000,
-        callback: () -> {
-          FlxTween.tween(PlayState.instance.camHUD, {alpha: 0}, 1.71, {ease: FlxEase.sineIn});
         }
       },
 

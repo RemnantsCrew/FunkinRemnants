@@ -110,6 +110,13 @@ class MonsterRemnantsMixSong extends Song
           FlxTween.tween(PlayState.instance.currentStage.vignette, {alpha: 1}, 6.79);
         }
       },
+
+      {
+        time: Conductor.instance.getBeatTimeInMs(356) / 1000,
+        callback: () -> {
+          PlayState.instance.currentStage.doLightningStrike(true, 356);
+        }
+      }
     ];
 
     sequence = new SongSequence(sequenceData);

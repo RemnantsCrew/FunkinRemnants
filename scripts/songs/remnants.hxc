@@ -6,8 +6,6 @@ import funkin.play.PlayStatePlaylist;
 class RemnantsSong extends Song
 {
   var hasPlayedIntro:Bool;
-  var outro:Bool = false;
-  var sequence:SongSequence;
 
   function new()
   {
@@ -44,16 +42,14 @@ class RemnantsSong extends Song
   {
     super.onCreate(event);
 
-    PlayState.instance.camHUD.alpha = 0;
     hasPlayedIntro = false;
-    outro = false;
   }
 
   function onCountdownStart(event:ScriptEvent):Void
   {
     super.onCountdownStart(event);
 
-    if (!hasPlayedIntro)
+    if (!hasPlayedIntro && !PlayState.instance.isChartingMode)
     {
       trace('Playing remnants presentation video!');
 
@@ -69,66 +65,5 @@ class RemnantsSong extends Song
     super.onSongRetry(event);
 
     hasPlayedIntro = true;
-
-    if (PlayState.instance.camHUD.alpha > 0)
-    {
-      FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-      FlxTween.tween(PlayState.instance.camHUD, {alpha: 0}, 0.5, {ease: FlxEase.expoIn});
-    }
-  }
-
-  function onGameOver(event:ScriptEvent):Void
-  {
-    super.onGameOver(event);
-    sequence?.destroy();
-
-    FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-    PlayState.instance.camHUD.alpha = 0;
-  }
-
-  function onPause(event:ScriptEvent):Void
-  {
-    super.onPause(event);
-
-    FlxTweenUtil.pauseTweensOf(PlayState.instance.camHUD);
-  }
-
-  function onResume(event:ScriptEvent):Void
-  {
-    super.onResume(event);
-
-    FlxTweenUtil.resumeTweensOf(PlayState.instance.camHUD);
-  }
-
-  function onSongLoaded(event:SongLoadScriptEvent)
-  {
-    sequence?.destroy();
-
-    var sequenceData = [
-      {
-        time: Conductor.instance.getBeatTimeInMs(14) / 1000,
-        callback: () -> {
-          FlxTween.tween(PlayState.instance.camHUD, {alpha: 1}, 0.8, {ease: FlxEase.smoothStepOut});
-          hudFade = true;
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(272) / 1000,
-        callback: () -> {
-          hudFade = false;
-        }
-      },
-    ];
-
-    sequence = new SongSequence(sequenceData);
-    sequence.startTime = 0;
-  }
-
-  function onDestroy(event:ScriptEvent):Void
-  {
-    super.onDestroy(event);
-
-    sequence?.destroy();
   }
 }

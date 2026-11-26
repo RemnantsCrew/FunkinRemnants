@@ -101,7 +101,7 @@ class RosesRemnantsMixSong extends Song
     hasPlayedCutscene = false;
     color = false;
 
-    PlayState.instance.camHUD.alpha = 0;
+    PlayState.instance.camHUD.alpha = 0.0001;
 
     PlayState.instance.comboPopUps.offsets =
       {
@@ -167,12 +167,6 @@ class RosesRemnantsMixSong extends Song
           }));
       }
     }
-
-    if (PlayState.instance.disableKeys)
-    {
-      PlayState.instance.camGame.fade(0xFF000000, 0, true, null, false);
-      PlayState.instance.disableKeys = false;
-    }
   }
 
   function onGameOver(event:ScriptEvent):Void
@@ -196,7 +190,6 @@ class RosesRemnantsMixSong extends Song
   {
     super.onPause(event);
 
-    PlayState.instance.camGame?.active = false;
     FlxTweenUtil.pauseTweensOf(PlayState.instance.camHUD);
     FlxTweenUtil.pauseTweensOf(PlayState.instance.currentStage.getNamedProp('freaks'));
     FlxTweenUtil.pauseTweensOf(PlayState.instance.currentStage.getNamedProp('freaksColor'));
@@ -212,7 +205,6 @@ class RosesRemnantsMixSong extends Song
   {
     super.onResume(event);
 
-    PlayState.instance.camGame?.active = true;
     FlxTweenUtil.resumeTweensOf(PlayState.instance.camHUD);
     FlxTweenUtil.resumeTweensOf(PlayState.instance.currentStage.getNamedProp('freaks'));
     FlxTweenUtil.resumeTweensOf(PlayState.instance.currentStage.getNamedProp('freaksColor'));
@@ -262,7 +254,6 @@ class RosesRemnantsMixSong extends Song
     sequence?.destroy();
 
     var sequenceData = [
-
       {
         time: Conductor.instance.getBeatTimeInMs(34) / 1000,
         callback: () -> {
@@ -363,20 +354,7 @@ class RosesRemnantsMixSong extends Song
 
           PlayState.instance.currentStage.getDad().playAnimation(anim, true, true);
         }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(282) / 1000,
-        callback: () -> {
-          FlxTween.tween(PlayState.instance.camHUD, {alpha: 0}, 0.2,
-            {
-              onComplete: (_) -> {
-                PlayState.instance.camGame.fade(0xFF000000, 0, false, null, false);
-                PlayState.instance.disableKeys = true;
-              }
-            });
-        }
-      },
+      }
     ];
 
     sequence = new SongSequence(sequenceData);

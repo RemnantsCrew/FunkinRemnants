@@ -18,65 +18,11 @@ class GlitcherRemnantsSong extends Song
     return false;
   }
 
-  function onCreate(event:ScriptEvent):Void
-  {
-    super.onCreate(event);
-
-    PlayState.instance.disableKeys = true;
-  }
-
-  function onSongRetry(event:ScriptEvent)
-  {
-    super.onSongRetry(event);
-    sequence?.destroy();
-
-    FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-    PlayState.instance.disableKeys = true;
-  }
-
-  function onGameOver(event:ScriptEvent):Void
-  {
-    super.onGameOver(event);
-    sequence?.destroy();
-
-    FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-    PlayState.instance.camHUD.alpha = 0;
-  }
-
-  function onPause(event:ScriptEvent):Void
-  {
-    super.onPause(event);
-
-    FlxTweenUtil.pauseTweensOf(PlayState.instance.camHUD);
-  }
-
-  function onResume(event:ScriptEvent):Void
-  {
-    super.onResume(event);
-
-    FlxTweenUtil.resumeTweensOf(PlayState.instance.camHUD);
-  }
-
   function onSongLoaded(event:SongLoadScriptEvent)
   {
     sequence?.destroy();
 
     var sequenceData = [
-      {
-        time: 0,
-        callback: () -> {
-          PlayState.instance.camHUD.alpha = 0;
-          PlayState.instance.disableKeys = false;
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(14) / 1000,
-        callback: () -> {
-          FlxTween.tween(PlayState.instance.camHUD, {alpha: 1}, 0.5);
-        }
-      },
-
       {
         time: Conductor.instance.getBeatTimeInMs(143) / 1000,
         callback: () -> {
@@ -108,6 +54,13 @@ class GlitcherRemnantsSong extends Song
 
     sequence = new SongSequence(sequenceData);
     sequence.startTime = 0;
+  }
+
+  function onGameOver(event:ScriptEvent):Void
+  {
+    super.onGameOver(event);
+
+    sequence?.destroy();
   }
 
   function onDestroy(event:ScriptEvent):Void

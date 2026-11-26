@@ -50,31 +50,23 @@ class ThornsRemnantsMixSong extends Song
 
     PlayState.instance.currentStage?.getNamedProp('pixeloverlay')?.alpha = 0;
 
-    // Skip the cutscene if we're playtesting in the Chart Editor.
-    if (PlayState.instance.isChartingMode && !hasPlayedCutscene) hasPlayedCutscene = true;
+    if (!hasPlayedCutscene && !PlayState.instance.isChartingMode)
     {
-      if (!hasPlayedCutscene)
-      {
-        trace('Pausing countdown to play cutscene.');
-        hasPlayedCutscene = true;
+      trace('Pausing countdown to play cutscene.');
+      hasPlayedCutscene = true;
 
-        if (bgSprite == null)
-        {
-          bgSprite = new FunkinSprite();
-          bgSprite.makeSolidColor(2000, 2500, 0xFF000000);
-          bgSprite.cameras = [PlayState.instance.camCutscene];
-          bgSprite.zIndex = -1;
-          PlayState.instance.add(bgSprite);
-          PlayState.instance.refresh();
-        }
-
-        startCutscene();
-        event.cancel(); // CANCEL THE COUNTDOWN!
-      }
-      else
+      if (bgSprite == null)
       {
-        PlayState.instance.disableKeys = true;
+        bgSprite = new FunkinSprite();
+        bgSprite.makeSolidColor(2000, 2500, 0xFF000000);
+        bgSprite.cameras = [PlayState.instance.camCutscene];
+        bgSprite.zIndex = -1;
+        PlayState.instance.add(bgSprite);
+        PlayState.instance.refresh();
       }
+
+      startCutscene();
+      event.cancel(); // CANCEL THE COUNTDOWN!
     }
   }
 
@@ -306,7 +298,6 @@ class ThornsRemnantsMixSong extends Song
     var targetDialogue = 'thorns-remnants';
     if (!Preferences.naughtyness) targetDialogue += "-censored";
     PlayState.instance.disableKeys = false;
-    PlayState.instance.camHUD.alpha = 0;
     trace('Playing dialogue...');
     PlayState.instance.startConversation(targetDialogue);
   }
@@ -325,8 +316,6 @@ class ThornsRemnantsMixSong extends Song
     cutsceneSkipped = false;
     canSkipCutscene = false;
     hasPlayedCutscene = false;
-
-    PlayState.instance.camHUD.alpha = 0;
   }
 
   function onSongRetry(event:ScriptEvent)
@@ -337,32 +326,6 @@ class ThornsRemnantsMixSong extends Song
     cutsceneSkipped = false;
     canSkipCutscene = false;
     hasPlayedCutscene = true;
-
-    FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-    if (!PlayState.instance.disableKeys) PlayState.instance.disableKeys = true;
-  }
-
-  function onGameOver(event:ScriptEvent):Void
-  {
-    super.onGameOver(event);
-    sequence?.destroy();
-
-    FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-    PlayState.instance.camHUD.alpha = 0;
-  }
-
-  function onPause(event:ScriptEvent):Void
-  {
-    super.onPause(event);
-
-    FlxTweenUtil.pauseTweensOf(PlayState.instance.camHUD);
-  }
-
-  function onResume(event:ScriptEvent):Void
-  {
-    super.onResume(event);
-
-    FlxTweenUtil.resumeTweensOf(PlayState.instance.camHUD);
   }
 
   function onUpdate(event:UpdateScriptEvent)
@@ -407,22 +370,6 @@ class ThornsRemnantsMixSong extends Song
 
     var sequenceData = [
       {
-        time: 0,
-        callback: () -> {
-          PlayState.instance.camHUD.alpha = 0;
-          PlayState.instance.disableKeys = true;
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(24) / 1000,
-        callback: () -> {
-          PlayState.instance.disableKeys = false;
-          FlxTween.tween(PlayState.instance.camHUD, {alpha: 1}, 2.08);
-        }
-      },
-
-      {
         time: Conductor.instance.getBeatTimeInMs(128) / 1000,
         callback: () -> {
           PlayState.instance.currentStage.getNamedProp('pixeloverlay').alpha = 1;
@@ -446,6 +393,13 @@ class ThornsRemnantsMixSong extends Song
 
     sequence = new SongSequence(sequenceData);
     sequence.startTime = 0;
+  }
+
+  function onGameOver(event:ScriptEvent):Void
+  {
+    super.onGameOver(event);
+
+    sequence?.destroy();
   }
 
   function onDestroy(event:ScriptEvent):Void

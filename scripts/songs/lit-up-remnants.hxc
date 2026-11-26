@@ -12,8 +12,8 @@ class LitUpRemnantsMixSong extends Song
   var mist5:FlxBackdrop;
   var mist6:FlxBackdrop;
 
-  var outro:Bool = false;
   var sequence:SongSequence;
+  var fart:FunkinSound;
 
   public function new()
   {
@@ -58,9 +58,6 @@ class LitUpRemnantsMixSong extends Song
     mist0.setPosition(-650, -500);
     mist0.scrollFactor.set(1.1, 1.1);
     mist0.zIndex = 5001;
-    mist0.blend = 0;
-    mist0.color = 0xFF5c5c5c;
-    mist0.alpha = 0;
     mist0.velocity.x = -400;
     mist0.scale.set(3.5, 3.5);
 
@@ -68,9 +65,6 @@ class LitUpRemnantsMixSong extends Song
     mist1.setPosition(-650, 1300);
     mist1.scrollFactor.set(1.1, 1.1);
     mist1.zIndex = 5001;
-    mist1.blend = 0;
-    mist1.color = 0xFF5c5c5c;
-    mist1.alpha = 0;
     mist1.angle = 180;
     mist1.velocity.x = 270;
     mist1.scale.set(3.5, 3.5);
@@ -79,9 +73,6 @@ class LitUpRemnantsMixSong extends Song
     mist2.setPosition(-650, -1000);
     mist2.scrollFactor.set(1.2, 1.2);
     mist2.zIndex = 5000;
-    mist2.blend = 0;
-    mist2.color = 0xFF5c5c5c;
-    mist2.alpha = 0;
     mist2.velocity.x = -210;
     mist2.scale.set(5, 5);
 
@@ -89,9 +80,6 @@ class LitUpRemnantsMixSong extends Song
     mist3.setPosition(-650, -300);
     mist3.scrollFactor.set(0.8, 0.8);
     mist3.zIndex = 3000;
-    mist3.blend = 0;
-    mist3.color = 0xFF5c5c5c;
-    mist3.alpha = 0;
     mist3.velocity.x = 90;
     mist3.scale.set(3, 3);
 
@@ -99,9 +87,6 @@ class LitUpRemnantsMixSong extends Song
     mist4.setPosition(-650, 500);
     mist4.scrollFactor.set(0.6, 0.6);
     mist4.zIndex = 4900;
-    mist4.blend = 0;
-    mist4.color = 0xFF5c5c5c;
-    mist4.alpha = 0;
     mist4.angle = 180;
     mist4.velocity.x = 130;
     mist4.scale.set(2.5, 2.5);
@@ -110,9 +95,6 @@ class LitUpRemnantsMixSong extends Song
     mist5.setPosition(-650, -100);
     mist5.scrollFactor.set(0.2, 0.2);
     mist5.zIndex = 2000;
-    mist5.blend = 0;
-    mist5.color = 0xFF5c5c5c;
-    mist5.alpha = 0;
     mist5.angle = 180;
     mist5.velocity.x = 120;
     mist5.scale.set(2, 2);
@@ -121,25 +103,24 @@ class LitUpRemnantsMixSong extends Song
     mist6.setPosition(-650, 1100);
     mist6.scrollFactor.set(1.1, 1.1);
     mist6.zIndex = 6000;
-    mist6.blend = 0;
-    mist6.color = 0xFF5c5c5c;
-    mist6.alpha = 0;
     mist6.angle = 180;
     mist6.velocity.x = -400;
     mist6.scale.set(3, 3);
 
-    PlayState.instance.currentStage.add(mist0);
-    PlayState.instance.currentStage.add(mist1);
-    PlayState.instance.currentStage.add(mist2);
-    PlayState.instance.currentStage.add(mist3);
-    PlayState.instance.currentStage.add(mist4);
-    PlayState.instance.currentStage.add(mist5);
-    PlayState.instance.currentStage.add(mist6);
+    for (i in 0...7)
+    {
+      scriptGet('mist$i').blend = 0;
+      scriptGet('mist$i').alpha = 0.0001;
+      scriptGet('mist$i').color = 0xFF5C5C5C;
+      PlayState.instance.currentStage.add(scriptGet('mist$i'));
+    }
 
     PlayState.instance.currentStage.refresh(); // Apply z-index.
+
+    fart = FunkinSound.load(Paths.sound('gameplay/secret/fart'), 1);
   }
 
-  function mistOn(duration:Float)
+  function misty(?alpha:Float, ?duration:Float)
   {
     if (RemnantsOptions.getPerformanceOption()) return;
 
@@ -148,51 +129,33 @@ class LitUpRemnantsMixSong extends Song
 
     // Prevent new tweens from being overridden
     for (i in 0...7)
+    {
       FlxTween.cancelTweensOf(scriptGet('mist$i'));
+    }
 
-    FlxTween.tween(mist0, {alpha: 1}, duration);
-    FlxTween.tween(mist1, {alpha: 0.9}, duration);
-    FlxTween.tween(mist2, {alpha: 1}, duration);
-    FlxTween.tween(mist3, {alpha: 0.5}, duration);
-    FlxTween.tween(mist4, {alpha: 0.5}, duration);
-    FlxTween.tween(mist5, {alpha: 0.5}, duration);
-    FlxTween.tween(mist6, {alpha: 1}, duration);
+    FlxTween.tween(mist0, {alpha: alpha}, duration);
+    FlxTween.tween(mist1, {alpha: alpha - 0.1}, duration);
+    FlxTween.tween(mist2, {alpha: alpha}, duration);
+    FlxTween.tween(mist3, {alpha: alpha - 0.5}, duration);
+    FlxTween.tween(mist4, {alpha: alpha - 0.5}, duration);
+    FlxTween.tween(mist5, {alpha: alpha - 0.5}, duration);
+    FlxTween.tween(mist6, {alpha: alpha}, duration);
   }
 
-  function mistOff(duration:Float)
-  {
-    if (RemnantsOptions.getPerformanceOption()) return;
-
-    if (mist0 == null) return;
-    if (duration == null) duration = 1;
-
-    // Prevent new tweens from being overridden
-    for (i in 0...7)
-      FlxTween.cancelTweensOf(scriptGet('mist$i'));
-
-    FlxTween.tween(mist0, {alpha: 0}, duration);
-    FlxTween.tween(mist1, {alpha: 0}, duration);
-    FlxTween.tween(mist2, {alpha: 0}, duration);
-    FlxTween.tween(mist3, {alpha: 0}, duration);
-    FlxTween.tween(mist4, {alpha: 0}, duration);
-    FlxTween.tween(mist5, {alpha: 0}, duration);
-    FlxTween.tween(mist5, {alpha: 0}, duration);
-    FlxTween.tween(mist6, {alpha: 0}, duration);
-  }
+  var outro:Bool = false;
 
   function onSongRetry(event:ScriptEvent)
   {
     super.onSongRetry(event);
 
-    if (!RemnantsOptions.getPerformanceOption() && mist0?.alpha > 0) mistOff(1);
+    fart.stop();
 
+    if (!RemnantsOptions.getPerformanceOption() && mist0?.alpha > 0) misty(0.0001, 1);
+
+    // Reset camera if you restart the song during the ending zoom
     if (outro)
     {
-      FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-
-      PlayState.instance.camHUD.alpha = 1;
-      PlayState.instance.tweenCameraToPosition(1415, 926, 0, FlxEase.instant);
-      PlayState.instance.disableKeys = false;
+      PlayState.instance.tweenCameraToPosition(1415, 926, 0);
       outro = false;
     }
   }
@@ -202,17 +165,12 @@ class LitUpRemnantsMixSong extends Song
     super.onGameOver(event);
     sequence?.destroy();
 
-    if (!RemnantsOptions.getPerformanceOption() && mist0?.alpha > 0) mistOff(0);
-
-    PlayState.instance.camHUD.alpha = 0;
-    outro = true;
+    if (!RemnantsOptions.getPerformanceOption() && mist0?.alpha > 0) misty(0.0001, 0);
   }
 
   function onPause(event:ScriptEvent):Void
   {
     super.onPause(event);
-
-    FlxTweenUtil.pauseTweensOf(PlayState.instance.camHUD);
 
     if (RemnantsOptions.getPerformanceOption()) return;
 
@@ -225,8 +183,6 @@ class LitUpRemnantsMixSong extends Song
   function onResume(event:ScriptEvent):Void
   {
     super.onResume(event);
-
-    FlxTweenUtil.resumeTweensOf(PlayState.instance.camHUD);
 
     if (RemnantsOptions.getPerformanceOption()) return;
 
@@ -244,16 +200,9 @@ class LitUpRemnantsMixSong extends Song
       {
         time: Conductor.instance.getBeatTimeInMs(323) / 1000,
         callback: () -> {
-          FlxTween.tween(PlayState.instance.camHUD, {alpha: 0}, 2.98,
-            {
-              ease: FlxEase.smootherStepIn,
-              onComplete: function(_) {
-                PlayState.instance.disableKeys = true;
-              }
-            });
           outro = true;
         }
-      },
+      }
     ];
 
     if (!RemnantsOptions.getPerformanceOption())
@@ -262,7 +211,21 @@ class LitUpRemnantsMixSong extends Song
         {
           time: Conductor.instance.getBeatTimeInMs(96) / 1000,
           callback: () -> {
-            mistOn(3);
+            misty(0.7, 3);
+
+            if (FlxG.random.bool(0.67))
+            {
+              mist0.color = 0xFF748500;
+              mist1.color = 0xFF748500;
+              mist2.color = 0xFF748500;
+              mist3.color = 0xFF748500;
+              mist4.color = 0xFF748500;
+              mist5.color = 0xFF748500;
+              mist6.color = 0xFF748500;
+
+              fart.play();
+              FunkinSound.playOnce(Paths.sound('gameplay/secret/secret', 'shared'), 1);
+            }
           }
         });
 
@@ -270,7 +233,7 @@ class LitUpRemnantsMixSong extends Song
         {
           time: Conductor.instance.getBeatTimeInMs(160) / 1000,
           callback: () -> {
-            mistOff(3);
+            misty(0.0001, 3);
           }
         });
     }
@@ -281,6 +244,8 @@ class LitUpRemnantsMixSong extends Song
 
   function onDestroy(event:ScriptEvent):Void
   {
+    super.onDestroy(event);
+
     sequence?.destroy();
   }
 }

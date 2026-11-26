@@ -18,8 +18,6 @@ class GunsRemnantsMixSong extends Song
   var cutsceneMusic:FunkinSound;
 
   var ascension:Bool = false;
-  var fadeOut:Bool = false;
-  var fadeHud:Bool = false;
   var sequence:SongSequence;
 
   public function new()
@@ -41,9 +39,6 @@ class GunsRemnantsMixSong extends Song
   public override function onCountdownStart(event:CountdownScriptEvent):Void
   {
     super.onCountdownStart(event);
-
-    PlayState.instance.camHUD.alpha = 0;
-    PlayState.instance.camHUD.visible = true;
 
     if (!hasPlayedCutscene)
     {
@@ -275,27 +270,8 @@ class GunsRemnantsMixSong extends Song
 
     hasPlayedCutscene = true;
 
-    FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-
     if (!RemnantsOptions.getPerformanceOption()
       && PlayState.instance.currentStage.storm0?.alpha < 1) PlayState.instance.currentStage.storm(1, 1);
-
-    if (fadeHud)
-    {
-      FlxTween.tween(PlayState.instance.camHUD, {alpha: 0}, 0.5, {ease: FlxEase.linear});
-      fadeHud = false;
-    }
-    else
-    {
-      PlayState.instance.camHUD.visible = false;
-    }
-
-    if (fadeOut)
-    {
-      FlxG.camera.stopFX();
-      FlxG.camera.fade(0xFF000000, 0, false);
-      PlayState.instance.tweenCameraToPosition(661, 306, 0, FlxEase.instant);
-    }
 
     if (ascension)
     {
@@ -315,12 +291,8 @@ class GunsRemnantsMixSong extends Song
 
     startedTalking = false;
     ascension = false;
-    fadeOut = false;
-    fadeHud = false;
 
-    PlayState.instance.camHUD.alpha = 0;
-
-    if (!RemnantsOptions.getPerformanceOption()) PlayState.instance.currentStage.storm(1, 0.0000001);
+    if (!RemnantsOptions.getPerformanceOption()) PlayState.instance.currentStage.storm(1, 0.0001);
   }
 
   function onGameOver(event:ScriptEvent):Void
@@ -328,30 +300,23 @@ class GunsRemnantsMixSong extends Song
     super.onGameOver(event);
     sequence?.destroy();
 
-    FlxG.camera.stopFX();
-    FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-    PlayState.instance.camHUD.alpha = 0;
-    fadeOut = true;
-    fadeHud = false;
-
-    if (!ascension) return;
-    FlxTween.cancelTweensOf(PlayState.instance.currentStage.getBoyfriend());
-    FlxTween.tween(PlayState.instance.currentStage.getBoyfriend(), {y: PlayState.instance.currentStage.getBoyfriend().y - 1000}, 0.5);
-    FlxTween.tween(PlayState.instance.currentStage.getBoyfriend(), {x: PlayState.instance.currentStage.getBoyfriend().x + 50}, 0.5);
-    FlxTween.tween(PlayState.instance.currentStage.getBoyfriend(), {angle: 720}, 0.5);
-
     if (!RemnantsOptions.getPerformanceOption()
       && PlayState.instance.currentStage.storm0?.alpha < 1) PlayState.instance.currentStage.storm(0, 1);
+
+    if (!ascension)
+    {
+      FlxTween.cancelTweensOf(PlayState.instance.currentStage.getBoyfriend());
+      FlxTween.tween(PlayState.instance.currentStage.getBoyfriend(), {y: PlayState.instance.currentStage.getBoyfriend().y - 1000}, 0.5);
+      FlxTween.tween(PlayState.instance.currentStage.getBoyfriend(), {x: PlayState.instance.currentStage.getBoyfriend().x + 50}, 0.5);
+      FlxTween.tween(PlayState.instance.currentStage.getBoyfriend(), {angle: 720}, 0.5);
+    }
   }
 
   function onPause(event:ScriptEvent):Void
   {
     super.onPause(event);
-
-    FlxG.camera?.active = false;
-    FlxTweenUtil.pauseTweensOf(PlayState.instance.camHUD);
-
     if (!ascension) return;
+
     for (i in PlayState.instance?.currentStage?.characters?.iterator() ?? [])
       FlxTweenUtil.pauseTweensOf(i);
   }
@@ -359,20 +324,10 @@ class GunsRemnantsMixSong extends Song
   function onResume(event:ScriptEvent):Void
   {
     super.onResume(event);
-
-    FlxG.camera?.active = true;
-    FlxTweenUtil.resumeTweensOf(PlayState.instance.camHUD);
-
     if (!ascension) return;
+
     for (i in PlayState.instance?.currentStage?.characters?.iterator() ?? [])
       FlxTweenUtil.resumeTweensOf(i);
-  }
-
-  function onSongEnd(event:ScriptEvent):Void
-  {
-    super.onSongEnd(event);
-
-    PlayState.instance.camGame.visible = false;
   }
 
   function onSongLoaded(event:SongLoadScriptEvent)
@@ -381,66 +336,8 @@ class GunsRemnantsMixSong extends Song
 
     var sequenceData = [
       {
-        time: 0,
-        callback: () -> {
-          if (!fadeOut) return;
-          FlxG.camera.fade(0xFF000000, 1, true);
-          PlayState.instance.camHUD.alpha = 0;
-          fadeOut = false;
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(31) / 1000,
-        callback: () -> {
-          FlxG.camera.fade(0xFF000000, 0.25, false);
-          fadeOut = true;
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(32) / 1000,
-        callback: () -> {
-          FlxG.camera.flash(0xFFFFFFFF, 0.5);
-          FlxG.camera.fade(0xFF000000, 0, true);
-          FlxTween.tween(PlayState.instance.camHUD, {alpha: 1}, 0.5, {ease: FlxEase.linear});
-          fadeOut = false;
-          fadeHud = true;
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(127) / 1000,
-        callback: () -> {
-          FlxG.camera.fade(0xFF000000, 0.25, false);
-          fadeOut = true;
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(128) / 1000,
-        callback: () -> {
-          FlxG.camera.flash(0xFFFFFFFF, 0.5);
-          FlxG.camera.fade(0xFF000000, 0, true);
-          fadeOut = false;
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(223) / 1000,
-        callback: () -> {
-          FlxG.camera.fade(0xFF000000, 0.25, false);
-          fadeOut = true;
-        }
-      },
-
-      {
         time: Conductor.instance.getBeatTimeInMs(224) / 1000,
         callback: () -> {
-          FlxG.camera.flash(0xFFFFFFFF, 2.6);
-          FlxG.camera.fade(0xFF000000, 0, true);
-          fadeOut = false;
-
           if (!RemnantsContentUtil.getChance('ascension')) // Ascension!
           {
             FlxTween.tween(PlayState.instance.currentStage.getDad(), {y: PlayState.instance.currentStage.getDad().originalPosition.y - 300}, 10.38,
@@ -475,28 +372,7 @@ class GunsRemnantsMixSong extends Song
               }
             });
         }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(416) / 1000,
-        callback: () -> {
-          FlxTween.tween(PlayState.instance.camHUD, {alpha: 0}, 3,
-            {
-              ease: FlxEase.smoothStepInOut,
-              onComplete: (_) -> {
-                fadeHud = false;
-              }
-            });
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(425) / 1000,
-        callback: () -> {
-          FlxG.camera.fade(0xFF000000, 5, false);
-          fadeOut = true;
-        }
-      },
+      }
     ];
 
     if (!RemnantsOptions.getPerformanceOption())

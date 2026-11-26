@@ -1,0 +1,365 @@
+package funkin.remnants.events;
+
+// Event made by TechnikTil (ft. Sammy The Goog) for Funkin' Remnants
+import funkin.play.event.SongEvent;
+import funkin.util.ReflectUtil;
+import Std;
+
+class RemnantsHudOpacitySongEvent extends SongEvent
+{
+  public var restartTween:Bool = false;
+
+  public var opacityTween:FlxTween;
+
+  var isRetro:Bool = false;
+
+  var firstEvent:SongEventData;
+
+  public function new()
+  {
+    super('RemnantsHudOpacity');
+  }
+
+  public override function getTitle():String
+  {
+    return 'Remnants HUD Opacity';
+  }
+
+  public function create():Void
+  {
+    died = false;
+
+    if (firstEvent == null || PlayState.instance.isMinimalMode) return;
+
+    opacityTween?.cancel();
+
+    var startAlpha:Float = firstEvent.getFloat('startOpacity') ?? 0;
+
+    PlayState.instance?.camHUD?.alpha = startAlpha;
+    PlayState.instance?.refresh();
+  }
+
+  override public function onCountdownStart(event)
+  {
+    super.onCountdownStart(event);
+    if (firstEvent == null || PlayState.instance.isMinimalMode) return;
+
+    var startDisable:Float = firstEvent.getBool('disable') ?? false;
+    PlayState.instance?.disableKeys = startDisable;
+  }
+
+  override public function onStateChangeEnd(event:StateChangeScriptEvent):Void
+  {
+    super.onStateChangeEnd(event);
+    if (Std.isOfType(event.targetState, PlayState)) create();
+  }
+
+  override public function onSubStateOpenEnd(event:SubStateScriptEvent):Void
+  {
+    super.onSubStateOpenEnd(event);
+    if (Std.isOfType(event.targetState, PlayState)) create();
+  }
+
+  override public function onSongLoaded(event:SongLoadScriptEvent):Void
+  {
+    super.onSongLoaded(event);
+    if (PlayState.instance?.isMinimalMode) return;
+
+    var events:Array<SongEventData> = event.events.filter((event:SongEventData) -> {
+      return event.eventKind == 'RemnantsHudOpacity';
+    });
+
+    firstEvent = null;
+
+    while (events.length > 0)
+    {
+      var event:SongEventData = events.shift();
+      if (event.time <= 0)
+      {
+        firstEvent = event;
+        break;
+      }
+    }
+  }
+
+  override public function handleEvent(data:SongEventData):Void
+  {
+    if (PlayState.instance?.isMinimalMode) return;
+
+    var startAlpha:Float = data.getFloat('startOpacity') ?? 0;
+    var endAlpha:Float = data.getFloat('endOpacity') ?? 1;
+
+    isRetro = data.getBool("retro") ?? false;
+    var retroSteps:Float = data.getFloat("retroSteps") ?? 5;
+
+    restartTween = data.getBool("restartTween") ?? true;
+
+    var duration:Float = data.getFloat('duration') ?? 4;
+    var ease:String = data.getString('ease') ?? 'linear';
+
+    var easeDir:String = data.getString('easeDir') ?? SongEvent.DEFAULT_EASE_DIR;
+    if (SongEvent.EASE_TYPE_DIR_REGEX.match(ease) || ease == "linear") easeDir = "";
+
+    var easeFunctionName:String = ease + easeDir;
+    var easeFunction:Float->Float = ReflectUtil.getAnonymousField(FlxEase, easeFunctionName);
+    if (easeFunction == null) throw easeFunctionName + " doesn't exist!";
+
+    var editedEase:Float->Float = (value:Float) -> {
+      var easeVal:Float = easeFunction(value);
+      if (isRetro) easeVal = Math.floor(easeVal * retroSteps) / retroSteps;
+
+      return easeVal;
+    };
+
+    var disable = data.getBool("disable") ?? false;
+    var disableAfter = data.getBool("disableAfter") ?? true;
+
+    var durSeconds:Float = Conductor.instance.stepLengthMs * duration / 1000;
+
+    opacityTween?.cancel();
+    PlayState.instance?.camHUD?.alpha = startAlpha;
+
+    if (!disableAfter) PlayState.instance?.disableKeys = disable;
+
+    opacityTween = FlxTween.tween(PlayState.instance?.camHUD, {alpha: endAlpha}, durSeconds,
+      {
+        ease: editedEase,
+        onComplete: (_) -> {
+          opacityTween = null;
+          if (disableAfter) PlayState.instance?.disableKeys = disable;
+        }
+      });
+  }
+
+  // Update evil hold note alphas
+  override public function onUpdate(event:ScriptEvent):Void
+  {
+    super.onUpdate(event);
+
+    if (PlayState.instance?.camHUD?.alpha < 1)
+    {
+      for (strums in [
+        PlayState.instance?.opponentStrumline,
+        PlayState.instance?.playerStrumline
+      ])
+      {
+        strums?.holdNotes?.alpha = PlayState.instance?.camHUD?.alpha;
+      }
+    }
+  }
+
+  var died:Bool = false;
+
+  override public function onSongRetry(event:ScriptEvent):Void
+  {
+    super.onSongRetry(event);
+    if (PlayState.instance?.isMinimalMode) return;
+
+    var targetAlpha:Float = 1;
+    var retroSteps:Float = 5;
+    var disable:Bool = false;
+
+    if (firstEvent != null && (PlayState.instance?.startTimestamp ?? 1) <= 0)
+    {
+      isRetro = firstEvent.getBool("retro") ?? false;
+      retroSteps = firstEvent.getFloat("retroSteps") ?? 5;
+
+      targetAlpha = firstEvent.getFloat('startOpacity') ?? 1;
+
+      disable = firstEvent.getBool("disable") ?? false;
+    }
+
+    opacityTween?.update(FlxG.sound.music?.length ?? 0); // Not the max, but it works.
+    opacityTween?.manager?.update(0);
+
+    if (restartTween && !died)
+    {
+      var editedEase:Float->Float = (value:Float) -> {
+        var easeVal:Float = FlxEase.expoIn(value);
+        if (isRetro) easeVal = Math.floor(easeVal * retroSteps) / retroSteps;
+
+        return easeVal;
+      };
+
+      opacityTween = FlxTween.tween(PlayState.instance?.camHUD, {alpha: targetAlpha}, 0.5,
+        {
+          ease: editedEase,
+          onComplete: (_) -> {
+            opacityTween = null;
+            PlayState.instance?.disableKeys = disable;
+
+            if (disable) releaseStrum();
+          }
+        });
+    }
+    else
+    {
+      PlayState.instance?.camHUD?.alpha = targetAlpha;
+      PlayState.instance?.disableKeys = disable;
+
+      if (disable) releaseStrum();
+    }
+
+    restartTween = true;
+    died = false;
+  }
+
+  public function releaseStrum()
+  {
+    if (PlayState.instance.disableKeys)
+    {
+      for (i in 0...4)
+      {
+        PlayState.instance.playerStrumline.releaseKey(i);
+      }
+    }
+  }
+
+  override public function onGameOver(event:ScriptEvent):Void
+  {
+    super.onGameOver(event);
+    restartTween = false;
+    died = true;
+
+    // Prevent Hud from popping in for a tiny bit after retrying from a game over
+    // if (opacityTween != null) opacityTween.cancel(); // TODO: Have the tween cancel without causing errors with stuffs above
+    PlayState.instance?.camHUD?.alpha = 0;
+  }
+
+  override public function onPause(event:PauseScriptEvent):Void
+  {
+    opacityTween?.active = false;
+    super.onPause(event);
+  }
+
+  override public function onResume(event:PauseScriptEvent):Void
+  {
+    opacityTween?.active = true;
+    super.onResume(event);
+  }
+
+  override public function onDestroy(event:ScriptEvent):Void
+  {
+    opacityTween?.cancel();
+    firstEvent = null;
+    super.onDestroy(event);
+  }
+
+  public override function getEventSchema():SongEventSchema
+  {
+    return [
+      {
+        name: 'opacity',
+        title: 'Opacity',
+        type: 'frame',
+        children: [
+          {
+            name: 'startOpacity',
+            title: 'Start',
+            defaultValue: 1,
+            min: 0,
+            max: 1,
+            step: 0.1,
+            type: "float",
+            units: "alpha"
+          },
+          {
+            name: 'endOpacity',
+            title: 'End',
+            defaultValue: 0,
+            min: 0,
+            max: 1,
+            step: 0.1,
+            type: "float",
+            units: "alpha"
+          }
+        ]
+      },
+      {
+        name: "retroOptions",
+        title: "Retro",
+        type: 'frame',
+        collapsible: true,
+        children: [
+          {
+            name: "retro",
+            title: "Enabled?",
+            defaultValue: false,
+            type: "bool"
+          },
+          {
+            name: "retroSteps",
+            title: "Steps",
+            defaultValue: 5,
+            min: 0,
+            step: 1,
+            type: "integer"
+          }
+        ]
+      },
+      {
+        name: 'disableKeys',
+        title: 'Disabling Keys',
+        type: 'frame',
+        collapsible: true,
+        children: [
+          {
+            name: 'disable',
+            title: 'Disable Keys?',
+            defaultValue: false,
+            type: "bool",
+          },
+          {
+            name: 'disableAfter',
+            title: 'Do After Tween?',
+            defaultValue: false,
+            type: "bool",
+          }
+        ]
+      },
+      {
+        name: "restartTween",
+        title: "Tween on Restart?",
+        defaultValue: true,
+        type: "bool"
+      },
+      {
+        name: 'duration',
+        title: 'Duration',
+        defaultValue: 4,
+        min: 0,
+        step: 0.5,
+        type: "float",
+        units: 'steps'
+      },
+      {
+        name: 'ease',
+        title: 'Easing Type',
+        defaultValue: "linear",
+        type: "enum",
+        keys: [
+          'Linear' => 'linear',
+          'Sine' => 'sine',
+          'Quad' => 'quad',
+          'Cube' => 'cube',
+          'Quart' => 'quart',
+          'Quint' => 'quint',
+          'Expo' => 'expo',
+          'Smooth Step' => 'smoothStep',
+          'Smoother Step' => 'smootherStep',
+          'Elastic' => 'elastic',
+          'Back' => 'back',
+          'Bounce' => 'bounce',
+          'Circ ' => 'circ'
+        ]
+      },
+      {
+        name: 'easeDir',
+        title: 'Easing Direction',
+        defaultValue: SongEvent.DEFAULT_EASE_DIR,
+        type: "enum",
+        keys: ['In' => 'In', 'Out' => 'Out', 'In/Out' => 'InOut']
+      }
+    ];
+  }
+}

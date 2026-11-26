@@ -3,7 +3,6 @@ package funkin.remnants.songs;
 class RemnantsPicoSong extends Song
 {
   var playedCutscene:Bool = false;
-  var sequence:SongSequence;
 
   function new()
   {
@@ -41,56 +40,20 @@ class RemnantsPicoSong extends Song
   {
     super.onCreate(event);
 
-    PlayState.instance.camHUD.alpha = 0;
     playedCutscene = false;
-  }
-
-  function onSongRetry(event:ScriptEvent)
-  {
-    super.onSongRetry(event);
-
-    if (PlayState.instance.disableKeys) PlayState.instance.disableKeys = false;
-
-    if (PlayState.instance.camHUD.alpha > 0)
-    {
-      FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-      FlxTween.tween(PlayState.instance.camHUD, {alpha: 0}, 0.5);
-    }
-  }
-
-  function onGameOver(event:ScriptEvent):Void
-  {
-    super.onGameOver(event);
-    sequence?.destroy();
-
-    FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-    PlayState.instance.camHUD.alpha = 0;
-  }
-
-  function onPause(event:ScriptEvent):Void
-  {
-    super.onPause(event);
-
-    FlxTweenUtil.pauseTweensOf(PlayState.instance.camHUD);
-  }
-
-  function onResume(event:ScriptEvent):Void
-  {
-    super.onResume(event);
-
-    FlxTweenUtil.resumeTweensOf(PlayState.instance.camHUD);
   }
 
   function onCountdownStart(event:ScriptEvent):Void
   {
     super.onCountdownStart(event);
 
-    if (!playedCutscene)
+    if (!playedCutscene && !PlayState.instance.isChartingMode)
     {
       trace('Pausing countdown to play in-game cutscene (`remnants-pico`)');
       event.cancel();
 
-      playCutscene();
+      // Run after keys get disabled by Hud Event
+      FlxG.signals.postUpdate.addOnce(playCutscene);
       playedCutscene = true;
     }
   }
@@ -160,52 +123,5 @@ class RemnantsPicoSong extends Song
         PlayState.instance.disableKeys = false;
       });
     });
-  }
-
-  function onSongLoaded(event:SongLoadScriptEvent)
-  {
-    sequence?.destroy();
-
-    var sequenceData = [
-      {
-        time: Conductor.instance.getBeatTimeInMs(12) / 1000,
-        callback: () -> {
-          FlxTween.tween(PlayState.instance.camHUD, {alpha: 1}, 1.7);
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(208) / 1000,
-        callback: () -> {
-          PlayState.instance.disableKeys = true;
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(223) / 1000,
-        callback: () -> {
-          PlayState.instance.disableKeys = false;
-          for (i in 0...4)
-            PlayState.instance.playerStrumline.releaseKey(i);
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(273) / 1000,
-        callback: () -> {
-          FlxTween.tween(PlayState.instance.camHUD, {alpha: 0}, 1.7);
-        }
-      },
-    ];
-
-    sequence = new SongSequence(sequenceData);
-    sequence.startTime = 0;
-  }
-
-  function onDestroy(event:ScriptEvent):Void
-  {
-    super.onDestroy(event);
-
-    sequence?.destroy();
   }
 }

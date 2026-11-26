@@ -2,8 +2,6 @@ package funkin.remnants.songs;
 
 class RemnantsErectSong extends Song
 {
-  var sequence:SongSequence;
-
   function new()
   {
     super('remnants',
@@ -30,76 +28,5 @@ class RemnantsErectSong extends Song
 
     // Hide all difficulties if the player has not beaten the week.
     return [];
-  }
-
-  function onSongRetry(event:ScriptEvent)
-  {
-    super.onSongRetry(event);
-
-    FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-    if (PlayState.instance.disableKeys) PlayState.instance.disableKeys = false;
-  }
-
-  function onGameOver(event:ScriptEvent):Void
-  {
-    super.onGameOver(event);
-    sequence?.destroy();
-
-    FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-    PlayState.instance.camHUD.alpha = 0;
-  }
-
-  function onPause(event:ScriptEvent):Void
-  {
-    super.onPause(event);
-
-    FlxTweenUtil.pauseTweensOf(PlayState.instance.camHUD);
-  }
-
-  function onResume(event:ScriptEvent):Void
-  {
-    super.onResume(event);
-
-    FlxTweenUtil.resumeTweensOf(PlayState.instance.camHUD);
-  }
-
-  function onSongLoaded(event:SongLoadScriptEvent)
-  {
-    sequence?.destroy();
-
-    var sequenceData = [
-      {
-        time: 0,
-        callback: () -> {
-          PlayState.instance.camHUD.alpha = 0;
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(14) / 1000,
-        callback: () -> {
-          FlxTween.tween(PlayState.instance.camHUD, {alpha: 1}, 0.8);
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(279) / 1000,
-        callback: () -> {
-          for (i in 0...4)
-            PlayState.instance.playerStrumline.releaseKey(i);
-          PlayState.instance.disableKeys = true;
-        }
-      },
-    ];
-
-    sequence = new SongSequence(sequenceData);
-    sequence.startTime = 0;
-  }
-
-  function onDestroy(event:ScriptEvent):Void
-  {
-    super.onDestroy(event);
-
-    sequence?.destroy();
   }
 }

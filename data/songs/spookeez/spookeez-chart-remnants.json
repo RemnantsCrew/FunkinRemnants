@@ -856,23 +856,6 @@
       }
     },
     {
-      "t": 55900,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 1,
-        "ease": "linear",
-        "easeDir": "InOut",
-        "name": "changeAmbiance",
-        "offset": 0,
-        "params": [
-          {
-            "name": "dark",
-            "value": "true"
-          }
-        ]
-      }
-    },
-    {
       "t": 56000,
       "e": "PlayAnimation",
       "v": {
@@ -941,23 +924,6 @@
         "zoom": 1.1
       },
       "_layer": "ZoomCamera 1"
-    },
-    {
-      "t": 57600,
-      "e": "CustomEvent",
-      "v": {
-        "duration": 64,
-        "ease": "sine",
-        "easeDir": "InOut",
-        "name": "changeVignette",
-        "offset": 0,
-        "params": [
-          {
-            "name": "alpha",
-            "value": "0.75"
-          }
-        ]
-      }
     },
     {
       "t": 59200,

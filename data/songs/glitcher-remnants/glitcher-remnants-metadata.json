@@ -7,13 +7,13 @@
   "playData": {
     "difficulties": ["easy", "normal", "hard"],
     "characters": {
-      "player": "bf-glitcher-remnants",
-      "girlfriend": "gf-glitcher-remnants",
-      "opponent": "hex-glitcher-remnants",
-      "opponentVocals": ["hex-glitcher-remnants"],
-      "playerVocals": ["bf-glitcher-remnants"]
+      "player": "bf-glitcher-normal",
+      "girlfriend": "gf-glitcher-normal",
+      "opponent": "hex-glitcher-normal",
+      "opponentVocals": ["hex-glitcher-normal"],
+      "playerVocals": ["bf-glitcher-normal"]
     },
-    "stage": "courtGlitcherRemnants",
+    "stage": "glitcherRemnants",
     "noteStyle": "funkin",
     "ratings": {
       "easy": 3,

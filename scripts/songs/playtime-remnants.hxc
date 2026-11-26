@@ -25,36 +25,6 @@ class PlaytimeRemnantsSong extends Song
     return false;
   }
 
-  function onSongRetry(event:ScriptEvent)
-  {
-    super.onSongRetry(event);
-
-    FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-  }
-
-  function onGameOver(event:ScriptEvent):Void
-  {
-    super.onGameOver(event);
-    sequence?.destroy();
-
-    FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-    PlayState.instance.camHUD.alpha = 0;
-  }
-
-  function onPause(event:ScriptEvent):Void
-  {
-    super.onPause(event);
-
-    FlxTweenUtil.pauseTweensOf(PlayState.instance.camHUD);
-  }
-
-  function onResume(event:ScriptEvent):Void
-  {
-    super.onResume(event);
-
-    FlxTweenUtil.resumeTweensOf(PlayState.instance.camHUD);
-  }
-
   function onSongLoaded(event:SongLoadScriptEvent)
   {
     sequence?.destroy();
@@ -63,34 +33,11 @@ class PlaytimeRemnantsSong extends Song
       {
         time: 0,
         callback: () -> {
-          PlayState.instance.camHUD.alpha = 0;
-
           if (PlayState.instance.currentStage.getNamedProp('Overlay').alpha != 0.4)
           {
             FlxTween.cancelTweensOf(PlayState.instance.currentStage.getNamedProp('Overlay'));
             PlayState.instance.currentStage.getNamedProp('Overlay').alpha = 0.4;
           }
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(27) / 1000,
-        callback: () -> {
-          FlxTween.tween(PlayState.instance.camHUD, {alpha: 1}, 2.1, {ease: FlxEase.smootherStepInOut});
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(31) / 1000,
-        callback: () -> {
-          PlayState.instance.camHUD.alpha = 0;
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(32) / 1000,
-        callback: () -> {
-          FlxTween.tween(PlayState.instance.camHUD, {alpha: 1}, 0.54);
         }
       },
 
@@ -120,11 +67,18 @@ class PlaytimeRemnantsSong extends Song
         callback: () -> {
           FlxTween.tween(PlayState.instance.currentStage.getNamedProp('Overlay'), {alpha: 1}, 0.54);
         }
-      },
+      }
     ];
 
     sequence = new SongSequence(sequenceData);
     sequence.startTime = 0;
+  }
+
+  function onGameOver(event:ScriptEvent):Void
+  {
+    super.onGameOver(event);
+
+    sequence?.destroy();
   }
 
   function onDestroy(event:ScriptEvent):Void

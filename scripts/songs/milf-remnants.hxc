@@ -153,13 +153,11 @@ class MILFRemnantsMixSong extends Song
     boyfriend.shouldAlternate = null;
     boyfriend.idleSuffix = '';
 
-    if (!PlayState.instance.disableKeys) PlayState.instance.disableKeys = true;
-
     // Properly reset lights and collision when restarting the song.
     this.hardResetSong();
     PlayState.instance.currentStage.refresh();
 
-    if (lamp) lamp = false;
+    lamp = false;
   }
 
   override function onGameOver(event:ScriptEvent):Void
@@ -170,19 +168,19 @@ class MILFRemnantsMixSong extends Song
     // Refresh the stage to reorganize props by z-index.
     PlayState.instance.currentStage.refresh();
 
-    PlayState.instance.camHUD.alpha = 0;
-
-    if (!lamp) return;
-    FlxTween.tween(PlayState.instance.currentStage.getBoyfriend(), {x: PlayState.instance.currentStage.getBoyfriend().originalPosition.x + 1000}, 0.4);
-    FlxTween.tween(PlayState.instance.currentStage.getBoyfriend(), {y: PlayState.instance.currentStage.getBoyfriend().originalPosition.y + 700}, 0.4);
-    FlxTween.tween(PlayState.instance.currentStage.getBoyfriend(), {angle: 360}, 0.4);
+    if (lamp)
+    {
+      FlxTween.tween(PlayState.instance.currentStage.getBoyfriend(),
+      {
+        x: PlayState.instance.currentStage.getBoyfriend().originalPosition.x + 1000,
+        y: PlayState.instance.currentStage.getBoyfriend().originalPosition.y + 700,
+        angle: 360}, 0.4);
+    }
   }
 
   function onCountdownStart(event:ScriptEvent)
   {
     super.onCountdownStart(event);
-
-    if (!PlayState.instance.disableKeys) PlayState.instance.disableKeys = true;
 
     // Properly reset lights and collision when restarting the song.
     this.hardResetSong();
@@ -212,7 +210,7 @@ class MILFRemnantsMixSong extends Song
   {
     super.onNoteHit(event);
 
-    if (lamp) lamp = false;
+    lamp = false;
     if (PlayState.instance.currentStage == null) return;
     if (event.note.noteData.getMustHitNote() && event.note.kind == 'week4-lightpole')
     {
@@ -381,8 +379,6 @@ class MILFRemnantsMixSong extends Song
   {
     super.onPause(event);
 
-    FlxTweenUtil.pauseTweensOf(PlayState.instance.camHUD);
-
     if (limoTween != null)
     {
       trace("Pausing limo tween");
@@ -393,8 +389,6 @@ class MILFRemnantsMixSong extends Song
   function onResume(event:ScriptEvent)
   {
     super.onResume(event);
-
-    FlxTweenUtil.resumeTweensOf(PlayState.instance.camHUD);
 
     if (limoTween != null)
     {
@@ -638,33 +632,11 @@ class MILFRemnantsMixSong extends Song
 
     var sequenceData = [
       {
-        time: 0.25,
-        callback: () -> {
-          PlayState.instance.camHUD.alpha = 0;
-          PlayState.instance.disableKeys = false;
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(8) / 1000,
-        callback: () -> {
-          PlayState.instance.camHUD.alpha = 1;
-        }
-      },
-
-      {
         time: Conductor.instance.getBeatTimeInMs(168) / 1000,
         callback: () -> {
           var boyfriend:BaseCharacter = PlayState.instance?.currentStage?.getBoyfriend() ?? null;
           boyfriend.shouldAlternate = true;
           boyfriend.idleSuffix = '-limodance';
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(364) / 1000,
-        callback: () -> {
-          PlayState.instance.disableKeys = true;
         }
       },
     ];

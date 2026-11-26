@@ -37,17 +37,9 @@ class TormentorSong extends Song
     if (hasBeatenRemnantsMix) return results;
   }
 
-  function onCountdownStart(event:CountdownScriptEvent):Void
-  {
-    super.onCreate(event);
-    if (!PlayState.instance.disableKeys) PlayState.instance.disableKeys = true;
-  }
-
   function onCreate(event:ScriptEvent):Void
   {
     super.onCreate(event);
-
-    PlayState.instance.camHUD.alpha = 0;
 
     textOverlay = new FlxSprite().loadGraphic(Paths.image('stages/soulRemnants/textOverlay'));
     textOverlay.cameras = [PlayState.instance.camCutscene];
@@ -91,30 +83,12 @@ class TormentorSong extends Song
       });
   }
 
-  function onSongRetry(event:ScriptEvent)
-  {
-    super.onSongRetry(event);
-    sequence?.destroy();
-
-    FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-    if (!PlayState.instance.disableKeys) PlayState.instance.disableKeys = true;
-  }
-
-  function onGameOver(event:ScriptEvent):Void
-  {
-    super.onGameOver(event);
-    sequence?.destroy();
-
-    FlxTween.cancelTweensOf(PlayState.instance.camHUD);
-    PlayState.instance.camHUD.alpha = 0;
-  }
 
   function onPause(event:ScriptEvent):Void
   {
     super.onPause(event);
 
     spikeTimer?.active = false;
-    FlxTweenUtil.pauseTweensOf(PlayState.instance.camHUD);
     FlxTweenUtil.pauseTweensOf(spikesOverlay);
     FlxTweenUtil.pauseTweensOf(textOverlay);
     FlxTweenUtil.pauseTweensOf(soulText);
@@ -125,7 +99,6 @@ class TormentorSong extends Song
     super.onResume(event);
 
     spikeTimer?.active = true;
-    FlxTweenUtil.resumeTweensOf(PlayState.instance.camHUD);
     FlxTweenUtil.resumeTweensOf(spikesOverlay);
     FlxTweenUtil.resumeTweensOf(textOverlay);
     FlxTweenUtil.resumeTweensOf(soulText);
@@ -142,13 +115,6 @@ class TormentorSong extends Song
     };
 
     var sequenceData = [
-      {
-        time: 0,
-        callback: () -> {
-          PlayState.instance.camHUD.alpha = 0;
-        }
-      },
-
       // Confinement.
       {
         time: Conductor.instance.getStepTimeInMs(2) / 1000,
@@ -211,20 +177,6 @@ class TormentorSong extends Song
 
           tweenText(false);
           tweenText(true);
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(16) / 1000,
-        callback: () -> {
-          PlayState.instance.disableKeys = false;
-        }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(27) / 1000,
-        callback: () -> {
-          FlxTween.tween(PlayState.instance.camHUD, {alpha: 1}, 1.81);
         }
       },
 
@@ -299,14 +251,7 @@ class TormentorSong extends Song
           tweenText(false);
           tweenText(true);
         }
-      },
-
-      {
-        time: Conductor.instance.getBeatTimeInMs(320) / 1000,
-        callback: () -> {
-          PlayState.instance.disableKeys = true;
-        }
-      },
+      }
     ];
 
     sequence = new SongSequence(sequenceData);
@@ -325,6 +270,13 @@ class TormentorSong extends Song
           FlxTween.tween(target, {alpha: 0}, TEXT_TIME, {startDelay: 0.4});
         }
       });
+  }
+
+  function onGameOver(event:ScriptEvent):Void
+  {
+    super.onGameOver(event);
+
+    sequence?.destroy();
   }
 
   function onDestroy(event:ScriptEvent):Void
