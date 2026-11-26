@@ -9,9 +9,9 @@
     "characters": {
       "player": "bf-remnants",
       "girlfriend": "podium-women",
-      "opponent": "bf-prototype",
+      "opponent": "bf-prototype-opponent",
       "instrumental": "remnants",
-      "opponentVocals": ["bf-prototype"],
+      "opponentVocals": ["bf-prototype-opponent"],
       "playerVocals": ["bf-remnants"]
     },
     "stage": "sketchRemnantsRemnants",
