@@ -1,10 +1,10 @@
 package funkin.remnants.notekinds;
 
-class PerfectNoteKind extends NoteKind
+class PerfectRemnantsNoteKind extends NoteKind
 {
   public function new()
   {
-    super('perfect', 'Perfect');
+    super('perfect-remnants', 'Perfect (Remnants)');
     this.suffix = "perfect";
   }
 }
