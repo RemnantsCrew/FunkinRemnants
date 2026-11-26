@@ -1,5 +1,6 @@
 package funkin.remnants.events.handlers;
 
+// Event made by TechnikTil for Funkin' Remnants
 import funkin.play.event.SongEvent;
 import funkin.util.ReflectUtil;
 import openfl.filters.ColorMatrixFilter;

@@ -1,5 +1,6 @@
 package funkin.remnants.events;
 
+// Event made by TechnikTil for Funkin' Remnants
 import funkin.play.event.SongEvent;
 
 class RemnantsOverlaySongEvent extends SongEvent
