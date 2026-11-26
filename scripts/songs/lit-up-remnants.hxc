@@ -213,6 +213,7 @@ class LitUpRemnantsMixSong extends Song
           callback: () -> {
             misty(0.7, 3);
 
+            /* // Uncomment this to enable the best Remnants Chance B)
             if (FlxG.random.bool(0.67))
             {
               mist0.color = 0xFF748500;
@@ -226,6 +227,7 @@ class LitUpRemnantsMixSong extends Song
               fart.play();
               FunkinSound.playOnce(Paths.sound('gameplay/secret/secret', 'shared'), 1);
             }
+            */
           }
         });
 
