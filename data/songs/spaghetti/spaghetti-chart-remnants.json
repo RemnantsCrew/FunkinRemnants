@@ -7,7 +7,11 @@
   },
   "events": [
     {
-      "t": 576.923076923077,
+      "t": 923.076923076923,
+      "e": "sserafimKick"
+    },
+    {
+      "t": 1269.23076923077,
       "e": "FocusCamera",
       "v": {
         "char": -1,
@@ -19,7 +23,7 @@
       }
     },
     {
-      "t": 576.923076923077,
+      "t": 1269.23076923077,
       "e": "ZoomCamera",
       "v": {
         "duration": 12,
@@ -27,18 +31,11 @@
         "easeDir": "Out",
         "mode": "stage",
         "zoom": 1.8
-      },
-      "_layer": "Layer 3"
-    },
-    {
-      "t": 923.076923076923,
-      "e": "sserafimKick",
-      "_layer": "FocusCamera"
+      }
     },
     {
       "t": 1846.15384615385,
-      "e": "sserafimKick",
-      "_layer": "FocusCamera"
+      "e": "sserafimKick"
     },
     {
       "t": 2192.30769230769,
@@ -49,21 +46,18 @@
         "easeDir": "Out",
         "mode": "stage",
         "zoom": 2.4
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 2192.30769230769,
-      "e": "sserafimKick",
-      "_layer": "FocusCamera"
+      "e": "sserafimKick"
     },
     {
       "t": 2192.30769230769,
       "e": "sserafimKick",
       "v": {
         "dust": true
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 2192.30769230769,
@@ -79,13 +73,11 @@
     },
     {
       "t": 2769.23076923077,
-      "e": "sserafimKick",
-      "_layer": "FocusCamera"
+      "e": "sserafimKick"
     },
     {
       "t": 3230.76923076923,
-      "e": "sserafimKick",
-      "_layer": "FocusCamera"
+      "e": "sserafimKick"
     },
     {
       "t": 3692.30769230769,
@@ -96,8 +88,7 @@
         "easeDir": "Out",
         "mode": "stage",
         "zoom": 1.25
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 3692.30769230769,
@@ -113,13 +104,11 @@
     },
     {
       "t": 3923.07692307692,
-      "e": "sserafimKick",
-      "_layer": "FocusCamera"
+      "e": "sserafimKick"
     },
     {
       "t": 5076.92307692308,
-      "e": "sserafimKick",
-      "_layer": "FocusCamera"
+      "e": "sserafimKick"
     },
     {
       "t": 11076.9230769231,
@@ -152,8 +141,7 @@
         "duration": 8,
         "ease": "expo",
         "easeDir": "Out"
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 18461.5384615385,
@@ -163,8 +151,7 @@
         "duration": 96,
         "ease": "linear",
         "easeDir": "Out"
-      },
-      "_layer": "FocusCamera"
+      }
     },
     {
       "t": 18461.5384615385,
@@ -187,8 +174,7 @@
         "easeDir": "Out",
         "mode": "stage",
         "zoom": 2
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 25846.1538461538,
@@ -225,19 +211,17 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 29538.4615384615,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.5,
         "duration": 32,
         "ease": "circ",
-        "easeDir": "InOut",
-        "amount": 0.5
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "InOut"
+      }
     },
     {
       "t": 33115.3846153846,
@@ -247,8 +231,7 @@
         "durations": [0.5, 0.5],
         "enabled": true,
         "intensities": [0.7, 0.9]
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 33230.7692307692,
@@ -261,8 +244,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 0.8
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 33230.7692307692,
@@ -280,34 +262,31 @@
       "t": 33230.7692307692,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.25,
         "duration": 4,
         "ease": "elastic",
-        "easeDir": "Out",
-        "amount": 0.25
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 33230.7692307692,
       "e": "sserafimLights",
       "v": {
+        "amount": 0.7,
         "duration": 4,
         "ease": "cube",
-        "easeDir": "InOut",
-        "amount": 0.7
-      },
-      "_layer": "Layer 4"
+        "easeDir": "InOut"
+      }
     },
     {
       "t": 36461.5384615385,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.4,
         "duration": 0.01,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.4
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 36461.5384615385,
@@ -320,8 +299,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 36461.5384615385,
@@ -339,12 +317,11 @@
       "t": 36692.3076923077,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.55,
         "duration": 0.01,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.55
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 36692.3076923077,
@@ -357,8 +334,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.2
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 36692.3076923077,
@@ -383,8 +359,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 0.8
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 36923.0769230769,
@@ -402,23 +377,21 @@
       "t": 36923.0769230769,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.25,
         "duration": 4,
         "ease": "elastic",
-        "easeDir": "Out",
-        "amount": 0.25
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 36923.0769230769,
       "e": "sserafimLights",
       "v": {
+        "amount": 0.7,
         "duration": 4,
         "ease": "cube",
-        "easeDir": "InOut",
-        "amount": 0.7
-      },
-      "_layer": "Layer 4"
+        "easeDir": "InOut"
+      }
     },
     {
       "t": 39000,
@@ -431,8 +404,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 39000,
@@ -450,23 +422,21 @@
       "t": 39000,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.4,
         "duration": 8,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.4
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 39692.3076923077,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.55,
         "duration": 8,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.55
-      },
-      "_layer": "Layer 6"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 39692.3076923077,
@@ -479,8 +449,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.2
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 39692.3076923077,
@@ -498,12 +467,11 @@
       "t": 40153.8461538462,
       "e": "sserafimDark",
       "v": {
+        "amount": 1,
         "duration": 4,
         "ease": "back",
-        "easeDir": "In",
-        "amount": 1
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "In"
+      }
     },
     {
       "t": 40153.8461538462,
@@ -528,8 +496,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.5
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 40615.3846153846,
@@ -542,30 +509,27 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 0.8
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 40615.3846153846,
       "e": "sserafimLights",
       "v": {
+        "amount": 0.7,
         "duration": 4,
         "ease": "cube",
-        "easeDir": "InOut",
-        "amount": 0.7
-      },
-      "_layer": "Layer 4"
+        "easeDir": "InOut"
+      }
     },
     {
       "t": 40615.3846153846,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.25,
         "duration": 4,
         "ease": "elastic",
-        "easeDir": "Out",
-        "amount": 0.25
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 43846.1538461538,
@@ -590,19 +554,17 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 43846.1538461538,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.4,
         "duration": 0.5,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.4
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 44076.923076923,
@@ -627,19 +589,17 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.2
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 44076.9230769231,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.55,
         "duration": 0.5,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.55
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 44307.6923076922,
@@ -652,8 +612,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 0.8
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 44307.6923076923,
@@ -671,42 +630,38 @@
       "t": 44307.6923076923,
       "e": "sserafimLights",
       "v": {
+        "amount": 0.7,
         "duration": 4,
         "ease": "cube",
-        "easeDir": "InOut",
-        "amount": 0.7
-      },
-      "_layer": "Layer 4"
+        "easeDir": "InOut"
+      }
     },
     {
       "t": 44307.6923076923,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.25,
         "duration": 4,
         "ease": "elastic",
-        "easeDir": "Out",
-        "amount": 0.25
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 46384.6153846154,
       "e": "sserafimPulseLights",
       "v": {
         "enabled": false
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 46384.6153846154,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.4,
         "duration": 8,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.4
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 46384.6153846154,
@@ -719,8 +674,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 46384.6153846154,
@@ -738,12 +692,11 @@
       "t": 47076.9230769231,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.55,
         "duration": 8,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.55
-      },
-      "_layer": "Layer 6"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 47076.9230769231,
@@ -756,8 +709,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.2
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 47076.9230769231,
@@ -794,19 +746,17 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.5
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 47538.4615384615,
       "e": "sserafimDark",
       "v": {
+        "amount": 1,
         "duration": 4,
         "ease": "back",
-        "easeDir": "In",
-        "amount": 1
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "In"
+      }
     },
     {
       "t": 47884.6153846154,
@@ -816,8 +766,7 @@
         "durations": [0.5, 0.5],
         "enabled": true,
         "intensities": [0.7, 0.9]
-      },
-      "_layer": "Layer 5"
+      }
     },
     {
       "t": 48000,
@@ -835,23 +784,21 @@
       "t": 48000,
       "e": "sserafimLights",
       "v": {
+        "amount": 0.7,
         "duration": 4,
         "ease": "cube",
-        "easeDir": "InOut",
-        "amount": 0.7
-      },
-      "_layer": "Layer 4"
+        "easeDir": "InOut"
+      }
     },
     {
       "t": 48000,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.5,
         "duration": 4,
         "ease": "back",
-        "easeDir": "Out",
-        "amount": 0.5
-      },
-      "_layer": "Layer 6"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 48019.2307692308,
@@ -864,8 +811,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1
-      },
-      "_layer": "FocusCamera"
+      }
     },
     {
       "t": 48019.2307692308,
@@ -877,8 +823,7 @@
         "easeDir": "Out",
         "x": 250,
         "y": 350
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 51230.7692307692,
@@ -903,19 +848,17 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.5
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 51230.7692307692,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.75,
         "duration": 6,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.75
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 51692.3076923077,
@@ -927,8 +870,7 @@
         "easeDir": "Out",
         "x": 250,
         "y": 300
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 51692.3076923077,
@@ -941,50 +883,45 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1
-      },
-      "_layer": "Layer 6"
+      }
     },
     {
       "t": 51692.3076923077,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.5,
         "duration": 4,
         "ease": "back",
-        "easeDir": "Out",
-        "amount": 0.5
-      },
-      "_layer": "Layer 5"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 51692.3076923077,
       "e": "sserafimLights",
       "v": {
+        "amount": 0.5,
         "duration": 4,
         "ease": "cube",
-        "easeDir": "InOut",
-        "amount": 0.5
-      },
-      "_layer": "Layer 7"
+        "easeDir": "InOut"
+      }
     },
     {
       "t": 53769.2307692308,
       "e": "sserafimPulseLights",
       "v": {
-        "name": "sserafimPulseLights",
-        "enabled": false
-      },
-      "_layer": "Layer 4"
+        "enabled": false,
+        "name": "sserafimPulseLights"
+      }
     },
     {
       "t": 53769.2307692308,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.65,
         "duration": 8,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.65
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 53769.2307692308,
@@ -1009,19 +946,17 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.2
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 54461.5384615385,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.8,
         "duration": 8,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.8
-      },
-      "_layer": "Layer 6"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 54461.5384615385,
@@ -1034,8 +969,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.4
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 54461.5384615385,
@@ -1060,8 +994,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.6
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 54923.0769230769,
@@ -1079,23 +1012,21 @@
       "t": 54923.0769230769,
       "e": "sserafimLights",
       "v": {
+        "amount": 0.7,
         "duration": 4,
         "ease": "cube",
-        "easeDir": "InOut",
-        "amount": 0.7
-      },
-      "_layer": "Layer 7"
+        "easeDir": "InOut"
+      }
     },
     {
       "t": 54923.0769230769,
       "e": "sserafimDark",
       "v": {
+        "amount": 1,
         "duration": 8,
         "ease": "circ",
-        "easeDir": "InOut",
-        "amount": 1
-      },
-      "_layer": "Layer 5"
+        "easeDir": "InOut"
+      }
     },
     {
       "t": 55153.8461538462,
@@ -1107,8 +1038,7 @@
         "easeDir": "In",
         "x": 25,
         "y": 25
-      },
-      "_layer": "FocusCamera"
+      }
     },
     {
       "t": 55269.2307692308,
@@ -1118,8 +1048,7 @@
         "durations": [0.8],
         "enabled": true,
         "intensities": [0.3]
-      },
-      "_layer": "Layer 8"
+      }
     },
     {
       "t": 55384.6153846154,
@@ -1144,8 +1073,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.8
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 62192.3076923077,
@@ -1155,8 +1083,7 @@
         "durations": [0.5, 0.5],
         "enabled": true,
         "intensities": [0.5, 0.7]
-      },
-      "_layer": "FocusCamera"
+      }
     },
     {
       "t": 68423.0769230769,
@@ -1169,19 +1096,17 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 2
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 69692.3076923077,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.75,
         "duration": 8,
         "ease": "elastic",
-        "easeDir": "InOut",
-        "amount": 0.75
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "InOut"
+      }
     },
     {
       "t": 69692.3076923077,
@@ -1203,16 +1128,14 @@
         "durations": [0.8],
         "enabled": true,
         "intensities": [1]
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 70153.8461538462,
       "e": "sserafimPulseLights",
       "v": {
         "enabled": false
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 70153.8461538462,
@@ -1225,8 +1148,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.5
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 70153.8461538462,
@@ -1248,16 +1170,14 @@
         "durations": [0.8],
         "enabled": true,
         "intensities": [1]
-      },
-      "_layer": "FocusCamera"
+      }
     },
     {
       "t": 71076.9230769231,
       "e": "sserafimPulseLights",
       "v": {
         "enabled": false
-      },
-      "_layer": "FocusCamera"
+      }
     },
     {
       "t": 72807.6923076923,
@@ -1267,16 +1187,14 @@
         "durations": [0.8],
         "enabled": true,
         "intensities": [1]
-      },
-      "_layer": "FocusCamera"
+      }
     },
     {
       "t": 72923.0769230769,
       "e": "sserafimPulseLights",
       "v": {
         "enabled": false
-      },
-      "_layer": "FocusCamera"
+      }
     },
     {
       "t": 73730.7692307692,
@@ -1286,8 +1204,7 @@
         "durations": [0.8],
         "enabled": true,
         "intensities": [1]
-      },
-      "_layer": "FocusCamera"
+      }
     },
     {
       "t": 73846.1538461538,
@@ -1300,16 +1217,14 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.75
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 73846.1538461538,
       "e": "sserafimPulseLights",
       "v": {
         "enabled": false
-      },
-      "_layer": "FocusCamera"
+      }
     },
     {
       "t": 74653.8461538462,
@@ -1319,16 +1234,14 @@
         "durations": [0.8],
         "enabled": true,
         "intensities": [1]
-      },
-      "_layer": "FocusCamera"
+      }
     },
     {
       "t": 74769.2307692308,
       "e": "sserafimPulseLights",
       "v": {
         "enabled": false
-      },
-      "_layer": "FocusCamera"
+      }
     },
     {
       "t": 75634.6153846154,
@@ -1341,8 +1254,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.6
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 76153.8461538462,
@@ -1355,8 +1267,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 2
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 76500,
@@ -1366,8 +1277,7 @@
         "durations": [0.8],
         "enabled": true,
         "intensities": [0.5]
-      },
-      "_layer": "FocusCamera"
+      }
     },
     {
       "t": 76961.5384615385,
@@ -1377,8 +1287,7 @@
         "durations": [0.8],
         "enabled": true,
         "intensities": [1]
-      },
-      "_layer": "FocusCamera"
+      }
     },
     {
       "t": 77423.0769230769,
@@ -1388,8 +1297,7 @@
         "durations": [0.7],
         "enabled": "true",
         "intensities": [0.5]
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 77538.4615384615,
@@ -1407,12 +1315,11 @@
       "t": 77538.4615384615,
       "e": "sserafimDark",
       "v": {
+        "amount": 1,
         "duration": 64,
         "ease": "linear",
-        "easeDir": "InOut",
-        "amount": 1
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "InOut"
+      }
     },
     {
       "t": 77557.6923076923,
@@ -1424,8 +1331,7 @@
         "easeDir": "In",
         "x": 75,
         "y": 75
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 77884.6153846154,
@@ -1435,8 +1341,7 @@
         "durations": [0.7],
         "enabled": true,
         "intensities": [1]
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 78346.1538461538,
@@ -1446,8 +1351,7 @@
         "durations": [0.7],
         "enabled": true,
         "intensities": [0.5]
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 78807.6923076923,
@@ -1457,8 +1361,7 @@
         "durations": [0.7],
         "enabled": true,
         "intensities": [1]
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 79269.2307692308,
@@ -1468,8 +1371,7 @@
         "durations": [0.7],
         "enabled": true,
         "intensities": [0.5]
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 79730.7692307692,
@@ -1479,8 +1381,7 @@
         "durations": [0.7],
         "enabled": true,
         "intensities": [1]
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 80192.3076923077,
@@ -1490,8 +1391,7 @@
         "durations": [0.7],
         "enabled": true,
         "intensities": [0.5]
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 80653.8461538462,
@@ -1501,8 +1401,7 @@
         "durations": [0.7],
         "enabled": true,
         "intensities": [1]
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 80884.6153846154,
@@ -1526,8 +1425,7 @@
         "easeDir": "In",
         "x": 75,
         "y": 50
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 81115.3846153846,
@@ -1537,8 +1435,7 @@
         "durations": [0.7],
         "enabled": true,
         "intensities": [0.5]
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 81576.9230769231,
@@ -1548,8 +1445,7 @@
         "durations": [0.7],
         "enabled": true,
         "intensities": [1]
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 81923.0769230769,
@@ -1573,8 +1469,7 @@
         "easeDir": "In",
         "x": 100,
         "y": 50
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 82038.4615384615,
@@ -1584,8 +1479,7 @@
         "durations": [0.7],
         "enabled": true,
         "intensities": [0.5]
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 82500,
@@ -1595,8 +1489,7 @@
         "durations": [0.7],
         "enabled": true,
         "intensities": [1]
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 82615.3846153846,
@@ -1620,8 +1513,7 @@
         "easeDir": "In",
         "x": 125,
         "y": 75
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 82961.5384615385,
@@ -1631,8 +1523,7 @@
         "durations": [0.7],
         "enabled": true,
         "intensities": [0.5]
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 83192.3076923077,
@@ -1656,8 +1547,7 @@
         "easeDir": "In",
         "x": 100,
         "y": 50
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 83423.0769230769,
@@ -1667,16 +1557,14 @@
         "durations": [0.7],
         "enabled": true,
         "intensities": [1]
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 83884.6153846154,
       "e": "sserafimPulseLights",
       "v": {
         "enabled": false
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 84000,
@@ -1689,8 +1577,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 3
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 84461.5384615385,
@@ -1719,8 +1606,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.25
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 84923.0769230769,
@@ -1754,12 +1640,11 @@
       "t": 84923.0769230769,
       "e": "sserafimDark",
       "v": {
+        "amount": 0,
         "duration": 64,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 87692.3076923077,
@@ -1781,8 +1666,7 @@
         "easeDir": "Out",
         "mode": "stage",
         "zoom": 1.25
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 91384.6153846154,
@@ -1793,8 +1677,7 @@
         "easeDir": "Out",
         "mode": "stage",
         "zoom": 1.75
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 91384.6153846154,
@@ -1829,19 +1712,17 @@
         "easeDir": "InOut",
         "mode": "stage",
         "zoom": 1.25
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 98769.2307692308,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.2,
         "duration": 8,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.2
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 98769.2307692308,
@@ -1852,8 +1733,7 @@
         "easeDir": "Out",
         "mode": "stage",
         "zoom": 1.5
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 98769.2307692308,
@@ -1871,12 +1751,11 @@
       "t": 99692.3076923077,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.75,
         "duration": 96,
         "ease": "linear",
-        "easeDir": "Out",
-        "amount": 0.75
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 99692.3076923077,
@@ -1887,8 +1766,7 @@
         "easeDir": "Out",
         "mode": "stage",
         "zoom": 2
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 107076.923076923,
@@ -1906,17 +1784,15 @@
       "t": 110769.230769231,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.5,
         "duration": 32,
         "ease": "circ",
-        "easeDir": "InOut",
-        "amount": 0.5
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "InOut"
+      }
     },
     {
       "t": 110769.230769231,
-      "e": "sserafimKick",
-      "_layer": "Layer 4"
+      "e": "sserafimKick"
     },
     {
       "t": 110769.230769231,
@@ -1941,43 +1817,35 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 2.25
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 111692.307692308,
-      "e": "sserafimKick",
-      "_layer": "Layer 4"
+      "e": "sserafimKick"
     },
     {
       "t": 112615.384615385,
-      "e": "sserafimKick",
-      "_layer": "Layer 4"
+      "e": "sserafimKick"
     },
     {
       "t": 113076.923076923,
-      "e": "sserafimKick",
-      "_layer": "Layer 4"
+      "e": "sserafimKick"
     },
     {
       "t": 113423.076923077,
-      "e": "sserafimKick",
-      "_layer": "Layer 4"
+      "e": "sserafimKick"
     },
     {
       "t": 113769.230769231,
-      "e": "sserafimKick",
-      "_layer": "Layer 4"
+      "e": "sserafimKick"
     },
     {
       "t": 114000,
-      "e": "sserafimKick",
-      "_layer": "Layer 4"
+      "e": "sserafimKick"
     },
     {
       "t": 114230.769230769,
-      "e": "sserafimKick",
-      "_layer": "Layer 4"
+      "e": "sserafimKick"
     },
     {
       "t": 114346.153846154,
@@ -1987,13 +1855,11 @@
         "durations": [0.5, 0.5],
         "enabled": true,
         "intensities": [0.7, 0.9]
-      },
-      "_layer": "Layer 6"
+      }
     },
     {
       "t": 114346.153846154,
-      "e": "sserafimKick",
-      "_layer": "Layer 4"
+      "e": "sserafimKick"
     },
     {
       "t": 114461.538461538,
@@ -2006,30 +1872,27 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 0.8
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 114461.538461538,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.25,
         "duration": 4,
         "ease": "elastic",
-        "easeDir": "Out",
-        "amount": 0.25
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 114461.538461538,
       "e": "sserafimLights",
       "v": {
+        "amount": 0.7,
         "duration": 4,
         "ease": "cube",
-        "easeDir": "InOut",
-        "amount": 0.7
-      },
-      "_layer": "Layer 4"
+        "easeDir": "InOut"
+      }
     },
     {
       "t": 114461.538461538,
@@ -2048,27 +1911,24 @@
       "e": "sserafimKick",
       "v": {
         "final": true
-      },
-      "_layer": "Layer 6"
+      }
     },
     {
       "t": 114461.538461538,
       "e": "sserafimShow",
       "v": {
         "visible": [true, true, true, true, true, true]
-      },
-      "_layer": "Layer 5"
+      }
     },
     {
       "t": 117692.307692308,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.4,
         "duration": 0.5,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.4
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 117692.307692308,
@@ -2093,19 +1953,17 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 117923.076923077,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.55,
         "duration": 0.5,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.55
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 117923.076923077,
@@ -2130,8 +1988,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.2
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 118153.846153846,
@@ -2144,8 +2001,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 0.8
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 118153.846153846,
@@ -2163,23 +2019,21 @@
       "t": 118153.846153846,
       "e": "sserafimLights",
       "v": {
+        "amount": 0.7,
         "duration": 4,
         "ease": "cube",
-        "easeDir": "InOut",
-        "amount": 0.7
-      },
-      "_layer": "Layer 4"
+        "easeDir": "InOut"
+      }
     },
     {
       "t": 118153.846153846,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.25,
         "duration": 4,
         "ease": "elastic",
-        "easeDir": "Out",
-        "amount": 0.25
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 120230.769230769,
@@ -2192,8 +2046,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 120230.769230769,
@@ -2211,23 +2064,21 @@
       "t": 120230.769230769,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.4,
         "duration": 8,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.4
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 120923.076923077,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.55,
         "duration": 8,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.55
-      },
-      "_layer": "Layer 4"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 120923.076923077,
@@ -2240,8 +2091,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.2
-      },
-      "_layer": "Layer 6"
+      }
     },
     {
       "t": 120923.076923077,
@@ -2266,8 +2116,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.5
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 121384.615384615,
@@ -2285,12 +2134,11 @@
       "t": 121384.615384615,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.75,
         "duration": 6,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.75
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 121615.384615385,
@@ -2303,8 +2151,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.25
-      },
-      "_layer": "Layer 5"
+      }
     },
     {
       "t": 121615.384615385,
@@ -2316,41 +2163,37 @@
         "easeDir": "InOut",
         "x": 620,
         "y": 300
-      },
-      "_layer": "Layer 7"
+      }
     },
     {
       "t": 121615.384615385,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.5,
         "duration": 2,
         "ease": "back",
-        "easeDir": "In",
-        "amount": 0.5
-      },
-      "_layer": "Layer 8"
+        "easeDir": "In"
+      }
     },
     {
       "t": 121846.153846154,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.25,
         "duration": 4,
         "ease": "elastic",
-        "easeDir": "Out",
-        "amount": 0.25
-      },
-      "_layer": "Layer 4"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 121846.153846154,
       "e": "sserafimLights",
       "v": {
+        "amount": 0.7,
         "duration": 4,
         "ease": "cube",
-        "easeDir": "InOut",
-        "amount": 0.7
-      },
-      "_layer": "Layer 6"
+        "easeDir": "InOut"
+      }
     },
     {
       "t": 121846.153846154,
@@ -2363,19 +2206,17 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 0.8
-      },
-      "_layer": "Layer 5"
+      }
     },
     {
       "t": 121846.153846154,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.25,
         "duration": 4,
         "ease": "elastic",
-        "easeDir": "Out",
-        "amount": 0.25
-      },
-      "_layer": "Layer 8"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 125076.923076923,
@@ -2400,19 +2241,17 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.1
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 125076.923076923,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.4,
         "duration": 0.5,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.4
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 125307.692307692,
@@ -2437,19 +2276,17 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.3
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 125307.692307692,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.55,
         "duration": 0.5,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.55
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 125538.461538462,
@@ -2467,23 +2304,21 @@
       "t": 125538.461538462,
       "e": "sserafimLights",
       "v": {
+        "amount": 0.7,
         "duration": 4,
         "ease": "cube",
-        "easeDir": "InOut",
-        "amount": 0.7
-      },
-      "_layer": "Layer 4"
+        "easeDir": "InOut"
+      }
     },
     {
       "t": 125538.461538462,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.25,
         "duration": 4,
         "ease": "elastic",
-        "easeDir": "Out",
-        "amount": 0.25
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 125538.461538462,
@@ -2496,16 +2331,14 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 0.8
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 127615.384615385,
       "e": "sserafimPulseLights",
       "v": {
         "enabled": false
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 127615.384615385,
@@ -2518,8 +2351,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 127615.384615385,
@@ -2537,12 +2369,11 @@
       "t": 127615.384615385,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.4,
         "duration": 8,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.4
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 128307.692307692,
@@ -2555,8 +2386,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.2
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 128307.692307692,
@@ -2574,12 +2404,11 @@
       "t": 128307.692307692,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.55,
         "duration": 8,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.55
-      },
-      "_layer": "Layer 6"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 128769.230769231,
@@ -2604,19 +2433,17 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.5
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 128769.230769231,
       "e": "sserafimDark",
       "v": {
+        "amount": 1,
         "duration": 4,
         "ease": "back",
-        "easeDir": "In",
-        "amount": 1
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "In"
+      }
     },
     {
       "t": 129115.384615385,
@@ -2626,8 +2453,7 @@
         "durations": [0.5, 0.5],
         "enabled": true,
         "intensities": [0.7, 0.9]
-      },
-      "_layer": "Layer 5"
+      }
     },
     {
       "t": 129230.769230769,
@@ -2645,23 +2471,21 @@
       "t": 129230.769230769,
       "e": "sserafimLights",
       "v": {
+        "amount": 0.7,
         "duration": 4,
         "ease": "cube",
-        "easeDir": "InOut",
-        "amount": 0.7
-      },
-      "_layer": "Layer 4"
+        "easeDir": "InOut"
+      }
     },
     {
       "t": 129230.769230769,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.5,
         "duration": 4,
         "ease": "back",
-        "easeDir": "Out",
-        "amount": 0.5
-      },
-      "_layer": "Layer 6"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 129250,
@@ -2674,8 +2498,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1
-      },
-      "_layer": "FocusCamera"
+      }
     },
     {
       "t": 129250,
@@ -2687,8 +2510,7 @@
         "easeDir": "Out",
         "x": 250,
         "y": 350
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 132461.538461538,
@@ -2713,41 +2535,37 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.5
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 132461.538461538,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.75,
         "duration": 6,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.75
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 132923.076923077,
       "e": "sserafimLights",
       "v": {
+        "amount": 0.7,
         "duration": 4,
         "ease": "cube",
-        "easeDir": "InOut",
-        "amount": 0.7
-      },
-      "_layer": "Layer 5"
+        "easeDir": "InOut"
+      }
     },
     {
       "t": 132923.076923077,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.5,
         "duration": 4,
         "ease": "back",
-        "easeDir": "Out",
-        "amount": 0.5
-      },
-      "_layer": "Layer 7"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 132923.076923077,
@@ -2759,8 +2577,7 @@
         "easeDir": "Out",
         "x": 250,
         "y": 300
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 132923.076923077,
@@ -2773,8 +2590,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1
-      },
-      "_layer": "Layer 6"
+      }
     },
     {
       "t": 135000,
@@ -2787,8 +2603,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.2
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 135000,
@@ -2806,12 +2621,11 @@
       "t": 135000,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.65,
         "duration": 8,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.65
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 135692.307692308,
@@ -2824,19 +2638,17 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.4
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 135692.307692308,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.8,
         "duration": 8,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.8
-      },
-      "_layer": "Layer 6"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 135692.307692308,
@@ -2861,8 +2673,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.5
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 136153.846153846,
@@ -2880,34 +2691,31 @@
       "t": 136153.846153846,
       "e": "sserafimDark",
       "v": {
+        "amount": 1,
         "duration": 4,
         "ease": "back",
-        "easeDir": "In",
-        "amount": 1
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "In"
+      }
     },
     {
       "t": 136615.384615385,
       "e": "sserafimLights",
       "v": {
+        "amount": 0.7,
         "duration": 4,
         "ease": "cube",
-        "easeDir": "InOut",
-        "amount": 0.7
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "InOut"
+      }
     },
     {
       "t": 136615.384615385,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.5,
         "duration": 4,
         "ease": "elastic",
-        "easeDir": "Out",
-        "amount": 0.5
-      },
-      "_layer": "Layer 4"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 136615.384615385,
@@ -2932,8 +2740,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 137538.461538462,
@@ -2946,8 +2753,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.2
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 137538.461538462,
@@ -2959,8 +2765,7 @@
         "easeDir": "Out",
         "x": 250,
         "y": 375
-      },
-      "_layer": "FocusCamera"
+      }
     },
     {
       "t": 138461.538461538,
@@ -2985,19 +2790,17 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 139846.153846154,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.75,
         "duration": 6,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.75
-      },
-      "_layer": "Layer 6"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 139846.153846154,
@@ -3009,8 +2812,7 @@
         "easeDir": "Out",
         "x": 50,
         "y": 50
-      },
-      "_layer": "FocusCamera"
+      }
     },
     {
       "t": 139846.153846154,
@@ -3023,8 +2825,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.5
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 140307.692307692,
@@ -3049,30 +2850,27 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 140307.692307692,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.5,
         "duration": 4,
         "ease": "back",
-        "easeDir": "Out",
-        "amount": 0.5
-      },
-      "_layer": "Layer 5"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 140307.692307692,
       "e": "sserafimLights",
       "v": {
+        "amount": 0.7,
         "duration": 4,
         "ease": "cube",
-        "easeDir": "InOut",
-        "amount": 0.7
-      },
-      "_layer": "Layer 7"
+        "easeDir": "InOut"
+      }
     },
     {
       "t": 141230.769230769,
@@ -3085,8 +2883,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.2
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 141230.769230769,
@@ -3111,8 +2908,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.4
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 142384.615384615,
@@ -3130,12 +2926,11 @@
       "t": 142384.615384615,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.65,
         "duration": 8,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.65
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 143076.923076923,
@@ -3160,30 +2955,27 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 1.6
-      },
-      "_layer": "Layer 4"
+      }
     },
     {
       "t": 143076.923076923,
       "e": "sserafimDark",
       "v": {
+        "amount": 0.8,
         "duration": 8,
         "ease": "expo",
-        "easeDir": "Out",
-        "amount": 0.8
-      },
-      "_layer": "Layer 6"
+        "easeDir": "Out"
+      }
     },
     {
       "t": 143538.461538462,
       "e": "sserafimDark",
       "v": {
+        "amount": 1,
         "duration": 4,
         "ease": "back",
-        "easeDir": "In",
-        "amount": 1
-      },
-      "_layer": "FocusCamera"
+        "easeDir": "In"
+      }
     },
     {
       "t": 143538.461538462,
@@ -3196,8 +2988,7 @@
         "widescreenScaleX": 0,
         "widescreenScaleY": 0,
         "zoom": 2
-      },
-      "_layer": "Layer 3"
+      }
     },
     {
       "t": 143538.461538462,
@@ -3224,8 +3015,7 @@
       "e": "sserafimPulseLights",
       "v": {
         "enabled": false
-      },
-      "_layer": "Layer 3"
+      }
     }
   ],
   "notes": {
@@ -14218,25 +14008,5 @@
       }
     ]
   },
-  "_editor": {
-    "eventLayers": [],
-    "comments": [
-      {
-        "color": "#FF6600",
-        "text": "Chose what 2 alts to use base on how \"excited\" the pose looked. So for chiller words I used the less excited alt for that direction and for stronger hitting words I used the more excited alt",
-        "time": 55386.1283076923
-      },
-      {
-        "color": "#FF6600",
-        "text": "Chill Alts: Left 1, Down 2, Up 2, Right 1",
-        "time": 55847.9685
-      },
-      {
-        "color": "#FF6600",
-        "text": "Excited Alts: Left 2, Down 1, Up 1, Right 2",
-        "time": 56309.0367692308
-      }
-    ]
-  },
-  "generatedBy": "Friday Night Funkin' - v0.8.7"
+  "generatedBy": "Friday Night Funkin' - v0.8.6"
 }
