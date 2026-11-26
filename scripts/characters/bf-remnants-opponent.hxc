@@ -50,9 +50,9 @@ class BFRemnantsOpponentCharacter extends MultiAnimateAtlasCharacter
     trace(collections);
 
     var symbols:Array<Array<String>> = [
-      ["Parts/bf body default", "Flipped Symbols/bf body default alt symbol"],
-      ["Parts/BF Body Down", "Flipped Symbols/BF Body Down Flipped"],
-      ["Parts/BF Body Up", "Flipped Symbols/BF Body Up Flipped"]
+      ["Boyfriend/Parts/bf body default", "Flipped Symbols/bf body default alt symbol"],
+      ["Boyfriend/Parts/BF Body Down", "Flipped Symbols/BF Body Down Flipped"],
+      ["Boyfriend/Parts/BF Body Up", "Flipped Symbols/BF Body Up Flipped"]
     ];
 
     for (collection in collections)
