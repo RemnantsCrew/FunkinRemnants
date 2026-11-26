@@ -8,7 +8,7 @@
     "difficulties": ["erect", "nightmare"],
     "characters": {
       "player": "bf-default-remnants",
-      "girlfriend": "gf-podium",
+      "girlfriend": "podium-girls",
       "opponent": "bf-remnants-opponent",
       "instrumental": "erect",
       "opponentVocals": ["bf-remnants-opponent"],

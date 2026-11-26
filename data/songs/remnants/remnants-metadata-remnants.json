@@ -8,7 +8,7 @@
     "difficulties": ["easy", "normal", "hard"],
     "characters": {
       "player": "bf-remnants",
-      "girlfriend": "gf-podium-prototype",
+      "girlfriend": "podium-women",
       "opponent": "bf-prototype",
       "instrumental": "remnants",
       "opponentVocals": ["bf-prototype"],

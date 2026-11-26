@@ -9,7 +9,7 @@
     "difficulties": ["easy", "normal", "hard"],
     "characters": {
       "player": "bf-default-remnants",
-      "girlfriend": "gf-podium",
+      "girlfriend": "podium-girls",
       "opponent": "bf-remnants-opponent",
       "altInstrumentals": ["pico"],
       "opponentVocals": ["bf-remnants-opponent"],
