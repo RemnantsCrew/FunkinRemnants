@@ -687,7 +687,7 @@ class StressRemnantsMixSong extends Song
     }
 
     // This game blows....
-    if (PlayState.instance != null) PlayState.instance.currentStage?.refresh();
+    PlayState.instance?.currentStage?.refresh();
   }
 
   function onGameOver(event:ScriptEvent):Void
