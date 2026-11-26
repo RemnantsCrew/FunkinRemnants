@@ -11,7 +11,7 @@
         "xJustMicahx",
         "CeloCogumelo",
         "ShadzDX",
-        "H7yden",
+        "Hazel",
         "RxB",
         "VacantVal",
         "useraqua",
@@ -53,7 +53,7 @@
         "SMB64585",
         "M4DZLINE",
         "spectraliti",
-        "harveyzstuffNG",
+        "harveyzstuff",
         "MissCherri",
         "SirDusterBuster",
         "anvisoreal",
@@ -166,15 +166,17 @@
         "Rubyyyiscool",
         "Mittel (hi sis)",
         "JodeSoftingofficial",
-        "Mad Mew Mew from deltarune",
+        "Mad Mew Mew from Deltarune",
         "Tony (who the fuck is tony)",
         "W. D. Tobias Foxington",
-        "Huzz premium",
+        "Huzz Premium",
         "Pussy Doober",
         "Yusxki_",
         "EvilLunarzNova",
         "Camellia (my inspo)",
-        "B-Sides Redux GF"
+        "B-Sides Redux GF",
+        "Fortnite Pirate Token",
+        "Thick Thighs Pussy Salad"
       ]
     },
     { "names": ["fishgarden"], "role": "Composer, BG Artist, Charter" },
@@ -206,7 +208,7 @@
         "DingusCola",
         "ChazbillYT",
         "Revvie",
-        "iScreamTeam",
+        "Ice Cream",
         "The No Lifers",
         "B-Team",
         "Funkin News",
@@ -353,7 +355,7 @@
       "names": ["yusxki"],
       "role": "Composer, Lyricist, GF VA, Top 10 GF Gooner",
       "specialThanks": [
-        "dagaitai (my sweetheart <3)",
+        "DagaiTai",
         "My IRL Besties",
         "My College Cosplay Club",
         "lemonflavouredtea",
@@ -423,8 +425,8 @@
         "LunarzNova",
         "PrinceLOLZ",
         "Denoohay",
-        "Spooky mix dev team",
-        "iScreamTeam",
+        "Spooky Mix Dev Team",
+        "Ice Cream",
         "Doyliah Team",
         "Gooey Mix Team",
         "Funkin Crew",
@@ -483,7 +485,7 @@
       ]
     },
     {
-      "names": ["harveyzstuffNG", "harvey"],
+      "names": ["harveyzstuff", "harvey"],
       "role": "Art",
       "specialThanks": [
         "BlooHoodDood",
@@ -578,39 +580,7 @@
         "Mettaton"
       ]
     },
-    {
-      "names": ["LeGooey"],
-      "role": "Coder, Goober",
-      "specialThanks": [
-        "Not Matt",
-        "Kam'ron",
-        "Noodle",
-        "Radiation",
-        "SillyRetto",
-        "Denoohay",
-        "Smash Ultimate's Piranha Plant",
-        "Morpho",
-        "High (Sonic Mix)",
-        "Frankenchud",
-        "Mr. Random and the TSA",
-        "Grunkle Stan",
-        "201 Street",
-        "Team Cherry",
-        "My Grandma",
-        "AngrySMP",
-        "HEV",
-        "Niko Oneshot",
-        "Needy BFDIE",
-        "Paper Mario: The Origami King",
-        "Stickmen vs Golem",
-        "SELF PACED (Tiled Vocals)",
-        "Gildedguy",
-        "Jeff Mungy",
-        "SilverThrone",
-        "Allen the Alien"
-      ]
-    },
-    { "names": ["Plush"], "role": "Charter, Coding assistance , BG Artist" },
+    { "names": ["Plush"], "role": "Charter, Coding Assistance , BG Artist" },
     {
       "names": ["Shinidami"],
       "role": "BG Artist",
@@ -628,6 +598,25 @@
         "D-sides deluxe",
         "All the mods I've worked for",
         "Ryomen sukuna"
+      ]
+    },
+    { "names": ["JRetrioX"], "role": "Artist, Animator (Week 6 BF)" },
+    {
+      "names": ["emi3_"],
+      "role": "Spaghetti GF Sprite Artist",
+      "specialThanks": [
+        "My Stupid Cat Kumo",
+        "My Stupid Dog Wolke"
+      ]
+    },
+    {
+      "names": ["MAT_DoesStuff"],
+      "role": "Spaghetti Background Artist",
+      "specialThanks": [
+        "Honton129",
+        "Lerobri",
+        "Haero",
+        "Fel"
       ]
     },
     {
@@ -669,7 +658,6 @@
         "CANCUN"
       ]
     },
-    { "names": ["JRetrioX"], "role": "Artist, Animator (Week 6 BF)" },
     {
       "names": ["Az989"],
       "role": "Texture Atlas Exports",
@@ -732,6 +720,38 @@
       "role": "Main Week 6 Artist, Freeplay Pixel Icons"
     },
     { "names": ["Pixlexia"], "role": "Art/Animation" },
+    {
+      "names": ["LeGooey"],
+      "role": "Coder, Goober",
+      "specialThanks": [
+        "Not Matt",
+        "Kam'ron",
+        "Noodle",
+        "Radiation",
+        "SillyRetto",
+        "Denoohay",
+        "Smash Ultimate's Piranha Plant",
+        "Morpho",
+        "High (Sonic Mix)",
+        "Frankenchud",
+        "Mr. Random and the TSA",
+        "Grunkle Stan",
+        "201 Street",
+        "Team Cherry",
+        "My Grandma",
+        "AngrySMP",
+        "HEV",
+        "Niko Oneshot",
+        "Needy BFDIE",
+        "Paper Mario: The Origami King",
+        "Stickmen vs Golem",
+        "SELF PACED (Tiled Vocals)",
+        "Gildedguy",
+        "Jeff Mungy",
+        "SilverThrone",
+        "Allen the Alien"
+      ]
+    },
     {
       "names": ["OwenTheMC", "Owen"],
       "role": "Emotional Support",

@@ -160,12 +160,6 @@
       "url": "https://digitluck.straw.page"
     },
     {
-      "name": "CrysOtter",
-      "role": "Artist, Animator",
-      "email": null,
-      "url": "https://x.com/CrysOtter08"
-    },
-    {
       "name": "CoolJ4334",
       "role": "Main Week 6 Artist, Freeplay Pixel Icons",
       "email": null,
@@ -196,8 +190,20 @@
       "url": "https://linktr.ee/psykoevie"
     },
     {
-      "name": "harveyzstuffNG",
-      "role": "Week 2 Album Artist",
+      "name": "emi3_",
+      "role": "Spaghetti GF Sprite Artist",
+      "email": null,
+      "url": "https://x.com/fnfin3d"
+    },
+    {
+      "name": "MAT_DoesStuff",
+      "role": "Spaghetti Background Artist",
+      "email": null,
+      "url": "https://x.com/MAT_DoesStuff"
+    },
+    {
+      "name": "harveyzstuff",
+      "role": "Album Artist",
       "email": null,
       "url": "https://x.com/harveyzstuffNG"
     },
@@ -245,6 +251,6 @@
     }
   ],
   "api_version": "0.8.6",
-  "mod_version": "1.1.2",
+  "mod_version": "1.2.0",
   "license": "CC BY-NC-ND 4.0"
 }
