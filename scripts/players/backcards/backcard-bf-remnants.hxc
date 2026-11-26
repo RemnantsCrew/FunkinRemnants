@@ -265,7 +265,7 @@ class BFRemnantsCard extends BackingCard
     }
   }
 
-  var prevSongID:String = '';
+  var textChanged:Bool = false;
 
   public function onCapsuleSelected(event:CapsuleScriptEvent)
   {
@@ -273,29 +273,37 @@ class BFRemnantsCard extends BackingCard
 
     var curSongID:String = event.capsule.freeplayData?.data?.id;
 
-    // So peam....,.,. ,.
-    if (curSongID == 'grieving-remnants')
+    switch (curSongID)
     {
-      moreWays.updateText('ABSOLUTE CINEMA');
-      funnyScroll.updateText('HEARTBREAKING');
-      txtNuts.updateText('FNF SONGS THAT MADE ME CRY');
-      funnyScroll2.updateText('HEARTBREAKING');
-      moreWays2.updateText('ABSOLUTE CINEMA');
-      funnyScroll3.updateText('HEARTBREAKING');
-    }
-    else if (prevSongID == 'grieving-remnants')
-    {
-      var player = PlayerRegistry.instance.fetchEntry(this.currentCharacter);
+      case 'grieving-remnants':
+        moreWays.updateText('ABSOLUTE CINEMA');
+        funnyScroll.updateText('HEARTBREAKING');
+        txtNuts.updateText('FNF SONGS THAT MADE ME CRY');
+        funnyScroll2.updateText('HEARTBREAKING');
+        moreWays2.updateText('ABSOLUTE CINEMA');
+        funnyScroll3.updateText('HEARTBREAKING');
+        textChanged = true;
+      case 'spaghetti':
+        moreWays.updateText('SPECIAL');
+        funnyScroll.updateText('SPECIAL SPECIAL');
+        txtNuts.updateText('SPECIAL');
+        funnyScroll2.updateText('SPECIAL SPECIAL');
+        moreWays2.updateText('SPECIAL');
+        funnyScroll3.updateText('SPECIAL SPECIAL');
+        textChanged = true;
+      default:
+        if (textChanged)
+        {
+          textChanged = false;
+          var player = PlayerRegistry.instance.fetchEntry(this.currentCharacter);
 
-      funnyScroll.updateText(player.getFreeplayDJText(1));
-      funnyScroll2.updateText(player.getFreeplayDJText(1));
-      moreWays.updateText(player.getFreeplayDJText(2));
-      moreWays2.updateText(player.getFreeplayDJText(2));
-      txtNuts.updateText(player.getFreeplayDJText(3));
-      funnyScroll3.updateText(player.getFreeplayDJText(1));
+          funnyScroll.updateText(player.getFreeplayDJText(1));
+          funnyScroll2.updateText(player.getFreeplayDJText(1));
+          moreWays.updateText(player.getFreeplayDJText(2));
+          moreWays2.updateText(player.getFreeplayDJText(2));
+          txtNuts.updateText(player.getFreeplayDJText(3));
+          funnyScroll3.updateText(player.getFreeplayDJText(1));
+        }
     }
-
-    // Save the previous song ID.
-    prevSongID = curSongID;
   }
 }
