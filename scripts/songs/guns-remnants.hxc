@@ -303,7 +303,7 @@ class GunsRemnantsMixSong extends Song
     if (!RemnantsOptions.getPerformanceOption()
       && PlayState.instance.currentStage.storm0?.alpha < 1) PlayState.instance.currentStage.storm(0, 1);
 
-    if (!ascension)
+    if (ascension)
     {
       FlxTween.cancelTweensOf(PlayState.instance.currentStage.getBoyfriend());
       FlxTween.tween(PlayState.instance.currentStage.getBoyfriend(), {y: PlayState.instance.currentStage.getBoyfriend().y - 1000}, 0.5);
