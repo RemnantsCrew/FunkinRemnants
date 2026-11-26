@@ -685,6 +685,9 @@ class StressRemnantsMixSong extends Song
       PlayState.instance.currentStage?.getGirlfriend().reset();
       trace('reset pico!');
     }
+
+    // This game blows....
+    if (PlayState.instance != null) PlayState.instance.currentStage?.refresh();
   }
 
   function onGameOver(event:ScriptEvent):Void
