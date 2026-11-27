@@ -29,7 +29,7 @@ class RemnantsCredits extends Module
   var playerDJ:FunkinSprite;
   var playerData:PlayerRegistry;
 
-  var devGroup:RemnantsDevSprites;
+  var devSprites:RemnantsDevSprites;
   var circleGroup:RemnantsCreditsCircles;
   var remnantsCredits:RemnantsCreditsGroup;
   var specialThanks:RemnantsCreditsGroup;
