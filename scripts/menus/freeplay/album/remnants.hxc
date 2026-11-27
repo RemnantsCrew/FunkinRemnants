@@ -31,12 +31,14 @@ class RemnantsAlbum extends Album
     // Overrides the RPC small icon.
     if (PlayState.instance != null)
     {
-      final dad = PlayState.instance.currentStage?.getDad() ?? null;
-      var key = dad?.getHealthIconId() ?? PlayState.instance?.currentChart?.characters?.opponent ?? 'face-remnants'; // Gotta make the check here or else it breaks.
+      FlxG.signals.preUpdate.addOnce(() -> {
+        final dad = PlayState.instance.currentStage?.getDad() ?? null;
+        var key = dad?.getHealthIconId() ?? PlayState.instance?.currentChart?.characters?.opponent ?? 'face-remnants'; // Gotta make the check here or else it breaks.
 
-      // Apply the new icon data.
-      PlayState.instance.currentChart?.discordRPCImage = '$PATH_ICON/$key.png';
-      PlayState.instance?.discordRPCIcon = PlayState.instance.currentChart?.discordRPCImage;
+        // Apply the new icon data.
+        PlayState.instance.currentChart?.discordRPCImage = '$PATH_ICON/$key.png';
+        PlayState.instance?.discordRPCIcon = PlayState.instance.currentChart?.discordRPCImage;
+      });
     }
 
     // Get the album asset key and parse it.
