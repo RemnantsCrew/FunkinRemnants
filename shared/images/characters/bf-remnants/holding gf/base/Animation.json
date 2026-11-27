@@ -1,19 +1,19 @@
 {
   "AN": {
     "N": "remnants bf holding gf",
-    "STI": {
-      "SI": {
-        "SN": "Remnants BF ALL ANIMS",
-        "FF": 0,
-        "ST": "G",
-        "TRP": { "x": 297.25, "y": 239.45 },
-        "LP": "LP",
-        "MX": [1, 0, 0, 1, 117.95, 98.95]
-      }
-    },
-    "SN": "Remnants BF ALL ANIMS",
+    "SN": "Exports/Remnants BF ALL ANIMS - PATCH",
     "TL": {
       "L": [
+        {
+          "LN": "Labels_Hold",
+          "FR": [
+            {
+              "I": 0,
+              "DU": 221,
+              "E": []
+            }
+          ]
+        },
         {
           "LN": "Labels",
           "FR": [
@@ -94,10 +94,10 @@
               "E": [
                 {
                   "SI": {
-                    "SN": "Animations/Base/Idle/BF idle dance w gf",
+                    "SN": "Boyfriend & Girlfriend/Animations/Base/Idle/Base/BF idle dance w gf",
                     "FF": 0,
                     "ST": "G",
-                    "TRP": { "x": 0, "y": 0 },
+                    "TRP": { "x": 597.35, "y": -12.5 },
                     "LP": "PO",
                     "MX": [1, 0, 0, 1, -288.6, 257.4]
                   }
@@ -110,7 +110,7 @@
               "E": [
                 {
                   "SI": {
-                    "SN": "Animations/Base/Note/Base/BF NOTE LEFT",
+                    "SN": "Boyfriend & Girlfriend/Animations/Base/Note/Base/BF NOTE LEFT",
                     "FF": 0,
                     "ST": "G",
                     "TRP": { "x": 499.45, "y": 5.15 },
@@ -126,7 +126,7 @@
               "E": [
                 {
                   "SI": {
-                    "SN": "Animations/Base/Note/Base/BF NOTE DOWN",
+                    "SN": "Boyfriend & Girlfriend/Animations/Base/Note/Base/BF NOTE DOWN",
                     "FF": 0,
                     "ST": "G",
                     "TRP": { "x": 499.45, "y": 5.15 },
@@ -142,7 +142,7 @@
               "E": [
                 {
                   "SI": {
-                    "SN": "Animations/Base/Note/Base/BF NOTE UP",
+                    "SN": "Boyfriend & Girlfriend/Animations/Base/Note/Base/BF NOTE UP",
                     "FF": 0,
                     "ST": "G",
                     "TRP": { "x": 499.45, "y": 5.15 },
@@ -158,7 +158,7 @@
               "E": [
                 {
                   "SI": {
-                    "SN": "Animations/Base/Note/Base/BF NOTE RIGHT",
+                    "SN": "Boyfriend & Girlfriend/Animations/Base/Note/Base/BF NOTE RIGHT",
                     "FF": 0,
                     "ST": "G",
                     "TRP": { "x": 499.45, "y": 5.15 },
@@ -174,7 +174,7 @@
               "E": [
                 {
                   "SI": {
-                    "SN": "Animations/Base/Note/Miss/BF NOTE LEFT MISS",
+                    "SN": "Boyfriend & Girlfriend/Animations/Base/Note/Miss/BF NOTE LEFT MISS",
                     "FF": 0,
                     "ST": "G",
                     "TRP": { "x": 499.45, "y": 5.15 },
@@ -190,7 +190,7 @@
               "E": [
                 {
                   "SI": {
-                    "SN": "Animations/Base/Note/Miss/BF NOTE DOWN MISS",
+                    "SN": "Boyfriend & Girlfriend/Animations/Base/Note/Miss/BF NOTE DOWN MISS",
                     "FF": 0,
                     "ST": "G",
                     "TRP": { "x": 499.45, "y": 5.15 },
@@ -206,7 +206,7 @@
               "E": [
                 {
                   "SI": {
-                    "SN": "Animations/Base/Note/Miss/BF NOTE UP MISS",
+                    "SN": "Boyfriend & Girlfriend/Animations/Base/Note/Miss/BF NOTE UP MISS",
                     "FF": 0,
                     "ST": "G",
                     "TRP": { "x": 499.45, "y": 5.15 },
@@ -222,7 +222,7 @@
               "E": [
                 {
                   "SI": {
-                    "SN": "Animations/Base/Note/Miss/BF NOTE RIGHT MISS",
+                    "SN": "Boyfriend & Girlfriend/Animations/Base/Note/Miss/BF NOTE RIGHT MISS",
                     "FF": 0,
                     "ST": "G",
                     "TRP": { "x": 499.45, "y": 5.15 },
@@ -238,7 +238,7 @@
               "E": [
                 {
                   "SI": {
-                    "SN": "Animations/Base/Extra Anims/Base/BF HEY!!",
+                    "SN": "Boyfriend & Girlfriend/Animations/Base/Extra Anims/Base/BF HEY!!",
                     "FF": 0,
                     "ST": "G",
                     "TRP": { "x": 496.35, "y": -3 },
@@ -254,7 +254,7 @@
               "E": [
                 {
                   "SI": {
-                    "SN": "Animations/Base/Extra Anims/Base/BF catches GF",
+                    "SN": "Boyfriend & Girlfriend/Animations/Base/Extra Anims/Base/BF catches GF",
                     "FF": 0,
                     "ST": "G",
                     "TRP": { "x": 633.25, "y": -1.5 },
@@ -272,7 +272,7 @@
   "SD": {
     "S": [
       {
-        "SN": "Animations/Base/Idle/BF idle dance w gf",
+        "SN": "Boyfriend & Girlfriend/Animations/Base/Idle/Base/BF idle dance w gf",
         "TL": {
           "L": [
             {
@@ -284,7 +284,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/GF body",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/GF body",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 32.75, "y": 97.9 },
@@ -294,7 +294,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf bottom leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf bottom leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 33.4, "y": 38 },
@@ -304,7 +304,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf head",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf head",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 125.6, "y": 60.6 },
@@ -314,7 +314,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf face",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf face",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 59.8, "y": 32.7 },
@@ -324,7 +324,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf top leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf top leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 149.75, "y": 47 },
@@ -334,7 +334,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf holdin hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf holdin hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 42.5, "y": 46.75 },
@@ -344,7 +344,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf girly arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf girly arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 15.3, "y": 24.8 },
@@ -360,7 +360,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/GF body",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/GF body",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 25.9, "y": 108.95 },
@@ -370,7 +370,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf bottom leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf bottom leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 33.4, "y": 37.95 },
@@ -380,7 +380,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf head",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf head",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 125.7, "y": 60.55 },
@@ -390,7 +390,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf face",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf face",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 59.8, "y": 32.75 },
@@ -400,7 +400,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf top leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf top leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 149.8, "y": 46.95 },
@@ -410,7 +410,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf holdin hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf holdin hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 42.5, "y": 46.75 },
@@ -420,7 +420,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf girly arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf girly arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 15.3, "y": 24.75 },
@@ -436,7 +436,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/GF body",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/GF body",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 24.5, "y": 103.55 },
@@ -446,7 +446,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf bottom leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf bottom leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 33.4, "y": 38 },
@@ -456,7 +456,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf head",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf head",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 125.6, "y": 60.5 },
@@ -466,7 +466,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf face",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf face",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 59.75, "y": 32.7 },
@@ -476,7 +476,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf top leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf top leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 149.05, "y": 42.9 },
@@ -486,7 +486,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf holdin hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf holdin hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 42.45, "y": 46.75 },
@@ -496,7 +496,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf girly arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf girly arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 15.25, "y": 24.7 },
@@ -512,7 +512,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/GF body",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/GF body",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 33.95, "y": 104.25 },
@@ -522,7 +522,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf bottom leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf bottom leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 33.4, "y": 38.05 },
@@ -532,7 +532,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf head",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf head",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 125.65, "y": 60.5 },
@@ -542,7 +542,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf face",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf face",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 59.75, "y": 32.7 },
@@ -552,7 +552,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf top leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf top leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 142.05, "y": 41.2 },
@@ -562,7 +562,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf holdin hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf holdin hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 42.5, "y": 46.75 },
@@ -572,7 +572,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf girly arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf girly arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 15.25, "y": 24.85 },
@@ -588,7 +588,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/GF body",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/GF body",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 50.3, "y": 72.55 },
@@ -598,7 +598,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf bottom leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf bottom leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 33.45, "y": 38.05 },
@@ -608,7 +608,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf head",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf head",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 125.7, "y": 60.55 },
@@ -618,7 +618,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf face",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf face",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 59.8, "y": 32.7 },
@@ -628,7 +628,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf top leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf top leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 164.75, "y": 47 },
@@ -638,7 +638,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf holdin hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf holdin hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 42.45, "y": 46.75 },
@@ -648,7 +648,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf girly arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf girly arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 15.3, "y": 24.8 },
@@ -669,7 +669,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF Head defalt",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Head defalt",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 168.4, "y": 101.65 },
@@ -679,7 +679,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf face default",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf face default",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 78.2, "y": 63.15 },
@@ -695,7 +695,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF Head defalt",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Head defalt",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 168.4, "y": 101.6 },
@@ -705,7 +705,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf face default",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf face default",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 78.15, "y": 63.1 },
@@ -721,7 +721,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF Head defalt",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Head defalt",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 168.4, "y": 101.6 },
@@ -731,7 +731,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf face default",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf face default",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 78.15, "y": 63.15 },
@@ -747,7 +747,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF Head defalt",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Head defalt",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 168.35, "y": 101.6 },
@@ -757,7 +757,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf face default",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf face default",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 78.15, "y": 63.2 },
@@ -773,7 +773,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF Head defalt",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Head defalt",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 168.35, "y": 101.6 },
@@ -783,7 +783,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf face default",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf face default",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 78.15, "y": 63.25 },
@@ -804,7 +804,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf body arm out",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf body arm out",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 162.9, "y": 218.55 },
@@ -820,7 +820,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf body arm out",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf body arm out",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 162.85, "y": 218.55 },
@@ -836,7 +836,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf body arm out",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf body arm out",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 165.85, "y": 124.6 },
@@ -857,7 +857,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF defalt arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF defalt arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 191.55, "y": 77.35 },
@@ -873,7 +873,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF defalt arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF defalt arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 191.5, "y": 77.3 },
@@ -889,7 +889,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF defalt arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF defalt arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 191.5, "y": 77.3 },
@@ -905,7 +905,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF defalt arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF defalt arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 204.6, "y": 80.4 },
@@ -921,7 +921,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF defalt arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF defalt arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 112.55, "y": 79.4 },
@@ -942,7 +942,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.5, "y": 93.1 },
@@ -958,7 +958,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.5, "y": 93.15 },
@@ -974,7 +974,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 163.25, "y": 73.85 },
@@ -990,7 +990,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 165.7, "y": 70.25 },
@@ -1006,7 +1006,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 164.6, "y": 62.1 },
@@ -1022,7 +1022,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 163.7, "y": 66.15 },
@@ -1038,7 +1038,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.5, "y": 93.1 },
@@ -1054,7 +1054,7 @@
         }
       },
       {
-        "SN": "Animations/Base/Note/Base/BF NOTE LEFT",
+        "SN": "Boyfriend & Girlfriend/Animations/Base/Note/Base/BF NOTE LEFT",
         "TL": {
           "L": [
             {
@@ -1095,7 +1095,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/GF body",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/GF body",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 38.8, "y": 112.4 },
@@ -1105,7 +1105,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf bottom leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf bottom leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 33.35, "y": 38 },
@@ -1115,7 +1115,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf head",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf head",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 125.7, "y": 60.4 },
@@ -1125,7 +1125,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf top leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf top leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 146.6, "y": 47.25 },
@@ -1135,7 +1135,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf holdin hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf holdin hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 42.5, "y": 46.9 },
@@ -1145,7 +1145,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf girly arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf girly arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 15.25, "y": 24.85 },
@@ -1161,7 +1161,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/GF body",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/GF body",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 38.8, "y": 112.45 },
@@ -1171,7 +1171,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf bottom leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf bottom leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 33.3, "y": 38 },
@@ -1181,7 +1181,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf head",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf head",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 125.65, "y": 60.45 },
@@ -1191,7 +1191,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf top leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf top leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 164.7, "y": 47.15 },
@@ -1201,7 +1201,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf holdin hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf holdin hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 42.45, "y": 46.8 },
@@ -1211,7 +1211,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf girly arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf girly arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 15.25, "y": 24.8 },
@@ -1285,7 +1285,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/mic hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/mic hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 91.2, "y": 63.3 },
@@ -1301,7 +1301,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/mic hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/mic hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 91.25, "y": 63.35 },
@@ -1334,7 +1334,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF sing face ye",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF sing face ye",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 83.15, "y": 66 },
@@ -1355,7 +1355,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/arm default",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/arm default",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 69.05, "y": 51.25 },
@@ -1365,7 +1365,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf body arm out",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf body arm out",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 176.85, "y": 231.6 },
@@ -1375,7 +1375,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF Head defalt",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Head defalt",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 168.3, "y": 101.6 },
@@ -1391,7 +1391,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/arm default",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/arm default",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 69.2, "y": 51.25 },
@@ -1401,7 +1401,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf body arm out",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf body arm out",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 176.9, "y": 231.6 },
@@ -1411,7 +1411,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF Head defalt",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Head defalt",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 168.3, "y": 101.6 },
@@ -1432,7 +1432,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 165.45, "y": 58.05 },
@@ -1448,7 +1448,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 161.25, "y": 61.35 },
@@ -1464,7 +1464,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 164.15, "y": 68.3 },
@@ -1480,7 +1480,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.45, "y": 93.1 },
@@ -1496,7 +1496,7 @@
         }
       },
       {
-        "SN": "Animations/Base/Note/Base/BF NOTE DOWN",
+        "SN": "Boyfriend & Girlfriend/Animations/Base/Note/Base/BF NOTE DOWN",
         "TL": {
           "L": [
             {
@@ -1537,7 +1537,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/GF body",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/GF body",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 50.35, "y": 72.6 },
@@ -1547,7 +1547,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf bottom leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf bottom leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 33.45, "y": 38.05 },
@@ -1557,7 +1557,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf head",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf head",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 125.7, "y": 60.4 },
@@ -1567,7 +1567,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf top leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf top leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 164.8, "y": 47.05 },
@@ -1577,7 +1577,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf holdin hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf holdin hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 42.5, "y": 46.7 },
@@ -1587,7 +1587,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf girly arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf girly arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 15.3, "y": 24.8 },
@@ -1603,7 +1603,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/GF body",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/GF body",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 42.2, "y": 99.55 },
@@ -1613,7 +1613,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf bottom leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf bottom leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 33.4, "y": 38.1 },
@@ -1623,7 +1623,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf head",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf head",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 125.65, "y": 60.4 },
@@ -1633,7 +1633,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf top leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf top leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 164.65, "y": 47.05 },
@@ -1643,7 +1643,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf holdin hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf holdin hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 42.55, "y": 46.75 },
@@ -1653,7 +1653,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf girly arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf girly arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 15.35, "y": 24.85 },
@@ -1674,7 +1674,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/mic hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/mic hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 91.25, "y": 63.35 },
@@ -1690,7 +1690,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/mic hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/mic hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 91.2, "y": 63.3 },
@@ -1740,7 +1740,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF Head defalt",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Head defalt",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 168.4, "y": 101.55 },
@@ -1756,7 +1756,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF Head defalt",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Head defalt",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 168.4, "y": 101.65 },
@@ -1777,7 +1777,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF Body Down",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Body Down",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 173.1, "y": 242.3 },
@@ -1793,7 +1793,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF Body Down",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Body Down",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 174.05, "y": 130.25 },
@@ -1814,7 +1814,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.6, "y": 93 },
@@ -1830,7 +1830,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.6, "y": 93 },
@@ -1846,7 +1846,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.65, "y": 93.05 },
@@ -1862,7 +1862,7 @@
         }
       },
       {
-        "SN": "Animations/Base/Note/Base/BF NOTE UP",
+        "SN": "Boyfriend & Girlfriend/Animations/Base/Note/Base/BF NOTE UP",
         "TL": {
           "L": [
             {
@@ -1903,7 +1903,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/GF body",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/GF body",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 41.05, "y": 80.65 },
@@ -1913,7 +1913,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf bottom leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf bottom leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 33.45, "y": 38.1 },
@@ -1923,7 +1923,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf head",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf head",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 125.55, "y": 60.5 },
@@ -1933,7 +1933,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf top leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf top leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 164.7, "y": 47.05 },
@@ -1943,7 +1943,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf holdin hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf holdin hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 42.45, "y": 46.7 },
@@ -1953,7 +1953,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf girly arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf girly arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 15.25, "y": 24.75 },
@@ -1969,7 +1969,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/GF body",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/GF body",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 40.95, "y": 80.65 },
@@ -1979,7 +1979,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf bottom leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf bottom leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 33.45, "y": 38 },
@@ -1989,7 +1989,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf head",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf head",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 125.6, "y": 60.45 },
@@ -1999,7 +1999,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf top leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf top leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 164.8, "y": 47.05 },
@@ -2009,7 +2009,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf holdin hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf holdin hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 42.5, "y": 46.75 },
@@ -2019,7 +2019,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf girly arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf girly arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 15.2, "y": 24.85 },
@@ -2069,7 +2069,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/mic hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/mic hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 91.2, "y": 63.2 },
@@ -2085,7 +2085,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/mic hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/mic hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 91.15, "y": 63.3 },
@@ -2106,7 +2106,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF Head defalt right",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Head defalt right",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 168.35, "y": 101.55 },
@@ -2122,7 +2122,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF Head defalt right",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Head defalt right",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 168.35, "y": 101.6 },
@@ -2143,7 +2143,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/arm default",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/arm default",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 69.25, "y": 51.3 },
@@ -2153,7 +2153,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF Body Up",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Body Up",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 160.8, "y": 238.35 },
@@ -2169,7 +2169,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/arm default",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/arm default",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 69.25, "y": 51.3 },
@@ -2179,7 +2179,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF Body Up",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Body Up",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 163.8, "y": 135.3 },
@@ -2200,7 +2200,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 164.55, "y": 42.8 },
@@ -2216,7 +2216,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 167.7, "y": 34.8 },
@@ -2232,7 +2232,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 163.1, "y": 26.9 },
@@ -2248,7 +2248,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.5, "y": 93.1 },
@@ -2264,7 +2264,7 @@
         }
       },
       {
-        "SN": "Animations/Base/Note/Base/BF NOTE RIGHT",
+        "SN": "Boyfriend & Girlfriend/Animations/Base/Note/Base/BF NOTE RIGHT",
         "TL": {
           "L": [
             {
@@ -2305,7 +2305,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/GF body",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/GF body",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 50.35, "y": 72.65 },
@@ -2315,7 +2315,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf bottom leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf bottom leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 33.5, "y": 37.95 },
@@ -2325,7 +2325,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf head",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf head",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 125.7, "y": 60.4 },
@@ -2335,7 +2335,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf top leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf top leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 145.75, "y": 43.65 },
@@ -2345,7 +2345,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf holdin hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf holdin hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 42.6, "y": 46.75 },
@@ -2355,7 +2355,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf girly arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf girly arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 15.3, "y": 24.75 },
@@ -2371,7 +2371,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/GF body",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/GF body",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 50.35, "y": 72.55 },
@@ -2381,7 +2381,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf bottom leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf bottom leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 33.45, "y": 38 },
@@ -2391,7 +2391,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf head",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf head",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 125.7, "y": 60.4 },
@@ -2401,7 +2401,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf top leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf top leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 145.85, "y": 43.6 },
@@ -2411,7 +2411,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf holdin hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf holdin hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 42.5, "y": 46.8 },
@@ -2421,7 +2421,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf girly arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf girly arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 15.25, "y": 24.75 },
@@ -2495,7 +2495,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/mic hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/mic hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 91.3, "y": 63.3 },
@@ -2511,7 +2511,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/mic hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/mic hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 91.3, "y": 63.3 },
@@ -2561,7 +2561,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf body arm out",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf body arm out",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 168.85, "y": 215.6 },
@@ -2571,7 +2571,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF Head defalt",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Head defalt",
                         "FF": 1,
                         "ST": "G",
                         "TRP": { "x": 168.35, "y": 101.55 },
@@ -2587,7 +2587,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf body arm out",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf body arm out",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 168.9, "y": 215.6 },
@@ -2597,7 +2597,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF Head defalt",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Head defalt",
                         "FF": 1,
                         "ST": "G",
                         "TRP": { "x": 168.4, "y": 101.5 },
@@ -2618,7 +2618,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.35, "y": 93.05 },
@@ -2634,7 +2634,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.4, "y": 93.1 },
@@ -2650,7 +2650,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.45, "y": 93.15 },
@@ -2666,7 +2666,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.45, "y": 93.15 },
@@ -2682,7 +2682,7 @@
         }
       },
       {
-        "SN": "Animations/Base/Note/Miss/BF NOTE LEFT MISS",
+        "SN": "Boyfriend & Girlfriend/Animations/Base/Note/Miss/BF NOTE LEFT MISS",
         "TL": {
           "L": [
             {
@@ -2694,7 +2694,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Animations/Base/Note/Base/BF NOTE LEFT",
+                        "SN": "Boyfriend & Girlfriend/Animations/Base/Note/Base/BF NOTE LEFT",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 0, "y": 0 },
@@ -2710,7 +2710,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf miss left w the purp",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf miss left w the purp",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 146.2, "y": 340.35 },
@@ -2726,7 +2726,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf miss left w the purp",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf miss left w the purp",
                         "FF": 2,
                         "ST": "G",
                         "TRP": { "x": 172.6, "y": 208.35 },
@@ -2752,7 +2752,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/miss left f color",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/miss left f color",
                         "ST": "MC",
                         "TRP": { "x": 204.65, "y": 381.2 },
                         "MX": [1, 0, -0.018, 1, 308.55, -189.15]
@@ -2766,7 +2766,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/miss left f color",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/miss left f color",
                         "ST": "MC",
                         "TRP": { "x": 184.6, "y": 199.15 },
                         "MX": [1, 0, 0, 1, 301.55, -189.15]
@@ -2780,7 +2780,7 @@
         }
       },
       {
-        "SN": "Animations/Base/Note/Miss/BF NOTE DOWN MISS",
+        "SN": "Boyfriend & Girlfriend/Animations/Base/Note/Miss/BF NOTE DOWN MISS",
         "TL": {
           "L": [
             {
@@ -2792,7 +2792,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Animations/Base/Note/Base/BF NOTE DOWN",
+                        "SN": "Boyfriend & Girlfriend/Animations/Base/Note/Base/BF NOTE DOWN",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 193.65, "y": 186.5 },
@@ -2808,7 +2808,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf miss down w the purple",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf miss down w the purple",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 157.05, "y": 373.6 },
@@ -2824,7 +2824,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf miss down w the purple",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf miss down w the purple",
                         "FF": 2,
                         "ST": "G",
                         "TRP": { "x": 170.65, "y": 203.95 },
@@ -2850,7 +2850,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/down miss purp dude",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/down miss purp dude",
                         "ST": "MC",
                         "TRP": { "x": 191.45, "y": 326.5 },
                         "MX": [0.995, 0, 0, 1.011, 12.8, 14.7]
@@ -2864,7 +2864,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/down miss purp dude",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/down miss purp dude",
                         "ST": "MC",
                         "TRP": { "x": 188.45, "y": 177.5 },
                         "MX": [1, 0, 0, 1, 11.75, 18.35]
@@ -2878,7 +2878,7 @@
         }
       },
       {
-        "SN": "Animations/Base/Note/Miss/BF NOTE UP MISS",
+        "SN": "Boyfriend & Girlfriend/Animations/Base/Note/Miss/BF NOTE UP MISS",
         "TL": {
           "L": [
             {
@@ -2890,7 +2890,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Animations/Base/Note/Base/BF NOTE UP",
+                        "SN": "Boyfriend & Girlfriend/Animations/Base/Note/Base/BF NOTE UP",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 239.7, "y": 240.65 },
@@ -2906,7 +2906,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf up miss w purp",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf up miss w purp",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 181, "y": 369.1 },
@@ -2922,7 +2922,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf up miss w purp",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf up miss w purp",
                         "FF": 2,
                         "ST": "G",
                         "TRP": { "x": 197.8, "y": 218.7 },
@@ -2948,7 +2948,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/purp mizz combine",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/purp mizz combine",
                         "ST": "MC",
                         "TRP": { "x": 171.6, "y": 416.45 },
                         "MX": [1.011, 0, 0, 0.993, 33.1, 53.45]
@@ -2962,7 +2962,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/purp mizz combine",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/purp mizz combine",
                         "ST": "MC",
                         "TRP": { "x": 177.55, "y": 212.45 },
                         "MX": [1, 0, 0, 1, 34.95, 50.5]
@@ -2976,7 +2976,7 @@
         }
       },
       {
-        "SN": "Animations/Base/Note/Miss/BF NOTE RIGHT MISS",
+        "SN": "Boyfriend & Girlfriend/Animations/Base/Note/Miss/BF NOTE RIGHT MISS",
         "TL": {
           "L": [
             {
@@ -2988,7 +2988,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Animations/Base/Note/Base/BF NOTE RIGHT",
+                        "SN": "Boyfriend & Girlfriend/Animations/Base/Note/Base/BF NOTE RIGHT",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 0, "y": 0 },
@@ -3004,7 +3004,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf miss right w purple",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf miss right w purple",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 183.4, "y": 353.7 },
@@ -3020,7 +3020,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf miss right w purple",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf miss right w purple",
                         "FF": 2,
                         "ST": "G",
                         "TRP": { "x": 188.2, "y": 214.5 },
@@ -3046,7 +3046,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/right note miss colorsawddwa",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/right note miss colorsawddwa",
                         "ST": "MC",
                         "TRP": { "x": 200.5, "y": 386.1 },
                         "MX": [1, 0, 0.023, 1, 330.25, -187.4]
@@ -3060,7 +3060,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/right note miss colorsawddwa",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/right note miss colorsawddwa",
                         "ST": "MC",
                         "TRP": { "x": 199.5, "y": 198.05 },
                         "MX": [1, 0, 0, 1, 339.25, -187.4]
@@ -3074,7 +3074,7 @@
         }
       },
       {
-        "SN": "Animations/Base/Extra Anims/Base/BF HEY!!",
+        "SN": "Boyfriend & Girlfriend/Animations/Base/Extra Anims/Base/BF HEY!!",
         "TL": {
           "L": [
             {
@@ -3086,7 +3086,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/GF body",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/GF body",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 50.3, "y": 72.5 },
@@ -3096,7 +3096,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf bottom leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf bottom leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 33.45, "y": 38 },
@@ -3106,7 +3106,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf head",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf head",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 125.75, "y": 60.35 },
@@ -3116,7 +3116,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf face hey",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf face hey",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 59.9, "y": 32.6 },
@@ -3126,7 +3126,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf top leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf top leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 164.75, "y": 47.1 },
@@ -3136,7 +3136,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf holdin hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf holdin hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 42.65, "y": 46.85 },
@@ -3146,7 +3146,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hey arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hey arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 15.3, "y": 24.65 },
@@ -3162,7 +3162,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/GF body",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/GF body",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 50.3, "y": 72.55 },
@@ -3172,7 +3172,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf bottom leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf bottom leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 33.45, "y": 38.05 },
@@ -3182,7 +3182,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf head",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf head",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 125.7, "y": 60.55 },
@@ -3192,7 +3192,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf face hey",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf face hey",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 59.8, "y": 32.7 },
@@ -3202,7 +3202,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf top leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf top leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 164.75, "y": 47 },
@@ -3212,7 +3212,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf holdin hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf holdin hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 42.45, "y": 46.75 },
@@ -3222,7 +3222,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hey arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hey arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 15.3, "y": 24.8 },
@@ -3238,7 +3238,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/GF body",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/GF body",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 50.3, "y": 72.55 },
@@ -3248,7 +3248,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf bottom leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf bottom leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 33.45, "y": 38.05 },
@@ -3258,7 +3258,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf head",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf head",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 125.7, "y": 60.55 },
@@ -3268,7 +3268,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf face hey",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf face hey",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 59.85, "y": 32.7 },
@@ -3278,7 +3278,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf top leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf top leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 164.75, "y": 47 },
@@ -3288,7 +3288,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf holdin hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf holdin hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 42.45, "y": 46.75 },
@@ -3298,7 +3298,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hey arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hey arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 15.3, "y": 24.8 },
@@ -3319,7 +3319,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/peace hand mic",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/peace hand mic",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 92.35, "y": 92 },
@@ -3335,7 +3335,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/peace hand mic",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/peace hand mic",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 75.1, "y": 84.65 },
@@ -3397,7 +3397,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF head slight turn",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF head slight turn",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 160.45, "y": 189.2 },
@@ -3413,7 +3413,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF Head defalt",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Head defalt",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 174.5, "y": 182.5 },
@@ -3429,7 +3429,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF Head defalt",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Head defalt",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 168.3, "y": 101.55 },
@@ -3450,7 +3450,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/arm default",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/arm default",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 216.6, "y": 76.4 },
@@ -3460,7 +3460,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf body default",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf body default",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 165.85, "y": 124.55 },
@@ -3476,7 +3476,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/arm default",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/arm default",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 216.65, "y": 76.45 },
@@ -3486,7 +3486,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf body default",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf body default",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 165.85, "y": 124.6 },
@@ -3507,7 +3507,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.65, "y": 93 },
@@ -3523,7 +3523,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.5, "y": 93.1 },
@@ -3539,7 +3539,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.5, "y": 93.05 },
@@ -3555,7 +3555,7 @@
         }
       },
       {
-        "SN": "Animations/Base/Extra Anims/Base/BF catches GF",
+        "SN": "Boyfriend & Girlfriend/Animations/Base/Extra Anims/Base/BF catches GF",
         "TL": {
           "L": [
             {
@@ -3572,7 +3572,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/heart",
+                        "SN": "Boyfriend & Girlfriend/Parts/heart",
                         "FF": 3,
                         "ST": "G",
                         "TRP": { "x": 24.5, "y": 25.55 },
@@ -3592,10 +3592,10 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/heart",
+                        "SN": "Boyfriend & Girlfriend/Parts/heart",
                         "FF": 0,
                         "ST": "G",
-                        "TRP": { "x": 24.5, "y": 25.45 },
+                        "TRP": { "x": 0, "y": 0 },
                         "LP": "LP",
                         "MX": [1.163, 0, 0, 0.875, 551.2, -298.35]
                       }
@@ -3608,7 +3608,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/heart",
+                        "SN": "Boyfriend & Girlfriend/Parts/heart",
                         "FF": 3,
                         "ST": "G",
                         "TRP": { "x": 24.5, "y": 25.55 },
@@ -3628,7 +3628,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/heart",
+                        "SN": "Boyfriend & Girlfriend/Parts/heart",
                         "FF": 3,
                         "ST": "G",
                         "TRP": { "x": 24.5, "y": 25.55 },
@@ -3648,7 +3648,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/heart",
+                        "SN": "Boyfriend & Girlfriend/Parts/heart",
                         "FF": 3,
                         "ST": "G",
                         "TRP": { "x": 24.5, "y": 25.55 },
@@ -3668,7 +3668,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/heart",
+                        "SN": "Boyfriend & Girlfriend/Parts/heart",
                         "FF": 3,
                         "ST": "G",
                         "TRP": { "x": 24.5, "y": 25.55 },
@@ -3688,7 +3688,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/heart",
+                        "SN": "Boyfriend & Girlfriend/Parts/heart",
                         "FF": 3,
                         "ST": "G",
                         "TRP": { "x": 24.5, "y": 25.55 },
@@ -3718,7 +3718,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf caught face",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf caught face",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 54.4, "y": 61.8 },
@@ -3739,7 +3739,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf big ol smile",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf big ol smile",
                         "FF": 3,
                         "ST": "G",
                         "TRP": { "x": 62.65, "y": 50.9 },
@@ -3755,7 +3755,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf big ol smile",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf big ol smile",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 62.6, "y": 50.9 },
@@ -3776,7 +3776,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/GF body",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/GF body",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 50.4, "y": 72.5 },
@@ -3786,7 +3786,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf bottom leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf bottom leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 33.4, "y": 37.95 },
@@ -3796,7 +3796,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf head",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf head",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 125.6, "y": 60.45 },
@@ -3806,7 +3806,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf top leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf top leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 164.8, "y": 47 },
@@ -3816,7 +3816,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf holdin hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf holdin hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 42.55, "y": 46.75 },
@@ -3826,7 +3826,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf girly arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf girly arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 15.4, "y": 24.7 },
@@ -3842,7 +3842,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/GF body",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/GF body",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 50.25, "y": 72.55 },
@@ -3852,7 +3852,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf bottom leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf bottom leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 33.35, "y": 38 },
@@ -3862,7 +3862,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf head",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf head",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 125.7, "y": 60.5 },
@@ -3872,7 +3872,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf face",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf face",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 77.3, "y": 54.65 },
@@ -3882,7 +3882,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf top leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf top leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 164.75, "y": 47 },
@@ -3892,7 +3892,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf holdin hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf holdin hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 42.4, "y": 46.75 },
@@ -3902,7 +3902,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf girly arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf girly arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 15.25, "y": 24.8 },
@@ -3918,7 +3918,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/GF body",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/GF body",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 50.3, "y": 72.55 },
@@ -3928,7 +3928,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf bottom leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf bottom leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 33.4, "y": 38.05 },
@@ -3938,7 +3938,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf head",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf head",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 125.75, "y": 60.5 },
@@ -3948,7 +3948,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf face",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf face",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 77.4, "y": 54.6 },
@@ -3958,7 +3958,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf top leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf top leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 164.75, "y": 47.05 },
@@ -3968,7 +3968,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf holdin hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf holdin hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 42.5, "y": 46.75 },
@@ -3978,7 +3978,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf girly arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf girly arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 15.3, "y": 24.8 },
@@ -3994,7 +3994,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/GF body",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/GF body",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 55.3, "y": 126.05 },
@@ -4004,7 +4004,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf bottom leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf bottom leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 43.55, "y": 53.9 },
@@ -4014,7 +4014,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf top leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf top leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 164.8, "y": 47.05 },
@@ -4024,7 +4024,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf holdin hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf holdin hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 42.5, "y": 46.6 },
@@ -4034,7 +4034,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf head",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf head",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 125.55, "y": 60.55 },
@@ -4044,7 +4044,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/loving hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/loving hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 30.7, "y": 37.65 },
@@ -4054,7 +4054,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf loving arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf loving arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 184.4, "y": 31.5 },
@@ -4070,7 +4070,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/GF body",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/GF body",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 55.25, "y": 125.95 },
@@ -4080,7 +4080,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf bottom leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf bottom leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 33.4, "y": 38 },
@@ -4090,7 +4090,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf top leg",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf top leg",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 164.75, "y": 47.05 },
@@ -4100,7 +4100,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf holdin hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf holdin hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 42.55, "y": 46.65 },
@@ -4110,7 +4110,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf head",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf head",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 125.6, "y": 60.55 },
@@ -4120,7 +4120,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/loving hand",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/loving hand",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 30.7, "y": 37.6 },
@@ -4130,7 +4130,7 @@
                     },
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf loving arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf loving arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 184.5, "y": 31.7 },
@@ -4163,7 +4163,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/fuck me eyes",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/fuck me eyes",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 66.85, "y": 69.45 },
@@ -4179,7 +4179,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/fuck me eyes",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/fuck me eyes",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 66.85, "y": 69.45 },
@@ -4195,7 +4195,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf blush face",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf blush face",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 54.2, "y": 36.95 },
@@ -4211,7 +4211,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf blush face",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf blush face",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 54.15, "y": 37 },
@@ -4290,7 +4290,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF head slight turn",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF head slight turn",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 160.45, "y": 189.25 },
@@ -4306,7 +4306,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF Head defalt",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Head defalt",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 168.35, "y": 101.55 },
@@ -4322,7 +4322,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF Head defalt",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Head defalt",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 168.4, "y": 101.6 },
@@ -4338,7 +4338,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF Head defalt",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Head defalt",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 168.3, "y": 101.6 },
@@ -4354,7 +4354,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF Head defalt",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Head defalt",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 168.4, "y": 101.65 },
@@ -4375,7 +4375,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf body arm out",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf body arm out",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 168.85, "y": 215.6 },
@@ -4391,7 +4391,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf body arm out",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf body arm out",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 168.9, "y": 215.6 },
@@ -4407,7 +4407,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf body arm out",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf body arm out",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 162.65, "y": 215 },
@@ -4423,7 +4423,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf body arm out",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf body arm out",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 165.85, "y": 124.6 },
@@ -4444,7 +4444,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF defalt arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF defalt arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 212.05, "y": 52.75 },
@@ -4460,7 +4460,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF defalt arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF defalt arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 212.05, "y": 52.7 },
@@ -4476,7 +4476,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF defalt arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF defalt arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 212, "y": 52.75 },
@@ -4492,7 +4492,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/BF defalt arm",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF defalt arm",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 211.9, "y": 52.75 },
@@ -4513,7 +4513,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.6, "y": 93.15 },
@@ -4529,7 +4529,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.6, "y": 93.05 },
@@ -4545,7 +4545,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.5, "y": 93 },
@@ -4561,7 +4561,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.55, "y": 93 },
@@ -4577,7 +4577,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.5, "y": 93 },
@@ -4593,7 +4593,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.55, "y": 93.05 },
@@ -4609,7 +4609,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.55, "y": 93.05 },
@@ -4625,7 +4625,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.45, "y": 93.1 },
@@ -4641,7 +4641,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.5, "y": 93.1 },
@@ -4657,7 +4657,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.45, "y": 93.05 },
@@ -4673,7 +4673,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Girlfriend/gf hair",
+                        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 156.45, "y": 93.1 },
@@ -4689,7 +4689,7 @@
         }
       },
       {
-        "SN": "Parts/Girlfriend/GF body",
+        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/GF body",
         "TL": {
           "L": [
             {
@@ -4713,7 +4713,7 @@
         }
       },
       {
-        "SN": "Parts/Girlfriend/gf bottom leg",
+        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf bottom leg",
         "TL": {
           "L": [
             {
@@ -4737,7 +4737,7 @@
         }
       },
       {
-        "SN": "Parts/Girlfriend/gf head",
+        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf head",
         "TL": {
           "L": [
             {
@@ -4761,7 +4761,7 @@
         }
       },
       {
-        "SN": "Parts/Girlfriend/gf face",
+        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf face",
         "TL": {
           "L": [
             {
@@ -4785,7 +4785,7 @@
         }
       },
       {
-        "SN": "Parts/Girlfriend/gf top leg",
+        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf top leg",
         "TL": {
           "L": [
             {
@@ -4809,7 +4809,7 @@
         }
       },
       {
-        "SN": "Parts/Boyfriend/bf holdin hand",
+        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf holdin hand",
         "TL": {
           "L": [
             {
@@ -4833,7 +4833,7 @@
         }
       },
       {
-        "SN": "Parts/Girlfriend/gf girly arm",
+        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf girly arm",
         "TL": {
           "L": [
             {
@@ -4857,7 +4857,7 @@
         }
       },
       {
-        "SN": "Parts/Boyfriend/BF Head defalt",
+        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Head defalt",
         "TL": {
           "L": [
             {
@@ -4915,7 +4915,7 @@
                   "E": [
                     {
                       "SI": {
-                        "SN": "Parts/Boyfriend/bf head template",
+                        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf head template",
                         "FF": 0,
                         "ST": "G",
                         "TRP": { "x": 146, "y": 101.5 },
@@ -4931,7 +4931,7 @@
         }
       },
       {
-        "SN": "Parts/Boyfriend/bf face default",
+        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf face default",
         "TL": {
           "L": [
             {
@@ -4955,7 +4955,7 @@
         }
       },
       {
-        "SN": "Parts/Boyfriend/bf body arm out",
+        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf body arm out",
         "TL": {
           "L": [
             {
@@ -4979,7 +4979,7 @@
         }
       },
       {
-        "SN": "Parts/Boyfriend/BF defalt arm",
+        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF defalt arm",
         "TL": {
           "L": [
             {
@@ -5003,7 +5003,7 @@
         }
       },
       {
-        "SN": "Parts/Girlfriend/gf hair",
+        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hair",
         "TL": {
           "L": [
             {
@@ -5027,7 +5027,7 @@
         }
       },
       {
-        "SN": "Parts/Boyfriend/mic hand",
+        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/mic hand",
         "TL": {
           "L": [
             {
@@ -5051,7 +5051,7 @@
         }
       },
       {
-        "SN": "Parts/Boyfriend/BF sing face ye",
+        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF sing face ye",
         "TL": {
           "L": [
             {
@@ -5075,7 +5075,7 @@
         }
       },
       {
-        "SN": "Parts/Boyfriend/arm default",
+        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/arm default",
         "TL": {
           "L": [
             {
@@ -5099,7 +5099,7 @@
         }
       },
       {
-        "SN": "Parts/Boyfriend/BF Body Down",
+        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Body Down",
         "TL": {
           "L": [
             {
@@ -5123,7 +5123,7 @@
         }
       },
       {
-        "SN": "Parts/Boyfriend/BF Head defalt right",
+        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Head defalt right",
         "TL": {
           "L": [
             {
@@ -5147,7 +5147,7 @@
         }
       },
       {
-        "SN": "Parts/Boyfriend/BF Body Up",
+        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF Body Up",
         "TL": {
           "L": [
             {
@@ -5171,7 +5171,7 @@
         }
       },
       {
-        "SN": "Parts/Girlfriend/gf miss left w the purp",
+        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf miss left w the purp",
         "TL": {
           "L": [
             {
@@ -5224,7 +5224,7 @@
         }
       },
       {
-        "SN": "Parts/Boyfriend/miss left f color",
+        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/miss left f color",
         "TL": {
           "L": [
             {
@@ -5277,7 +5277,7 @@
         }
       },
       {
-        "SN": "Parts/Girlfriend/gf miss down w the purple",
+        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf miss down w the purple",
         "TL": {
           "L": [
             {
@@ -5330,7 +5330,7 @@
         }
       },
       {
-        "SN": "Parts/Boyfriend/down miss purp dude",
+        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/down miss purp dude",
         "TL": {
           "L": [
             {
@@ -5383,7 +5383,7 @@
         }
       },
       {
-        "SN": "Parts/Girlfriend/gf up miss w purp",
+        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf up miss w purp",
         "TL": {
           "L": [
             {
@@ -5436,7 +5436,7 @@
         }
       },
       {
-        "SN": "Parts/Boyfriend/purp mizz combine",
+        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/purp mizz combine",
         "TL": {
           "L": [
             {
@@ -5489,7 +5489,7 @@
         }
       },
       {
-        "SN": "Parts/Girlfriend/gf miss right w purple",
+        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf miss right w purple",
         "TL": {
           "L": [
             {
@@ -5542,7 +5542,7 @@
         }
       },
       {
-        "SN": "Parts/Boyfriend/right note miss colorsawddwa",
+        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/right note miss colorsawddwa",
         "TL": {
           "L": [
             {
@@ -5595,7 +5595,7 @@
         }
       },
       {
-        "SN": "Parts/Girlfriend/gf face hey",
+        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf face hey",
         "TL": {
           "L": [
             {
@@ -5619,7 +5619,7 @@
         }
       },
       {
-        "SN": "Parts/Girlfriend/gf hey arm",
+        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf hey arm",
         "TL": {
           "L": [
             {
@@ -5643,7 +5643,7 @@
         }
       },
       {
-        "SN": "Parts/Boyfriend/peace hand mic",
+        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/peace hand mic",
         "TL": {
           "L": [
             {
@@ -5655,7 +5655,7 @@
                   "E": [
                     {
                       "ASI": {
-                        "MX": [0.929, 0, 0, 0.929, 0.9, 0.6],
+                        "MX": [0.929, 0, 0, 0.929, -21, 2.75],
                         "N": "78"
                       }
                     }
@@ -5667,7 +5667,7 @@
         }
       },
       {
-        "SN": "Parts/Boyfriend/BF head slight turn",
+        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/BF head slight turn",
         "TL": {
           "L": [
             {
@@ -5691,7 +5691,7 @@
         }
       },
       {
-        "SN": "Parts/Boyfriend/bf body default",
+        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf body default",
         "TL": {
           "L": [
             {
@@ -5715,7 +5715,7 @@
         }
       },
       {
-        "SN": "Parts/heart",
+        "SN": "Boyfriend & Girlfriend/Parts/heart",
         "TL": {
           "L": [
             {
@@ -5739,7 +5739,7 @@
         }
       },
       {
-        "SN": "Parts/Girlfriend/gf caught face",
+        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf caught face",
         "TL": {
           "L": [
             {
@@ -5763,7 +5763,7 @@
         }
       },
       {
-        "SN": "Parts/Girlfriend/gf big ol smile",
+        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf big ol smile",
         "TL": {
           "L": [
             {
@@ -5799,7 +5799,7 @@
         }
       },
       {
-        "SN": "Parts/Girlfriend/loving hand",
+        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/loving hand",
         "TL": {
           "L": [
             {
@@ -5823,7 +5823,7 @@
         }
       },
       {
-        "SN": "Parts/Girlfriend/gf loving arm",
+        "SN": "Boyfriend & Girlfriend/Parts/Girlfriend/gf loving arm",
         "TL": {
           "L": [
             {
@@ -5847,7 +5847,7 @@
         }
       },
       {
-        "SN": "Parts/Boyfriend/fuck me eyes",
+        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/fuck me eyes",
         "TL": {
           "L": [
             {
@@ -5871,7 +5871,7 @@
         }
       },
       {
-        "SN": "Parts/Boyfriend/bf blush face",
+        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf blush face",
         "TL": {
           "L": [
             {
@@ -5895,7 +5895,7 @@
         }
       },
       {
-        "SN": "Parts/Boyfriend/bf head template",
+        "SN": "Boyfriend & Girlfriend/Parts/Boyfriend/bf head template",
         "TL": {
           "L": [
             {
@@ -5950,7 +5950,7 @@
     ]
   },
   "MD": {
-    "V": "BTA 1.2.0",
+    "V": "BTA 1.3.0",
     "N": "remnants bf holding gf",
     "BGC": "#333333",
     "W": 800,

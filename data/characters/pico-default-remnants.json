@@ -128,26 +128,26 @@
     {
       "assetPath": "shared:characters/pico/spg-alts",
       "name": "singRIGHT-perfect",
-      "prefix": "right alt",
-      "offsets": [55, -1]
+      "prefix": "Right Perfect",
+      "offsets": [53, 0]
     },
     {
       "assetPath": "shared:characters/pico/spg-alts",
       "name": "singDOWN-perfect",
-      "prefix": "down alt",
-      "offsets": [55, -1]
+      "prefix": "Down Perfect",
+      "offsets": [53, 0]
     },
     {
       "assetPath": "shared:characters/pico/spg-alts",
       "name": "singUP-perfect",
-      "prefix": "up alt",
-      "offsets": [55, -1]
+      "prefix": "Up Perfect",
+      "offsets": [53, 0]
     },
     {
       "assetPath": "shared:characters/pico/spg-alts",
       "name": "singLEFT-perfect",
-      "prefix": "left alt",
-      "offsets": [55, -1]
+      "prefix": "Left Perfect",
+      "offsets": [53, 0]
     }
   ]
 }
