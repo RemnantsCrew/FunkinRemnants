@@ -83,7 +83,6 @@ class TormentorSong extends Song
       });
   }
 
-
   function onPause(event:ScriptEvent):Void
   {
     super.onPause(event);

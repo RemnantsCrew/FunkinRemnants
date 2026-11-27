@@ -15,5 +15,4 @@ class BlammedRemnantsMixSong extends Song
     if (currentVariation == 'remnants') return !Save.instance.hasBeatenSong(this.id, null, this.variation);
     return false;
   }
-
 }

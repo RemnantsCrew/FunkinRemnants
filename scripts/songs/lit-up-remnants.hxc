@@ -214,20 +214,20 @@ class LitUpRemnantsMixSong extends Song
             misty(0.7, 3);
 
             /* // Uncomment this to enable the best Remnants Chance B)
-            if (FlxG.random.bool(0.67))
-            {
-              mist0.color = 0xFF748500;
-              mist1.color = 0xFF748500;
-              mist2.color = 0xFF748500;
-              mist3.color = 0xFF748500;
-              mist4.color = 0xFF748500;
-              mist5.color = 0xFF748500;
-              mist6.color = 0xFF748500;
+              if (FlxG.random.bool(0.67))
+              {
+                mist0.color = 0xFF748500;
+                mist1.color = 0xFF748500;
+                mist2.color = 0xFF748500;
+                mist3.color = 0xFF748500;
+                mist4.color = 0xFF748500;
+                mist5.color = 0xFF748500;
+                mist6.color = 0xFF748500;
 
-              fart.play();
-              FunkinSound.playOnce(Paths.sound('gameplay/secret/secret', 'shared'), 1);
-            }
-            */
+                fart.play();
+                FunkinSound.playOnce(Paths.sound('gameplay/secret/secret', 'shared'), 1);
+              }
+             */
           }
         });
 

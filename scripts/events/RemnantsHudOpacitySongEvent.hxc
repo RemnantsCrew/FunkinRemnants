@@ -138,10 +138,7 @@ class RemnantsHudOpacitySongEvent extends SongEvent
 
     if (PlayState.instance?.camHUD?.alpha < 1)
     {
-      for (strums in [
-        PlayState.instance?.opponentStrumline,
-        PlayState.instance?.playerStrumline
-      ])
+      for (strums in [PlayState.instance?.opponentStrumline, PlayState.instance?.playerStrumline])
       {
         strums?.holdNotes?.alpha = PlayState.instance?.camHUD?.alpha;
       }

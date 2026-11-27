@@ -112,10 +112,10 @@ class TutorialRemnantsMixSong extends Song
             var overlay:FunkinSprite = ModuleHandler.getModule("RemnantsOverlayHandler").overlay;
 
             myAwesomeTween = FlxTween.tween(overlay, {alpha: 1}, 6.72,
-            {
-              ease: FlxEase.expoIn,
-              onComplete: _ -> myAwesomeTween = null
-            });
+              {
+                ease: FlxEase.expoIn,
+                onComplete: _ -> myAwesomeTween = null
+              });
           }
         }
     }

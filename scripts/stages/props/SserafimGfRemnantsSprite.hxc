@@ -8,11 +8,11 @@ class SserafimGfRemnantsSprite extends FunkinSprite
     super(x, y);
 
     loadTextureAtlas("remnants/cutscene/gf-get-up", "sserafim",
-    {
-      useRenderTexture: true,
-      cacheOnLoad: true,
-      swfMode: true
-    });
+      {
+        useRenderTexture: true,
+        cacheOnLoad: true,
+        swfMode: true
+      });
     loadAnimations();
   }
 

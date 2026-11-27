@@ -171,10 +171,11 @@ class MILFRemnantsMixSong extends Song
     if (lamp)
     {
       FlxTween.tween(PlayState.instance.currentStage.getBoyfriend(),
-      {
-        x: PlayState.instance.currentStage.getBoyfriend().originalPosition.x + 1000,
-        y: PlayState.instance.currentStage.getBoyfriend().originalPosition.y + 700,
-        angle: 360}, 0.4);
+        {
+          x: PlayState.instance.currentStage.getBoyfriend().originalPosition.x + 1000,
+          y: PlayState.instance.currentStage.getBoyfriend().originalPosition.y + 700,
+          angle: 360
+        }, 0.4);
     }
   }
 
