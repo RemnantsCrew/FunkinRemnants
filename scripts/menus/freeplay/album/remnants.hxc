@@ -43,8 +43,9 @@ class RemnantsAlbum extends Album
     final asset = getAssetKey(PlayState.instance?.currentSong.id, PlayState.instance?.currentVariation);
     final album = '$PATH_ALBUM/$asset.png';
 
-    // If the album doesn't get's loaded, the album will use the placeholder instead!
-    return super.getDiscordRPCImage();
+    // Apply the new album data.
+    PlayState.instance?.discordRPCAlbum = album;
+    return album ?? super.getDiscordRPCImage();
   }
 
   override public function getAlbumOSTName():Null<String>
