@@ -244,25 +244,23 @@ class RemnantsCredits extends Module
 
     if (vid?.bitmap != null)
     {
-      var pressingEnter:Bool = FlxG.keys.pressed.SPACE;
-      #if mobile
-      if (TouchUtil.pressed && !TouchUtil.overlaps(state.backButton)) pressingEnter = true;
-      #end
-
       if (playingVideo)
       {
-        if (FlxG.keys.justPressed.I) trace(Int64Tools.toFloat(vid.bitmap.time));
+        // if (FlxG.keys.justPressed.P) stopVideo(); // Debuggy
+        // if (FlxG.keys.justPressed.I) trace(Int64Tools.toFloat(vid.bitmap.time)); // Debuggy
         if (FlxG.state.controls.PAUSE_P || FlxG.keys.justPressed.SHIFT)
         {
           vid.pause();
           sequence?.running = false;
           playerDJ?.animation?.curAnim?.pause();
+          FlxTweenUtil.pauseTweensOf(circleGroup);
         }
         else if (FlxG.state.controls.PAUSE_R || FlxG.keys.justReleased.SHIFT)
         {
           vid.resume();
           sequence?.running = true;
           playerDJ?.animation?.curAnim?.resume();
+          FlxTweenUtil.resumeTweensOf(circleGroup);
         }
 
         // Handle the scrolling texts.
@@ -272,13 +270,13 @@ class RemnantsCredits extends Module
         // Make the circle spin.
         if (sequence?.running) circleGroup.spinCircles(event.elapsed, (vid.bitmap != null ? vid?.bitmap?.rate : 2.0));
 
+        var pressingEnter:Bool = FlxG.keys.pressed.ENTER || FlxG.keys.pressed.SPACE;
+        #if mobile
+        if (TouchUtil.pressed && !TouchUtil.overlaps(FlxG.state.backButton)) pressingEnter = true;
+        #end
+
         if (andYou != null)
         {
-          var pressingEnter:Bool = FlxG.keys.pressed.ENTER || FlxG.keys.pressed.SPACE;
-          #if mobile
-          if (TouchUtil.pressed && !TouchUtil.overlaps(FlxG.state.backButton)) pressingEnter = true;
-          #end
-
           if (specialThanks.scrolling && andYou.y > (FlxG.height / 2) - (andYou.height / 2))
           {
             if (pressingEnter) andYou.y -= (specialThanks.baseSpeed * (vid.bitmap != null ? vid.bitmap.rate : 2.0)) * event.elapsed;
@@ -287,24 +285,22 @@ class RemnantsCredits extends Module
           }
         }
 
-        vid.bitmap.rate = pressingEnter ? RATE_MULT : 1.0;
+        vid.bitmap.rate = FlxG.keys.pressed.SPACE ? RATE_MULT : 1.0;
         sequence?.update(Int64Tools.toFloat(vid.bitmap.time));
         playerDJ?.animation?.curAnim?.timeScale = vid.bitmap.rate;
       }
-      else if (pressingEnter)
-      {
-        // Move the whole group by the base scroll speed.
-        vid.y -= CreditsState.CREDITS_SCROLL_FAST_SPEED * event.elapsed;
-      }
-      else if (FlxG.state.controls.PAUSE || FlxG.keys.pressed.SHIFT)
-      {
-        // Stop the whole group from moving.
-        vid.y -= CreditsState.CREDITS_SCROLL_PAUSE_SPEED * event.elapsed;
-      }
       else
       {
-        // Move the whole group by the base scroll speed.
-        vid.y -= CreditsState.CREDITS_SCROLL_BASE_SPEED * event.elapsed;
+        var pressingEnter = (FlxG.keys.pressed.ENTER || FlxG.keys.pressed.SPACE);
+        #if mobile
+        if (TouchUtil.pressed && !TouchUtil.overlaps(state.backButton)) pressingEnter = true;
+        #end
+
+        if (pressingEnter) vid.y -= CreditsState.CREDITS_SCROLL_FAST_SPEED * event.elapsed; // Move the whole group by the base scroll speed.
+        else if (FlxG.state.controls.PAUSE || FlxG.keys.pressed.SHIFT)
+          vid.y -= CreditsState.CREDITS_SCROLL_PAUSE_SPEED * event.elapsed; // Stop the whole group from moving.
+        else
+          vid.y -= CreditsState.CREDITS_SCROLL_BASE_SPEED * event.elapsed; // Move the whole group by the base scroll speed.
       }
 
       if (vidBG != null) vidBG.y = vid.y;
