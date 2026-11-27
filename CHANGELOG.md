@@ -18,12 +18,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Updated Tutorial (Remnants Mix) Camera Events.
 - Updated Song Specific Hud Fades to use an Event.
 - Updated Remnants Boyfriend's Darnell (BF Remnants Mix) Animations.
+- Updated Remnants Boyfriend's Holding GF "Hey!" Pose Animation.
+- Updated Remnants Pico's Alt Pose Animations.
+- Updated Default Pico's Alt Pose Animations.
 - Updated All Song's Difficulty Star Ratings.
 
 ### Fixes
 
 - Fixed Discord RPC icons not showing in certain cases.
-- Fixed Potential Name Conflitcs with the "Perfect" Notekind.
+- Fixed Potential Name Conflicts with the "Perfect" Notekind.
 - Fixed Boyfriend disappearing for a bit on Stress (Remnants Mix) after returning from a Game-Over.
 - Fixed Credits Video not scrolling when Funkin' Credits are scrolling fast.
 
