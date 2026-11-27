@@ -487,12 +487,11 @@ class SserafimRemnantsStage extends Stage
   {
     super.onUpdate(event);
 
-    if (perspectiveFloor != null)
-    {
-      if (PlayState.instance == null) perspectiveFloor.updateSkew(null);
-      else
-        perspectiveFloor.updateSkew(PlayState.instance.camGame);
-    }
+    #if FEATURE_CAMERA_EDITOR
+    perspectiveFloor?.updateSkew(PlayState.instance?.camGame, vcamPoint);
+    #else
+    perspectiveFloor?.updateSkew(PlayState.instance?.camGame);
+    #end
 
     if (PlayState.instance == null) return;
 
